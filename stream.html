@@ -54,6 +54,13 @@ a.back{color:var(--gold)}
   <p><a class="back" href="index.html">← Все ресурсы игры: графика, звуки, карты, вики</a></p>
 </main>
 <script>
+// Auto-fullscreen: attempt on load; browsers require a gesture, so first click/key also triggers it
+(function autoFS(){
+  var box=document.querySelector('.framebox');
+  function go(){ try{ if(!document.fullscreenElement && box.requestFullscreen){ box.requestFullscreen().catch(function(){}); } }catch(e){} }
+  window.addEventListener('load',function(){ setTimeout(go,300); });
+  ['pointerdown','mousedown','keydown','touchstart'].forEach(function(ev){ document.addEventListener(ev,function h(){ go(); ['pointerdown','mousedown','keydown','touchstart'].forEach(function(e2){document.removeEventListener(e2,h);}); },{once:true}); });
+})();
 document.getElementById('fsBtn').addEventListener('click',function(){
   var box=document.querySelector('.framebox');
   if(document.fullscreenElement){document.exitFullscreen();}
