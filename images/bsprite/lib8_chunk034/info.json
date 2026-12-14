@@ -1,0 +1,183 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 14,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 14
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 14
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 7,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 12
+  },
+  {
+   "index": 8,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 11,
+   "h": 14
+  },
+  {
+   "index": 9,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 12
+  },
+  {
+   "index": 10,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 12
+  },
+  {
+   "index": 11,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 12,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  },
+  {
+   "index": 13,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 9,
+   "h": 11
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 58,
+ "pixel_format": -30584,
+ "palette_count": 1,
+ "colors_per_palette": 8,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FFCE6232",
+   "FFEA8E56",
+   "FF96361A",
+   "FFECF1DB",
+   "FFDEE2CE",
+   "FF929388",
+   "FF52290C"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  105,
+  189,
+  191,
+  275,
+  277,
+  279,
+  281,
+  353,
+  430,
+  514,
+  598,
+  600,
+  602
+ ],
+ "end_pos": 776,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  105,
+  84,
+  2,
+  84,
+  2,
+  2,
+  2,
+  72,
+  77,
+  84,
+  84,
+  2,
+  2,
+  50
+ ]
+}

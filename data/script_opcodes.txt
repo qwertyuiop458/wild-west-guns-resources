@@ -1,0 +1,271 @@
+Каталог опкодов скриптового VM уровней (e.B() — длины payload, e.W() — исполнитель, e.java:6340+).
+Команда: u8 opcode + payload. Layout — последовательность чтений из потока в e.W().
+Опкодов с известной длиной payload (таблица B()): 77. Обработано в W(): 89.
+Неизвестные/необработанные опкоды payload просто пропускаются (длина из таблицы B()).
+
+op 0    payload 0B | layout: нет чтений (no-op)
+        код: g.void_c(m21.r)
+op 1    payload 0B | layout: нет чтений (no-op)
+op 2    payload 0B | layout: нет чтений (no-op)
+        код: m26.void_a(m26.s + var_int_arr_p[n22], m26.t + var_int_arr_q[n22])
+        код: var_h_a == null) break
+op 5    payload 0B | layout: нет чтений (no-op)
+        код: e.a(var_m_arr_c[n5], 8, true)
+        код: var_c_a.void_b(1002)
+op 11   payload 4B | layout: s16, s16 | всего в скриптах: 464
+        камера/герой -> (x,y) абс.; var_int_M/N=x<<8,y<<8, var_int_L=3
+        код: var_int_L = 3
+op 12   payload 4B | layout: s16, s16
+        камера/герой -> (x-320,y-320) (центровка карты 320px)
+        код: var_int_M = (short)r4.int_a(2) - 320 << 8
+        код: var_int_N = (short)r4.int_a(2) - 320 << 8
+op 13   payload 5B | layout: u8, skip4 | всего в скриптах: 35
+        активировать объект [idx u8] как l: e.a(l,false,0), void_h(6); +4 байта пропуск
+        код: e.a((l)m2, false, 0)
+        код: e.void_h(6)
+op 21   payload 4B | layout: s16, s16, s16, s16 | всего в скриптах: 2685
+        вести ЭТОТ объект в (x+var_int_O, y+var_int_P) — ходьба к точке
+        код: var_n_c == var_m_arr_arr_a[co][n5]) {
+        код: r5.int_a(2) << 8) + var_int_O + 0 * ++dV, ((short)r6.int_a(2) << 8)
+op 22   payload 2B | layout: s16 | всего в скриптах: 2211
+        g-объекту: кадр анимации = s16 (void_b) + void_n()
+op 23   payload 4B | layout: u32, u8, u8 | всего в скриптах: 13
+        l-объекту: биты u32 — bit23: e.a(m,8,true); bit0: состояние 1; bit4: состояние 2
+        код: r9.int_a(4)
+        код: e.a((m)l2, 8, true)
+op 24   payload 4B | layout: u32, u8, u8
+        l-объекту наоборот: bit23: e.a(m,8,false); bit0: k(1); bit4: k(2)
+        код: r10.int_a(4)
+        код: e.a((m)l3, 8, false)
+op 31   payload 4B | layout: skip4
+        пропуск 4 байт (no-op)
+op 32   payload 2B | layout: skip2
+        пропуск 2 байт (no-op)
+op 34   payload 4B | layout: s16, s16
+        пропуск: 2×s16 ignored
+        код: r26.int_a(2)
+        код: r26.int_a(2)
+op 35   payload 6B | layout: s16, s16, s16
+        пропуск: 3×s16 ignored
+        код: r27.int_a(2)
+        код: r27.int_a(2)
+op 36   payload 8B | layout: s16, s16, s16, s16
+        пропуск: 4×s16 ignored
+        код: r28.int_a(2)
+        код: r28.int_a(2)
+op 37   payload 2B | layout: s16
+        void_j(s16,0): cP=0 (состояние/сцена)
+        код: e.void_j((short)r20.int_a(2), 0)
+op 38   payload 4B | layout: s16, s16
+        void_j(s16,s16): cP=второй s16
+        код: e.void_j((short)r21.int_a(2), (short)r22.int_a(2))
+op 39   payload 6B | layout: s16, s16, s16
+        void_j(s16,s16): cP=второй s16 (третий ignored)
+        код: r24.int_a(2)
+        код: e.void_j((short)r23.int_a(2), (short)r25.int_a(2))
+op 41   payload 4B | layout: skip4
+        пропуск 4 байт (no-op)
+op 42   payload 2B | layout: skip2
+        пропуск 2 байт (no-op)
+op 43   payload 4B | layout: skip4
+        пропуск 4 байт (no-op)
+op 44   payload 4B | layout: skip4
+        пропуск 4 байт (no-op)
+op 101  payload 5B | layout: u8, s16, s16 | всего в скриптах: 414
+        диалог: e.void_a(textId u8, s16, s16)
+        код: 30.int_a(2)))
+op 102  payload 5B | layout: s16, s16, u8 | всего в скриптах: 1089
+        диалог с паузой [PAUSE_DIALOG]: var_int_B=s16 (0=>-1), void_a(1,s16,0)
+        код: var_int_aA == 0) {
+        код: var_int_B = -1
+op 103  payload 3B | layout: s16, u8 | всего в скриптах: 145
+        var_int_E=s16, var_int_aI=u8 (состояние NPC/диалога)
+op 104  payload 3B | layout: s16, u8 | всего в скриптах: 105
+        e.D(s16) + пропуск u8 (стадия диалога/квеста)
+        код: e.D(s)
+op 105  payload 3B | layout: u8, s16
+        i.b(u8, s16) — операция с предметом инвентаря
+op 106  payload 3B | layout: s16, u8 | всего в скриптах: 1702
+        объекту s16: флаг bit8 вкл/выкл по u8 (e.b)
+        код: e.b((int)s, 8, n5 == 1)
+op 107  payload 3B | layout: s16, u8 | всего в скриптах: 259
+        объекту s16: флаг 8192 вкл/выкл по u8 (e.b)
+        код: e.b((int)s, 8192, n5 == 1)
+op 108  payload 8B | layout: s16, s16, s16, s16 | всего в скриптах: 3
+        var_int_arr_r=(s16,s16) + e.void_a(8,...) — параметры окна диалога
+        код: var_int_arr_r = null
+        код: var_int_arr_r = new int[2]
+op 109  payload 2B | layout: s16 | всего в скриптах: 1
+        показать строку из lib2 (s16 id) баннером bq=1
+        код: e.java_lang_String_a((short)r45.int_a(2))
+        код: e.void_a(1, 1)
+op 110  payload 2B | layout: s16 | всего в скриптах: 35
+        объекту s16: e.d(id,true) — активировать/показать
+        код: e.d((int)((short)r46.int_a(2)), true)
+op 111  payload 3B | layout: s16, u8 | всего в скриптах: 5
+        n-объекту (x=9) id: params[11]=u8
+        код: e.m_a(s)
+op 112  payload 5B | layout: s16, u8, u8, u8 | всего в скриптах: 71
+        объект s16: e.a(obj, u8, u8, u8) — задать состояние/позицию
+        код: r48.int_a(2)
+        код: e.a(e.m_a(s), n5, n16, n15)
+op 120  payload 5B | layout: s16, s16, u8 | всего в скриптах: 37
+        e.r(u8) после 2 ignored s16 (r() — внутр. режим)
+        код: r43.int_a(2)
+        код: r43.int_a(2)
+op 121  payload 3B | layout: u8, s16 | всего в скриптах: 82
+        var_boolean_H=флаг; var_int_aE=s16 (0,-1,...) — режим кат-сцены
+        код: r44.int_a(2)
+        код: var_int_aE = s
+op 122  payload 1B | layout: u8 | всего в скриптах: 6
+        c.var_boolean_b=флаг (режим дуэли включён), c.var_int_c=90
+        код: var_int_c = 90
+op 123  payload 4B | layout: s16, s16 | всего в скриптах: 13
+        n-объекту s16: var_short_f=0; e.void_a(10,id,s16) — цель/атака
+        код: r49.int_a(2)
+        код: e.m_a(s)
+op 124  payload 2B | layout: нет чтений (no-op) | всего в скриптах: 1
+        no-op (в таблице длин 2B — пропуск)
+op 125  payload 2B | layout: u8, u8, u8 | всего в скриптах: 133
+        музыка/звук: void_a или e.e(1,...) по id u8 и флагу u8
+op 126  payload 0B | layout: нет чтений (no-op) | всего в скриптах: 93
+        var_boolean_g=true
+        код: var_boolean_g = true
+op 127  payload 0B | layout: нет чтений (no-op)
+        toggle c.var_boolean_a (музыка)
+        код: var_boolean_a = !c.var_boolean_a
+op 128  payload 3B | layout: u8, s16 | всего в скриптах: 17
+        var_int_aJ=u8, var_int_aK=s16; e.void_k(0,0)
+        код: e.void_k(0, 0)
+op 129  payload 2B | layout: s16 | всего в скриптах: 33
+        ignored s16
+        код: r17.int_a(2)
+op 130  payload 4B | layout: u8, u8, s16 | всего в скриптах: 3
+        var_int_aG=u8, aF=u8, aH=s16; c.var_boolean_a=true
+        код: var_int_aH = (short)r16.int_a(2)
+        код: var_boolean_a = true
+op 131  payload 0B | layout: нет чтений (no-op) | всего в скриптах: 7
+        e.F(0) (сброс/переход)
+        код: e.F(0)
+op 132  payload 1B | layout: u8 | всего в скриптах: 7
+        e.void_a(14,u8,0); void_a(4,false) — музыкальный трек
+        код: e.void_a(14, n7, 0)
+        код: e.void_a(4, false)
+op 133  payload 2B | layout: s16 | всего в скриптах: 1
+        dr=s16
+op 134  payload 5B | layout: u8, s16, s16 | всего в скриптах: 2
+        dN=u8; var_int_arr_arr_a[dN]=(s16,?,s16,var_int_q) — параметры сцены
+        код: e.var_int_arr_arr_a[e.dN][0] = (short)r15.int_a(2)
+        код: e.var_int_arr_arr_a[e.dN][2] = (short)r15.int_a(2)
+op 135  payload 5B | layout: s16, s16, u8 | всего в скриптах: 3
+        ДУЭЛЬ: dO=s16 (противник?), dQ=s16 (предмет?), пропуск u8
+        код: r18.int_a(2)
+        код: r18.int_a(2)
+op 136  payload 4B | layout: s16, s16 | всего в скриптах: 3
+        ДУЭЛЬ итог: dP=s16; победа -> e.void_g(dP) награда, i.void_b(1007/1009)
+        код: r19.int_a(2)
+        код: r19.int_a(2)
+op 137  payload 2B | layout: u8, u8 | всего в скриптах: 137
+        сброс l-объектов уровня + c.void_b(1002) (2 u8 пропуска)
+op 138  payload 0B | layout: нет чтений (no-op) | всего в скриптах: 3
+        toggle var_boolean_I
+        код: var_boolean_I = !var_boolean_I
+op 139  payload 3B | layout: s16 | всего в скриптах: 215
+        e.void_k(s16, u8) — стадия квеста/события
+        код: e.void_k((short)r12.int_a(2), r13.var_byte_arr_a[r13.var_int_a++])
+op 140  payload 4B | layout: s16, u8, u8 | всего в скриптах: 38
+        e.void_a(18,s16,0); счётчик var_int_aM++, var_int_aN=u8 после флага
+        код: e.void_a(5, false)
+        код: e.void_a(18, (int)((short)r11.int_a(2)), 0)
+op 141  payload 1B | layout: u8 | всего в скриптах: 6
+        e.E(u8)
+op 142  payload 1B | layout: u8 | всего в скриптах: 2
+        var_boolean_e=флаг
+op 143  payload 2B | layout: s16 | всего в скриптах: 16
+        код: e.d((int)((short)r47.int_a(2)), false)
+op 144  payload 1B | layout: u8 | всего в скриптах: 4
+        var_int_X=u8 -> n.D = var_int_arr_y[x-1]-1 (целевой кадр/точка)
+        код: var_int_X == 0) {
+op 145  payload 0B | layout: нет чтений (no-op) | всего в скриптах: 4
+        toggle var_boolean_i
+        код: var_boolean_i = !var_boolean_i
+op 146  payload 1B | layout: u8 | всего в скриптах: 2
+        var_boolean_j=флаг
+op 147  payload 4B | layout: s16, s16 | всего в скриптах: 3
+        ignored s16×2
+        код: r14.int_a(2)
+        код: r14.int_a(2)
+op 148  payload 1B | layout: u8 | всего в скриптах: 7
+        var_boolean_c=флаг; var_boolean_w=true
+        код: var_boolean_w = true
+op 149  payload 1B | layout: u8 | всего в скриптах: 2
+        cP=u8
+op 150  payload 1B | layout: u8 | всего в скриптах: 2
+        деньги: var_int_F += aT (aT из c.var_int_b по u8), e.E()
+        код: var_int_b = 0
+        код: var_int_F = c.var_int_b += aT
+op 151  payload 0B | layout: skip12 | всего в скриптах: 1
+        конец диалога: сброс var_int_E/aI/aJ/aK, e.d(true), void_a(12)
+        код: var_boolean_au = true
+        код: var_int_E = -1
+op 152  payload 1B | layout: u8 | всего в скриптах: 26
+        var_boolean_d=флаг
+op 153  payload 1B | layout: u8 | всего в скриптах: 6
+        var_boolean_aw=флаг
+op 154  payload 1B | layout: u8 | всего в скриптах: 3
+        var_int_aM += u8 (счётчик)
+op 200  payload 1B | layout: u8 | всего в скриптах: 207
+        n-объекту: b(u8,true) — режим/состояние
+op 201  payload 5B | layout: s16, u8, s16 | всего в скриптах: 3
+        n.a(this, s16, u8, s16)
+op 202  payload 2B | layout: s16 | всего в скриптах: 28
+        l: void_j(s16)
+        код: l4.void_j((short)r42.int_a(2))
+op 203  payload 1B | layout: u8 | всего в скриптах: 3
+        l: void_i(u8)
+op 204  payload 2B | layout: s16 | всего в скриптах: 68
+        n.void_b(l-объект x=5) — связь с героем/NPC
+op 205  payload 2B | layout: s16 | всего в скриптах: 10
+        l: var_short_d=s16
+        код: r52.int_a(2)
+        код: var_short_d = (short)n5
+op 206  payload 1B | layout: u8 | всего в скриптах: 18
+        n.n(u8)
+op 207  payload 2B | layout: s16 | всего в скриптах: 452
+        i-предмету s16: a(Vector_b, l) — выдать предмет
+op 208  payload 1B | layout: u8 | всего в скриптах: 6
+        e.a(this, u8) — задать параметр объекта
+op 209  payload 2B | layout: u8, u8 | всего в скриптах: 2
+        объекту: бит (1<<u8) по флагу u8 — e.a(m,bitmask,bool)
+        код: e.a(m16, n5, n12 == 1)
+op 210  payload 3B | layout: s16, u8
+        ignored s16 + u8; var_n_c=этот n (фокус кат-сцены), var_boolean_aC=true
+        код: r41.int_a(2)
+        код: var_boolean_aC = true
+op 211  payload 2B | layout: s16
+        l(x=5): params[11]=s16
+op 212  payload 4B | layout: s16, s16 | всего в скриптах: 2
+        var_l_n=этот l; var_int_aP/aQ=s16,s16 (цель камеры)
+        код: var_l_n = (l)var_m_arr_arr_a[co][n5]
+        код: var_int_aP = (short)r40.int_a(2)
+op 213  payload 1B | layout: u8 | всего в скриптах: 7
+        g-объекту видимость по u8: -1 скрыть, 0 показать, 1/2 — g.void_c(r,1|2)
+        код: g.void_c(m21.r)
+op 214  payload 3B | layout: u8, s16 | всего в скриптах: 8
+        n-связь: при u8=1 n.c(otherN), иначе n.void_N()
+        код: r53.int_a(2)
+        код: e.m_a(n5)
+op 215  payload 0B | layout: нет чтений (no-op) | всего в скриптах: 1
+        n.W()
+op 216  payload 1B | layout: u8 | всего в скриптах: 4
+        c.var_boolean_c = (u8==1)
+        код: var_boolean_c = true
+        код: var_boolean_c = false
+op 217  payload 1B | layout: u8 | всего в скриптах: 23
+        i.var_boolean_a = (u8!=0); var_boolean_w=true
+        код: var_boolean_w = true
+        код: var_int_Z = -1
+op 218  payload 0B | layout: нет чтений (no-op)
+        l.void_t()
+        код: l5.void_t()
+        код: e.void_c(n9, n8, n2)

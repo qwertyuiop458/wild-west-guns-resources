@@ -1,0 +1,137 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 7,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 17,
+   "h": 44
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 4,
+   "h": 29
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 41,
+   "h": 42
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 51,
+   "h": 23
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 51,
+   "h": 33
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 51,
+   "h": 33
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 51,
+   "h": 36
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 37,
+ "pixel_format": -30584,
+ "palette_count": 2,
+ "colors_per_palette": 15,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF111113",
+   "FF79441A",
+   "FF5C3415",
+   "FF363837",
+   "FFF7A866",
+   "FFA4967C",
+   "FF464845",
+   "FFBE8335",
+   "FF434343",
+   "FF756B61",
+   "FFFFFFFD",
+   "FF5E6C52",
+   "FFB7D6D5",
+   "FF1C1F24"
+  ],
+  [
+   "00FF00FF",
+   "FF242428",
+   "FFCC8B58",
+   "FF9B6235",
+   "FF363837",
+   "FFFFE4BA",
+   "FFFFE7BB",
+   "FFBB9974",
+   "FFEAAD5D",
+   "FF997070",
+   "FFF6E17C",
+   "FFFFFFFD",
+   "FF5E6C52",
+   "FFB7D6D5",
+   "FF1C1F24"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  374,
+  432,
+  1293,
+  1880,
+  2722,
+  3564
+ ],
+ "end_pos": 4659,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  374,
+  58,
+  861,
+  587,
+  842,
+  842,
+  918
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 5,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 15
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 15
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 17
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 21
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 31,
+ "pixel_format": -30584,
+ "palette_count": 3,
+ "colors_per_palette": 6,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF222531",
+   "FF404451",
+   "FF090C15",
+   "FF696D80",
+   "FF8F95AB"
+  ],
+  [
+   "00FF00FF",
+   "FF222531",
+   "FF535867",
+   "FF090C15",
+   "FFF0B040",
+   "FFF8F090"
+  ],
+  [
+   "00FF00FF",
+   "FF686868",
+   "FF848484",
+   "FF505050",
+   "FFAAAAAA",
+   "FFCACACA"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  173,
+  353,
+  523,
+  642
+ ],
+ "end_pos": 950,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  173,
+  180,
+  170,
+  119,
+  189
+ ]
+}

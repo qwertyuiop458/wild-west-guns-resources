@@ -1,0 +1,223 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 17,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 12
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 14
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 17
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "index": 7,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 15
+  },
+  {
+   "index": 8,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "index": 9,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 14
+  },
+  {
+   "index": 10,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "index": 11,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "index": 12,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "index": 13,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "index": 14,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "index": 15,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 17,
+   "h": 12
+  },
+  {
+   "index": 16,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 17,
+   "h": 12
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 67,
+ "pixel_format": -30584,
+ "palette_count": 2,
+ "colors_per_palette": 8,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF321B13",
+   "FF030A0A",
+   "FF050606",
+   "FF62321A",
+   "FF974947",
+   "FF622E1E",
+   "FFF6C27A"
+  ],
+  [
+   "00FF00FF",
+   "FF7C421A",
+   "FF030A0A",
+   "FF050606",
+   "FFF5AB50",
+   "FFF2E193",
+   "FFF5AB50",
+   "FFFFFFFF"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  119,
+  238,
+  322,
+  420,
+  533,
+  635,
+  718,
+  823,
+  928,
+  1012,
+  1095,
+  1178,
+  1261,
+  1366,
+  1456,
+  1558
+ ],
+ "end_pos": 1831,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  119,
+  119,
+  84,
+  98,
+  113,
+  102,
+  83,
+  105,
+  105,
+  84,
+  83,
+  83,
+  83,
+  105,
+  90,
+  102,
+  102
+ ]
+}

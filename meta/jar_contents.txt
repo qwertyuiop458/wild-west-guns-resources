@@ -1,0 +1,74 @@
+Содержимое JAR (69 файлов). Реестр файла «999»: 46 записей (u32 count; на запись: u32 type, имя файла, u32 size).
+Сверка размеров реестра с фактическими файлами JAR:
+
+type=1  0        size=45      факт=45      OK
+type=1  1        size=667     факт=667     OK
+type=1  2        size=120293  факт=120293  OK
+type=1  3        size=22481   факт=22481   OK
+type=1  4        size=199456  факт=199456  OK
+type=1  5        size=1242    факт=1242    OK
+type=1  6        size=187410  факт=187410  OK
+type=3  6.1      size=250346  факт=250346  OK
+type=3  6.2      size=287970  факт=287970  OK
+type=3  6.3      size=224413  факт=224413  OK
+type=1  7        size=574     факт=574     OK
+type=1  8        size=297776  факт=297776  OK
+type=3  8.1      size=74129   факт=74129   OK
+type=1  9        size=282447  факт=282447  OK
+type=3  9.1      size=160022  факт=160022  OK
+type=2  10       size=3421    факт=3421    OK
+type=2  11       size=70412   факт=70412   OK
+type=2  12       size=57359   факт=57359   OK
+type=2  13       size=59162   факт=59162   OK
+type=2  14       size=35740   факт=35740   OK
+type=2  15       size=29643   факт=29643   OK
+type=2  16       size=11485   факт=11485   OK
+type=2  17       size=6062    факт=6062    OK
+type=2  18       size=7409    факт=7409    OK
+type=2  19       size=1037    факт=1037    OK
+type=2  20       size=286766  факт=286766  OK
+type=4  20.1     size=286745  факт=286745  OK
+type=4  20.2     size=143373  факт=143373  OK
+type=2  21       size=258046  факт=258046  OK
+type=4  21.1     size=258025  факт=258025  OK
+type=4  21.2     size=129013  факт=129013  OK
+type=2  22       size=249665  факт=249665  OK
+type=4  22.1     size=62413   факт=62413   OK
+type=2  23       size=288065  факт=288065  OK
+type=4  23.1     size=72013   факт=72013   OK
+type=2  24       size=126947  факт=126947  OK
+type=2  25       size=64472   факт=64472   OK
+type=2  26       size=184932  факт=184932  OK
+type=2  27       size=47652   факт=47652   OK
+type=2  28       size=75460   факт=75460   OK
+type=2  29       size=283750  факт=283750  OK
+type=4  29.1     size=271440  факт=271440  OK
+type=4  29.2     size=247637  факт=247637  OK
+type=2  30       size=182011  факт=182011  OK
+type=2  31       size=1127    факт=1127    OK
+type=2  32       size=46      факт=46      OK
+
+Остальные файлы JAR:
+
+GloftWWGU.class                823 байт
+a.class                        5717 байт
+b.class                        36080 байт
+c.class                        8153 байт
+d.class                        1320 байт
+dataIGP                        68477 байт
+e.class                        158262 байт
+f.class                        6882 байт
+g.class                        7882 байт
+h.class                        17952 байт
+i.class                        12127 байт
+icon.png                       5370 байт
+j.class                        37104 байт
+k.class                        1312 байт
+l.class                        57375 байт
+m.class                        7779 байт
+n.class                        52882 байт
+o.class                        13575 байт
+p.class                        27674 байт
+q.class                        2981 байт
+r.class                        797 байт
+META-INF/MANIFEST.MF           454 байт

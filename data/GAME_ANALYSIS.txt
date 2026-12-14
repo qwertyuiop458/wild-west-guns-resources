@@ -1,0 +1,95 @@
+WILD WEST GUNS (Gameloft, MIDlet 1.1.0, mob.ua) — анализ игры
+======================================================================
+
+Общее устройство (по декомпилированному коду, code/src/):
+- GloftWWGU — MIDlet; p (Canvas) — база: загрузка паков из JAR (файлы 0–32*, реестр 999),
+  PPMd-распаковка lib28, шум/тригонометрия (lib1), ввод; e — главный движок (13k строк):
+  состояния игры, меню, уровни, скриптовый VM, диалоги, сохранения (RMS «WWG»);
+  j — спрайтовый движок BSprite v5; h — аниматор спрайта; q — звук; b — промо-каталог dataIGP;
+  сущности: m -> g (спрайт) -> l (актёр) -> n (NPC/враг) -> c (особый n); f (декор, от m); i — предмет.
+- Шрифты: lib3 (2 атласа-глифа j_a(0/1) + таблица перекодировки short[641] в chunk003;
+  таблица применяется j.a(short[]), отрисовка текста — j.a(Graphics,String,...)).
+- Сейв (RMS «WWG»): запись 1 — служебный буфер; запись 2+slot — сохранение: поток
+  типизированных полей (e.a(tag,value)): уровень/состояние мира, параметры актёра (a(56,...)),
+  инвентарь (a(100,...), a(102,...)), деньги var_int_F (a(38,...) в void_d), флаги a(140..151).
+
+СЮЖЕТ И ГЛАВЫ (тексты lib2_chunk001–005; UI-строки — lib2_chunk000)
+
+Глава 1 (lib2_chunk001): персонажи: Eli Moore, Akara, Charsi, Meshif, Sheriff Judd Wade, Jerhyn, Bennett, Beggar, Deputy Sheriff, Woman, Jack Barnes, HUNTER, Colin Bailey, Henry Mason, Mac Bradbury, Wendy Bailey
+  - Fist Fight
+  - Win the fist fight.
+  - Get a Horse from the Ranch
+  - Get a horse from the ranch.
+  - Find help in town!
+  - Get a horse!
+  - Find \1Eli Moore\0 to get a horse.
+
+Глава 2 (lib2_chunk002): персонажи: Jane, Gorgen, Drake, Kate, Bosh, Kevin, Jack Barnes, Doctor Oakley, Jeff Moth, Frid, Weismann, Roskey, Chill, Sheriff, Bandit, Find Someone in Town and Get Information about the Doctor
+  - Find Someone in Town and Get Information about the Doctor
+  - Find a man or woman in town and get information about the doctor.
+  - Get information in town!
+  - Take my flask up \1to the lake\0 and get me some water.
+  - Reach the lake!
+  - Defeat the gang!
+  - Get some water!
+
+Глава 3 (lib2_chunk003): персонажи: Preston Sirk, Buck Good, Follower, Turner, James, Jerkey, Dell, Beggar, Deputy Sheriff, Jack Barnes, Phosphate, Bandit Boss, Find a Phosphorous Coin and join the Phosphorous community., Get out of there now!, \1Touch up, left, right and down on the virtual D-Pad\0 to move. \1Touch up-left, up-right, down-left, down-right\0 to move diagonally., Get the Phosphorous Coin
+  - Find a Phosphorous Coin and join the Phosphorous community.
+  - Get out of there now!
+  - Get the Phosphorous Coin
+  - Get the Phosphorous Coin.
+  - Find Buck
+  - Find someone who has information about Phosphorous in the north.
+  - Malachy!! Get out here! 
+
+Глава 4 (lib2_chunk004): персонажи: Jack Barnes, Ghost, Man in Darkness, Charlie, Jenson, Bandit, William Barnes, Find the Man Who Walks in Darkness, Enter the gold mine and find the way., Follow the ghost., Talk with the man., Ghost, Howdy, stranger., Where did you come from?, Where did any of us come from?, Who are you? Are you a ghost?
+  - Find the Man Who Walks in Darkness
+  - Talk with the man.
+  - Find 5 herbs.
+  - Explore this cave. Bring me 5 nightshade plants. 
+  - Go, Jack Barnes. I will say no more until you return.
+  - Go back to the man.
+  - Find the bad guy!
+
+Глава 5 (lib2_chunk005): персонажи: Eli Moore, Catherine, Charsi, Meshif, Sheriff Judd Wade, Jerhyn, Bennett, Beggar, Deputy Sheriff, Woman, Jack Barnes, Anthony, Colin Bailey, Henry Mason, Mac Bradbury, Wendy Bailey
+  - Rescue Catherine
+  - Rescue Catherine from 3 battles.
+  - \1The cemetery...\0 Find me...
+  - Head southeast.
+  - Go to the cemetery.
+  - Defeat all the bandits.
+  - Defeat all the bandits.
+
+СТРУКТУРА УРОВНЕЙ
+Уровень N (1–8): объекты lib(10+N) chunk0, скрипт chunk1, карта lib(19+N) (тайлы 30×30, фоны lib30 chunk[N-1]), setup lib31 chunk[N-1]; бонусный уровень — lib19 + карта lib27, спрайты lib6_chunk032.
+ур.  объектов волн  подсоб.  действий  команд  m1(декор) записей lib31
+1    2297     163   718      1885      2804    1483      2
+2    1655     148   752      1943      2686    1043      5
+3    1920     135   502      1700      2525    1271      3
+4    1248     57    310      884       1347    808       1
+5    1058     44    211      716       1188    753       3
+6    536      10    57       97        147     399       18
+7    314      14    36       68        82      253       10
+8    294      5     50       65        132     170       3
+бон  13       1     13       47        86      4         —
+
+КАРТЫ: 8 карт lib20–27: группы [ширина×высота в тайлах 30px][тайлмап][флаги flip]; два тайловых слоя движка (задний/передний), тайлсеты lib29 (см. NAMES.md — какой слой какой карте).
+
+ЗВУК (lib28, PPMd): 25 MIDI + 23 WAV; имена MIDI сверены с track-name внутри файлов:
+  title, horse, action, start, complete, failed, d_normal, d_normal, d_normal2, d_tension, d_tension, dead, amb1, amb1a, amb1b, amb1c, amb1d, amb2a, amb2b, amb2c, amb2d, amb3a, amb3b, amb3c, amb3
+  расхождений имён: 0
+  Музыкальные темы: title, horse (езда), action (бой), start/complete/failed (джинглы), d_normal/d_normal2/d_tension (ДУЭЛЬ: спокойная/натянутая фазы), amb1(a-d)/amb2a-d/amb3(a-c)/amb3 (эмбиент локаций).
+
+СИСТЕМЫ (по коду и текстам)
+- Бой: кулачный бой (глава 1, «Fist Fight»), стрельба, дуэль-режим: прицельная область по D-Pad,
+  выстрел по иконке пистолета, слабое место — сердце (lib2_chunk000:078); скрипт: опкоды 135/136, 122.
+- Диалоги/квесты: скриптовый VM (op 101/102/109/140...), тексты lib2 с разметкой \1..\0 (акцент/цель).
+- Инвентарь: класс i (предметы, опкоды 105/207), деньги var_int_F (опкод 150).
+- Лошадь: трек 'horse', g-прототип type 8, спрайты в lib6_chunk002.
+- Промо: dataIGP (b.java) — каталог других игр Gameloft с баннерами, иконками и скриншотами 320×240.
+- Скриптовый VM: волны (delay) -> подсобытия (kind/arg) -> действия (time) -> команды; движение камеры
+  и NPC-интерполяция (опкоды 11/12/21 + void_c), кат-сцены (op 210 фокус на n, 212 цель камеры).
+- Шрифты и перекраски: lib3 + lib7 (перекраска палитры спрайтов по событиям сезонов/скинов).
+
+Файлы анализа: data/entity_types.txt, data/script_opcodes.txt, data/lib31_fields.txt,
+data/dataIGP_catalog.txt, data/dataIGP_entries.txt; дампы уровней data/libNN_*.

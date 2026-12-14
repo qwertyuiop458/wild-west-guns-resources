@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wild West Guns — live-трансляция игры</title>
+<style>
+:root{--bg:#17100a;--panel:#241809;--panel2:#2e2010;--ink:#f0dfbb;--muted:#b89b6d;--gold:#d9a441;--gold2:#8a5a1d;--line:#4a3517;--paper:#efe3c2;--red:#e04a3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{padding:28px 20px 18px;text-align:center;border-bottom:3px double var(--gold2);background:radial-gradient(ellipse at 50% -40%,#4a2f10,var(--bg) 70%)}
+h1{margin:6px 0 4px;font-size:32px;letter-spacing:2px;color:var(--paper);text-transform:uppercase}
+.sub{color:var(--muted);font-style:italic}
+main{max-width:1000px;margin:0 auto;padding:24px 18px 60px}
+.live{display:inline-block;background:var(--red);color:#fff;font-weight:700;border-radius:14px;padding:2px 12px;font-size:14px;letter-spacing:1px}
+.status{margin:14px 0;color:var(--muted)}
+.status b{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#241809;border:2px solid var(--gold);border-radius:8px;padding:12px 22px;font-size:18px;font-weight:700;text-decoration:none;margin:6px 4px}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:none;color:var(--gold)}
+.framebox{margin-top:18px;border:2px solid var(--gold2);border-radius:10px;overflow:hidden;background:#000}
+iframe{width:100%;height:640px;border:0;display:block}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px;color:var(--muted)}
+.note b{color:var(--ink)}
+code{background:var(--panel2);padding:1px 6px;border-radius:4px;color:var(--gold)}
+a.back{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div><span class="live">● LIVE</span></div>
+  <h1>Wild West Guns — трансляция</h1>
+  <div class="sub">оригинальный JAR в J2ME-эмуляторе MicroEmulator, игра идёт в прямом эфире</div>
+</header>
+<main>
+  <p class="status">Статус стрима: <b id="st">проверка…</b></p>
+  <p>
+    <a class="btn" href="http://127.0.0.1:6080/vnc.html?autoconnect=1&amp;resize=scale" target="_blank" rel="noopener">▶ Смотреть трансляцию (noVNC)</a>
+    <a class="btn ghost" href="index.html">← На главную галерею</a>
+  </p>
+  <div class="framebox">
+    <iframe src="http://127.0.0.1:6080/vnc.html?autoconnect=1&amp;resize=scale" title="Live-трансляция Wild West Guns" allowfullscreen></iframe>
+  </div>
+  <div class="note">
+    <b>Как устроена трансляция:</b> игра запущена из неизменённого оригинального <code>360x640-wild-west-guns.jar</code>
+    в эмуляторе MicroEmulator (Xvfb&nbsp;:99 → x11vnc :5900 → websockify/noVNC :6080).
+    GitHub Pages — статический хостинг, поэтому сам видеопоток идёт через noVNC по адресу
+    <code>http://127.0.0.1:6080/vnc.html</code>, а эта страница на GitHub — постоянная ссылка на стрим.
+    Управление в игре: экранные кнопки (D-pad, атака, лошадь) — они же кликабельны мышью в трансляции.
+  </div>
+  <p><a class="back" href="index.html">← Все ресурсы игры: графика, звуки, карты, вики</a></p>
+</main>
+<script>
+(function(){
+  var el=document.getElementById('st');
+  var ctl=('AbortController' in window)?new AbortController():null;
+  var t=ctl?setTimeout(function(){ctl.abort()},3000):null;
+  fetch('http://127.0.0.1:6080/vnc.html',{signal:ctl?ctl.signal:undefined})
+    .then(function(r){ if(t)clearTimeout(t); el.textContent=r.ok?'🟢 онлайн — игра идёт, нажимай «Смотреть трансляцию»':'🟡 noVNC ответил, но запуск не готов'; })
+    .catch(function(){ el.textContent='⚪ локальный стрим недоступен с этой страницы (он работает внутри DeepAI-вкладки того же компьютера)'; });
+})();
+</script>
+</body>
+</html>

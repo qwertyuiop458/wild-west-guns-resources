@@ -1,0 +1,70 @@
+Каталог dataIGP (Gameloft promo browser, класс b): записи 0–1 декодированы по b.java.
+Запись 0 (b.java:595): служебный заголовок каталога.
+
+screen_i='320x_wide' flag_d=1 flag=0 version='2.2z' consumed=162 (expect 162)
+
+массив 0 (1 строк, b.java: arr_b/c/d/e + локальный):
+  'EN'
+
+массив 1 (3 строк, b.java: arr_b/c/d/e + локальный):
+  'GAN3'
+  'BLB3'
+  'FAF5'
+
+массив 2 (5 строк, b.java: arr_b/c/d/e + локальный):
+  'ZOM2'
+  'THM2'
+  'DIT2'
+  'FARM'
+  'WN'
+
+массив 3 (5 строк, b.java: arr_b/c/d/e + локальный):
+  'PP10'
+  'UNO2'
+  'ASBR'
+  'RF11'
+  'BS'
+
+массив 4 (5 строк, b.java: arr_b/c/d/e + локальный):
+  'WN'
+  'BS'
+  'PROMO'
+  'ZVIP'
+  'OP'
+
+Запись 1 (b.java case 1): таблица promo-текстов; ax = индекс языка (0..).
+ax=0: blob 713B, строк 32, разобрано ровно (783/785):
+  0: 'PLUNGE INTO MIAMI GANG LIFE!'
+  1: "WE'VE GOT A WHOLE NEW BAG OF BRICKS!"
+  2: 'DOMINATE THE STREET RACING SCENE'
+  3: 'SPECIAL OFFERS'
+  4: "WHAT'S NEW"
+  5: 'BESTSELLERS'
+  6: 'COMPLETE\nCATALOGUE'
+  7: 'DECOUVREZ TOUS LES AUTRES JEUX GAMELOFT, LES NOUVEAUTES, LE TOP, LES PROMOS ET BIEN PLUS ENCORE...'
+  8: 'VISIT YOUR GAME PORTAL TO DOWNLOAD MORE GAMELOFT GAMES!'
+  9: 'PRESS 5 TO VISIT!'
+  10: 'PRESS 5\nTO GET IT!'
+  11: 'PRESS OK TO VISIT!'
+  12: 'PRESS OK\nTO GET IT!'
+  13: 'SELECT'
+  14: 'BACK'
+  15: 'TOUCH HERE TO VISIT!'
+  16: 'TOUCH HERE\nTO GET IT!'
+  17: 'PRESS D-PAD OK TO VISIT!'
+  18: 'PRESS D-PAD OK TO GET IT!'
+  19: 'THIS WILL EXIT THE GAME!\nARE YOU SURE?'
+  20: 'ZOMBIE INFECTION 2'
+  21: "TEXAS HOLD'EM POKER 2"
+  22: 'DIAMOND TWISTER 2'
+  23: 'GREEN FARM'
+  24: 'MORE NEW GAMES'
+  25: 'PR. PERSIA: THE FORGOTTEN SANDS'
+  26: 'UNO SPIN'
+  27: "ASSASSIN'S CREED BROTHERHOOD"
+  28: 'REAL FOOTBALL'
+  29: 'MORE BESTSELLERS'
+  30: 'COMPLETE\nCATALOGUE'
+  31: 'LOADING'
+
+Записи 2–8 — картинки: entry2 баннер 255×57 + палитра; entry3 — 15 иконок; entry4 — 3 скриншота 320×240; entry5–8 — PNG-галереи (см. data/dataIGP_entries.txt).

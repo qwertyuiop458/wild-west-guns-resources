@@ -1,0 +1,192 @@
+000: Eli Moore
+001: Catherine
+002: Charsi
+003: Meshif
+004: Sheriff Judd Wade
+005: Jerhyn
+006: Bennett
+007: Beggar
+008: Deputy Sheriff
+009: Woman
+010: Jack Barnes
+011: Anthony
+012: Colin Bailey
+013: Henry Mason
+014: Mac Bradbury
+015: Wendy Bailey
+016: Trout Jennings
+017: Mister Billings
+018: Roland Butler
+019: Billings' Thugs
+020: Mysterious Messenger
+021: William Barnes
+022: Matthew
+023: Barnabe
+024: Wallace
+025: Douglas
+026: Cowboy
+027: Passersby
+028: Brian Carson
+029: Lucy
+030: Lily
+031: Mother Sarah
+032: Cushan
+033: Jack McCall
+034: Mrs. Barnes
+035: Mr. Barnes
+036: Doctor Oakley
+037: He got what he deserved.
+038: Let's get outta here now.
+039: Where am I?
+040: I'd better go find some help in town.
+041: \1Touch up, left, right and down on the virtual D-Pad\0 to move. \1Touch up-left, up-right, down-left, down-right\0 to move diagonally.
+042: This must be Olson's Hollow.
+043: Looks like this map is leading to a house in the middle of town...
+044: Rescue Catherine
+045: Rescue Catherine from 3 battles.
+046: My Home, My Love
+047: What's going on? 
+048: This is my house... 
+049: Aaargh! My head!
+050: (singing) Buffalo girl, won't you come out tonight... Come out tonight...?
+051: Catherine! Is that you?! How?! 
+052: Come to me, my darling...
+053: Where are you?
+054: \1The cemetery...\0 Find me...
+055: Hey! Barnes! Remember me, you dirt-bag?
+056: You... This can't be... You're...
+057: You ready to face your judgment?
+058: Catherine! You alright?
+059: I'm fine. But... Ahhhhhh... JACK!
+060: I won't let them hurt you! Not this time! 
+061: Jack! ... The way they're looking at me, Jack! ... Help!
+062: I'm here, darlin'... Everything's alright.
+063: Stay with me this time, Jack... Stay with me forev... Ahhhhh...!
+064: No one can hurt my family!
+065: Jack...
+066: Catherine...
+067: Do you remember, Jack...? The tree by the river...?
+068: Did you forget about me, Barnes?! Ha ha ha ha!
+069: Ha ha ha!
+070: No!
+071: Jack... Don't let them take me away...!
+072: Catherine!!!!!!!!
+073: No... This is... It's a nightmare... That's what this is.
+074: You need to wake up, Jack. You need to find your brother.
+075: Catherine... Where are you?
+076: He went out west. To the desert. He went to see the man of science. 
+077: The who? What are you talking about?
+078: \1Find Doctor Oakley\0, Jack... Save your brother...
+079: Catherine...!
+080: She's gone... I need to head out to the desert and find this Doctor Oakley.
+081: Head southeast.
+082: Go to the cemetery.
+083: Defeat all the bandits.
+084: Screams come from the farm.
+085: Defeat all the bandits.
+086: Screams come from the northeast.
+087: Defeat all the bandits.
+088: 
+089: Catherine, I'm sorry... I couldn't save you in time...
+090: I swear to you... Everyone who did this to you will pay!
+091: I'll hunt them down, every last one...
+092: This Doctor Oakley who lives out in the desert...
+093: Maybe I can get some information from the doctor about who hired these men.
+094: Rescue Brian
+095: Rescue Brian from his fate.
+096: THAT DAY...
+097: The name on this tombstone... Brian Carson...
+098: I know that name... 
+099: That day...!
+100: Brian took the fall!
+101: Brian, NO!
+102: 
+103: They're gonna punish Brian! ... It was just a prank!
+104: And I'm the one who did it! Not him! I've gotta save him!
+105: I've gotta save him!
+106: 
+107: You think that's funny what you did?
+108: We was just messin' around!
+109: Well you messed around with the wrong man!
+110: Defeat the bandits and rescue Brian.
+111: Say good night, kid!
+112: Stop it! Noooooooooooo!
+113: 
+114: Here we are - Olson's Hollow.
+115: Time to talk, Doc. My brother. Where is he?
+116: Your brother came to me. He said he was ill.
+117: But what ailed poor William was something beyond the reach of science, I'm afraid.
+118: When I told him there was nothing I could do to help him, he stormed off.
+119: He shouted, "If science can't save me, then perhaps faith can!"
+120: And he rode away, into the night.
+121: Bound for the bog to the southeast. To a community called Phosphorous.
+122: It's a strange community, run by a madman named Phosphate.
+123: He spouts nonsense about the social body, the great society, the One True Being... 
+124: I can show you the way. But first I need to rest. 
+125: Does this place have a cemetery, by any chance?
+126: Yup.
+127: Excellent! Let's meet there in a few hours. Then I'll take you to the bog.
+128: 
+129: FORGIVE ME
+130: This building... Looks like the place where my father used to work...
+131: Until they came... Those liars working for the bank... They came and they shot my old man right in front of me!
+132: And they called themselves good men... I was so angry! SO ANGRY!
+133: You! You took my boy!
+134: I'm sorry, ma'am...
+135: I lost my brother!
+136: My husband! How could you, you monster?!
+137: That's right, try to run!
+138: You're under arrest!
+139: End of the line!
+140: I'm sorry! Stay back!
+141: No!
+142: What's going on?! My head...!
+143: ... ...
+144: You wanna defeat me?
+145: My turn now!
+146: 
+147: Defeat everyone.
+148: Go to the church and donate money.
+149: Go east.
+150: What's going on? I can't control what's going on in my head.
+151: Because you've lost your heart. The gold mine has the answers you seek. 
+152: The gold mine... Where my brother went... 
+153: Go east.
+154: 
+155: THERE you are!
+156: I passed out in the cemetery. 
+157: Had a nightmare or something.
+158: Dreams are the whispers of the subconscious. 
+159: Walk it off! Get to the bog and find your brother!
+160: Thanks for everything, Doc. 
+161: Take care.
+162: 
+163: FINAL PLACE
+164: You know why this mine is sealed up?
+165: There was an accident long ago. A collapse.
+166: I need to get in there. It's important. 
+167: Then you'll need quite a lot of rotweed.
+168: Know where I might find some?
+169: South... \1Desert\0...  
+170: Wait ma'am! Can you tell me more? 
+171: Ma'am?
+172: Go to the desert.
+173: 
+174: I've gotta get into that mine.
+175: This is it. Time to get some answers. 
+176: 
+177: It's over. 
+178: I understand now.
+179: My son. 
+180: Mom.
+181: You look good, boy.
+182: Thanks, Pop.
+183: Glad you could make it, darling.
+184: I've missed you so much, Catherine. I'm sorry. For everything. 
+185: You ready to go home, brother?
+186: I'm ready... Let's go...
+187: Leave the Town
+188: Leave the desert!
+189: Go to the entrance of the gold mine.
+190: Go northeast.
+191: Go south.

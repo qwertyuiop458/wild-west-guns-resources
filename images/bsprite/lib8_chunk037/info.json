@@ -1,0 +1,179 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 11,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 21
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 21,
+   "h": 18
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 18
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 21
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 20
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 18
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 23,
+   "h": 20
+  },
+  {
+   "index": 7,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 23
+  },
+  {
+   "index": 8,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "index": 9,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 18
+  },
+  {
+   "index": 10,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 21,
+   "h": 21
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 49,
+ "pixel_format": -30584,
+ "palette_count": 2,
+ "colors_per_palette": 16,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF0E0E12",
+   "FF1A1A22",
+   "FF22222E",
+   "FF363A46",
+   "FF7A4226",
+   "FFE6CA46",
+   "FF422212",
+   "FF828A9E",
+   "FF4A5262",
+   "FF85462E",
+   "FF2E1206",
+   "FF8A7A12",
+   "FF9E623D",
+   "FF727A8E",
+   "FF773A1B"
+  ],
+  [
+   "00FF00FF",
+   "FF2B2B1F",
+   "FF494941",
+   "FF5D5D5C",
+   "FF8A9295",
+   "FFE8A34A",
+   "FFFEFD95",
+   "FFA35D1F",
+   "FFEDF0F5",
+   "FFB3C0C7",
+   "FFEFAC5C",
+   "FF783609",
+   "FFF0E81F",
+   "FFF7D480",
+   "FFE3E8EE",
+   "FFE79231"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  158,
+  347,
+  554,
+  796,
+  1026,
+  1233,
+  1463,
+  1739,
+  1991,
+  2153
+ ],
+ "end_pos": 2579,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  158,
+  189,
+  207,
+  242,
+  230,
+  207,
+  230,
+  276,
+  252,
+  162,
+  221
+ ]
+}

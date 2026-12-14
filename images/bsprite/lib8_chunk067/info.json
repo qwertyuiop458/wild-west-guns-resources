@@ -1,0 +1,104 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 6,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 24,
+   "h": 36
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 34,
+ "pixel_format": -30584,
+ "palette_count": 1,
+ "colors_per_palette": 9,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FFFEF196",
+   "FFFCAE35",
+   "FFFFCC0C",
+   "FFEC4D0B",
+   "FFC64206",
+   "FFFC7204",
+   "FFEE8B2A",
+   "FFF86408"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  432,
+  864,
+  1296,
+  1728,
+  2160
+ ],
+ "end_pos": 2680,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  432,
+  432,
+  432,
+  432,
+  432,
+  432
+ ]
+}

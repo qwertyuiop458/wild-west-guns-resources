@@ -1,0 +1,452 @@
+000: Eli Moore
+001: Akara
+002: Charsi
+003: Meshif
+004: Sheriff Judd Wade
+005: Jerhyn
+006: Bennett
+007: Beggar
+008: Deputy Sheriff
+009: Woman
+010: Jack Barnes
+011: HUNTER
+012: Colin Bailey
+013: Henry Mason
+014: Mac Bradbury
+015: Wendy Bailey
+016: Trout Jennings
+017: Mister Billings
+018: Cash Robbins
+019: Roland Butler
+020: Billings' Thugs
+021: Mysterious Messenger
+022: William Barnes
+023: Matthew
+024: Barnabe
+025: Wallace
+026: Douglas
+027: Cowboy
+028: Stranger
+029: Grave Keeper
+030: Merle
+031: Reginald Bald
+032: Farmer Joe
+033: Thugs
+034: Miller
+035: You recognize this fella?
+036: Nope.
+037: He's just lyin' there.
+038: Yup.
+039: He ain't movin' but to breathe.
+040: Nope.
+041: .... .... ....
+042: Reckon we oughta take his money and stuff?
+043: Absolutely.
+044: Where am I...? How did I...?
+045: Where's my stuff...?
+046: Looks like there's a town up a ways...
+047: Oughta look around and figure out what's what...
+048: \1Touch up, left, right and down on the virtual d-pad\0 to move. \1Touch up-left, up-right, down-left, down-right\0 to move diagonally.
+049: Fist Fight
+050: Win the fist fight.
+051: You rotten cheat!
+052: I think there's been some kind of misunderstanding, Mister.
+053: You've been cheatin' the whole game!
+054: Look, I'm not even sure where I'm at right now.
+055: So you're a liar AND a cheat!
+056: Why don't you calm down?
+057: Why don't YOU eat my knuckles!
+058: Goodness... What was that all about?
+059: I ain't too sure... He said we were playing cards or something, but...
+060: Where am I? What town is this?
+061: Did you bump your head or somethin', sugar?
+062: Last I remember I was makin' my way to Laredo.
+063: Ha! You're a long way from Laredo, sweetheart. You're in Silverdale.
+064: Silverdale? Never heard of it.
+065: You look a little pale, mister... You wanna come inside?
+066: My satchel! My satchel's gone! The money! 
+067: I need to figure out what's goin' on... Where can I find the Sheriff?
+068: Huh! Judd Wade? I saw him running towards the stables about twenty minutes ago...
+069: But good luck getting help from that worthless toadstool.
+070: Get a Horse from the Ranch
+071: Get a horse from the ranch.
+072: A Stranger Comes to Town
+073: Find help in town!
+074: Begging your pardon, ma'am... I'm finding myself a little disoriented, um... Where am I?
+075: You're in Silverdale, mister. 
+076: Silverdale...? Never heard of it... 
+077: Well, you don't look too good. I'm guessin' you got jumped. Maybe took one to the head.
+078: Sounds about right... I know I had money on me, but now...
+079: Where you from, Mister?
+080: Missouri... Tryin' to get to Laredo, need to track down my brother.
+081: Where can I find the \1Sheriff\0?
+082: Huh! Judd Wade? ... I saw him running towards the stables about an hour ago...
+083: But good luck getting help from that worthless toadstool.
+084: Ask About the Sheriff
+085: Get a horse!
+086: Can you tell me where I can find \1Sheriff Wade\0?
+087: He and his deputies rode out to \1Old Man's Hill\0 for some reason.
+088: If you wanna catch up to 'em, \1you'll need a horse\0.
+089: You can take my mangy nag if you want. Got no use for it at the moment.
+090: Thank you kindly.
+091: Sure thing. She's right over there, just call her over. She answers to "Buttercup."
+092: Ride a Horse
+093: \1Touch the mount horse icon\0 to mount and ride a horse.
+094: Find \1Eli Moore\0 to get a horse.
+095: \1Touch the whistle icon\0 to call your horse.
+096: Get Back the Lost Goods
+097: Find 10 packages of \1lost goods\0 and give them back to the \1chapman\0.
+098: Old Man's Hill
+099: Reach the cemetery!
+100: Defeat the gang!
+101: Talk with Sheriff Judd Wade.
+102: Them Butler boys got Sheriff Wade cornered in the cemetery!
+103: Here, take my husband's prized pistol.
+104: I can't just take this. It's your husband's.
+105: He don't need it! He ran away with one of the girls from the saloon!
+106: Oh... Well... Thanks, I suppose.
+107: Now get on! Save the Sheriff!
+108: Touch and hold the corresponding direction on the virtual D-Pad to jump over low barriers when you're taking cover.
+109: I'm gonna end you!
+110: T-t-the Butler boys paid me to keep an eye out, b-b-but...!
+111: I hear shouting now! I'm scared! Here, just take the money!
+112: Rescue the Sheriff
+113: Talk with Sheriff Judd Wade about your problem.
+114: It's not too often a stranger'll help out a guy in a gun fight. What do they call ya', son?
+115: The name's \1Jack Barnes\0. 
+116: Barnes, eh? ... Any relation to \1William Barnes\0?
+117: Yes, sir. Unfortunately. William's my brother. I was actually on my way to Laredo 'cause of him.
+118: They got him in a jail cell down there and, well... They intend to keep him. 
+119: Our family was made to understand that we could pay a bounty to get him loose. 
+120: So we raised the money, but... I'm not sure what happened. 
+121: One minute, I was ridin' the prairie... Next minute, I'm in the saloon and some guy's yellin' at me.
+122: And my money's all gone.
+123: You wanna earn some bank, I could use you. Just lost two deputies. 
+124: Poor kids were 19 years old...
+125: Just make sure you watch yourself in my town, son... I don't take kindly to trouble. 
+126: From now on, you can pick the mission you want. Shops should also be open now, too: they sell guns, ammo and horses. You can check the mini-map for the locations of the shops.
+127: Wolf Problem
+128: Defeat all the wolves in the eastern part of town.
+129: Wolves keep getting through my fence at night and getting to my cattle. 
+130: Tough break.
+131: They got a den east of town. Think you can help me out?
+132: As long as you're payin'.
+133: Your wolf problem's been taken care of. 
+134: Thanks!
+135: There's Silver in Them There Hills
+136: Ride to Silver Hill!
+137: Catch the horse!
+138: Ride back to \1Colin Bailey\0!
+139: Excuse me, my good man. You're \1Jack Barnes\0, is that correct?
+140: Depends who's asking.
+141: Yes, right, well - Allow me to introduce myself. \1Colin Bailey\0, Baltimore, Maryland. 
+142: Your name is Colin Bailey Baltimore Maryland?
+143: Ha ha! No, no, my good man. My name is \1Colin Bailey\0. I am FROM Baltimore, Maryland.
+144: Huh... Is that how you fancy city types introduce yourselves? Name, city, state? 
+145: I heard from \1Mister Billings\0, a friend of Sheriff Wade's, that your gun was for hire.
+146: Allow me to posit a proposition. I recently acquired a silver claim from \1Mister Billings\0.
+147: I need someone to protect me and my prospector here, \1Mister Jones\0, as we ride out to inspect my new land.
+148: I can pay you, of course.
+149: Sign me up.
+150: Splendid! We shall embark immediately! 
+151: This is the place... Goodness, I... I don't even know where to start...
+152: Jones... What, exactly, does a silver vein even look like?
+153: Get the Horse Back.
+154: Catch the horse!
+155: What in blazes?! What's gotten into my steed?
+156: Don't worry, I'll get it.
+157: Stand back! I believe we can now surmise what startled my stallion...
+158: Look. This horse here is covered in... bees. 
+159: It would appear as if they caused this horse's suffering.
+160: Huh... That's odd... When I was a little kid, my first horse was stung by a bee...
+161: The bee sting didn't agree with it, and the horse, and... We lost it that night. 
+162: That tore me up... I was only ten years old... My old man whipped me for crying.
+163: Very peculiar...
+164: You can say that again. 
+165: Well, we've looked around enough for the day. We shall return tomorrow. 
+166: Thank you for your help, Mister Barnes. 
+167: Now that I've ridden out and know the way, I feel comfortable enough. I shall no longer require your services.
+168: Let us ride back to town and part ways.
+169: Equip the lasso while on foot and aim at the horse. \1Touch the lasso icon\0 to throw the lasso and then \1touch the lasso icon again repeatedly\0 to tie up the horse. \1Touch the switch weapon icon\0 to change weapon.
+170: Respect for the Departed
+171: Bring the bullet back!
+172: Find the \1Sheriff!\0
+173: Find \1Mac Bradbury\0.
+174: Go back to \1Henry Mason\0.
+175: Hey, you... Fella... I heard talk that you might be willing to help a guy out.
+176: What's the problem?
+177: You may've heard of my brother, Alistair Mason. 
+178: Sure, the Backtalk Kid.
+179: Well, someone put his backtalking to an end two days ago in the Thorny Hollow Saloon. 
+180: There weren't no witnesses. Place was empty, the barkeep was getting something from the back room.
+181: Now some thug is out in the street trying to auction off a bullet that he claims ended my brother. Claims he found it lodged in the wood at the bar.
+182: All day long -- "This is the bullet that struck the notorious outlaw! This bullet can be yours! Own a piece of history!"
+183: I can't stand it... I know Alistair wasn't a good man, but still... He was my brother.
+184: I understand, friend. I got a no-good brother myself, but you're right -- family's family.
+185: Let me talk to the \1Sheriff\0 and see what can be done.
+186: You need something, Barnes?
+187: You know anything about this man selling a bullet he claims hit Alistair Mason?
+188: Yeah, \1Mac Bradbury\0... A real opportunist if ever there was one. 
+189: What's the problem? 
+190: His brother was hoping something could be done about it. Run the guy out of town or something. 
+191: Out of respect for the departed and all. 
+192: Bradbury ain't breaking any laws, Barnes... 
+193: You're welcome to talk to him, but...
+194: Outside of buying the bullet, I can't think of a way to shut him up. 
+195: Hey! How's about harboring a little respect for the departed?
+196: What's it to you?
+197: Alistair Mason had a brother. Not exactly respectful to try to profit off his downfall two days after the fact.
+198: Last time I checked, this was a capitalistic society we got here! 
+199: I got a right to sell whatever I want!
+200: Can you even prove that bullet is actually the bullet that hit Alistair Mason?
+201: You callin' me a liar?
+202: Just wondering... There were no witnesses. So how do you know that bullet is what you say it is?
+203: Unless, of course, YOU fired the gun!
+204: That's an unseemly accusation! It wasn't me! It was Jake Cooper! I saw him run out of the saloon seconds after I heard the gunshot.
+205: I won't stand for nobody challenging my honor and calling me a liar and a criminal in the middle of the street in the middle of the day. 
+206: I challenge you to a duel!
+207: You got the bullet. Return it to \1Henry Mason\0.
+208: \1Mac Bradbury\0 decided to shut his business down. 
+209: He claimed someone named \1Jake Cooper\0 shot \1Alistair\0.
+210: Makes sense... Them Coopers DID have a rivalry with my brother.
+211: Well... I'm sorry about your brother. 
+212: In duel mode, \1touch up, down, left, and right on the virtual D-Pad\0 to move the targeting area over your enemies. \1Touch the gun icon\0 to shoot at the target. Deplete your enemies' life gauges before time runs out. Note that your enemies are weak in the heart. If you target this weak spot, you will deal great damage.
+213: Finish Henry's Revenge
+214: Reach the \1camp\0!
+215: Defeat \1Jake Cooper\0!
+216: Go back to \1Henry Mason\0.
+217: Jack, I been doin' a fair bit o' thinkin'...
+218: Dangerous stuff.
+219: These men that shot my brother... The Cooper Boys. 
+220: They done shot him right in the back. There ain't no honor in that. 
+221: Agreed.
+222: I'll pay you if you... If you ride out to the Cooper Gang's hideout and take care of Jake Cooper.
+223: Revenge ain't for sale at the Barnes Emporium, Mason.
+224: C'mon, Jack! ... You need money, don't you? To save your brother?
+225: These ain't good men we're talkin' about. The world won't miss 'em.
+226: Please...
+227: Alright. Fine.
+228: Jake Cooper won't be shooting anybody else in the back.
+229: Oh... Thanks, Jack... 
+230: Somethin' wrong?
+231: No, no... I just... 
+232: I thought hearing you say them words might make me feel better, but...
+233: ...I just feel some kinda empty inside.
+234: Here's the money I promised you.
+235: Cold Hard Cash
+236: Find Cash Robbins!
+237: Defeat the gang!
+238: Bring \1Cash Robbins\0 back to the Sheriff alive.
+239: Go back to the Sheriff!
+240: Where'd you learn to shoot, Barnes?
+241: Army, sir. Rode with Custer.
+242: Custer! Ha! Were you at Big Horn?
+243: Afraid so. 
+244: What a mess... Say, maybe you can help me out.
+245: What do you need?
+246: I need a man. \1Cash Robbins\0, AKA Cold Hard Cash. 
+247: What's he wanted for?
+248: For bein' a pain in the neck... That and kidnapping... extortion... 
+249: Know where I might find him?
+250: Just got word that he's holed up in a ranch north of town. 
+251: One last thing, Barnes - I need Cash brought in alive. 
+252: You should come back and check the bounty board from time to time as more bounties become available.
+253: Nice work, Barnes...
+254: What happens now?
+255: Mister Robbins and I are gonna go out to the cemetery and have a heart-to-heart.
+256: He's gonna dig himself a grave.
+257: Whoa! I thought you wanted him alive!
+258: I did... So I could deal with him myself... 
+259: This sorry sack of spiders betrayed a friend of mine. I want my face to be the last one he sees.
+260: Gotta send a message in no uncertain terms, Barnes... You don't cross the Sheriff of Silverdale. 
+261: You'll never take me alive!
+262: Lasso \1Cash Robbins\0 to capture him alive. When you're close enough, \1touch the lasso icon\0 to throw the lasso and then \1touch the lasso icon again repeatedly\0 to tie him up. \1Touch the switch weapon icon\0 to change weapon.
+263: They're comin' for Cash!
+264: Accidents Will Happen
+265: Find the truth behind \1Colin Bailey's disappearance\0.
+266: Find \1Trout Jennings\0!
+267: Follow \1Trout Jennings\0!
+268: Defeat the gang!
+269: Go back to \1Wendy Bailey\0!
+270: Uncover the truth.
+271: Mister Barnes... If we might parlay for a spell. 
+272: Missus Bailey, I assume?
+273: Why, yes... How ever did you know? 
+274: Your husband talks funny, too. Like his words cost more than mine. 
+275: Yes, well... Mister Barnes, my husband has gone missing. 
+276: Oh... Sorry to hear that. 
+277: His prospector finished surveying the land claim and reported that there were no silver veins anywhere to be found.
+278: Worse... The prospector claimed he had information that \1Mister Billings\0, who sold us the land, had already had the land prospected and was perfectly aware that it was dry. 
+279: My husband went to the Sheriff, but the Sheriff asserted that my husband was merely paranoid and then refused to lift a finger. 
+280: At this point, Colin threatened to bring his colleagues from back east, who happen to be members of the Pinkerton Agency, to investigate. 
+281: And now Colin is missing. I suspect the worst has happened. 
+282: I'm convinced that this Sheriff Wade is taking a kickback from the claim sale. 
+283: Billings seems to've conveniently left town, but his right-hand man -- a foul brute by the name of \1Trout Jennings\0 -- is still present. 
+284: He plays horseshoes with his companions all day behind the train station... 
+285: Please, Mister Barnes... Eavesdrop on his conversation; follow him if you have to. See if you can surmise the truth.  
+286: I can, of course, pay you for your troubles. Money is no matter.
+287: I'll see what I can find out. 
+288: Come on, Trout, double or nothin'!
+289: Can't do... Gotta get goin'... Someone I gotta meet...
+290: Follow \1Trout Jennings\0 without being seen.
+291: Billings wants to know how the Bailey situation is going.
+292: Tell him he won't have to worry his rich head about that Bailey fella no more. 
+293: He's gone and he ain't never comin' back.
+294: I trust the wife is leaving town soon?
+295: Well, for some reason, she...
+296: Wait, quiet! What was that...? 
+297: Hey! Who are YOU?! 
+298: Get him, boys!
+299: I'm afraid you were right, Missus Bailey. 
+300: Your husband has met an unfortunate end.
+301: I see... 
+302: Please, excuse me, Mister Barnes, I... I need to gather my thoughts.
+303: Snake in the Grass
+304: Protect \1Wendy Bailey\0 and send her to the north of the town.
+305: Find the \1Sheriff\0!
+306: Take \1Wendy\0 out of town!
+307: Find \1Wendy Bailey\0.
+308: Poor Colin... I told him he was being naive in venturing out here to prospect of all things.
+309: I suspect he wanted to prove something to my father... Either way...
+310: The question now is whether or not we can trust the good Sheriff Wade. 
+311: Would you take the news of your discovery to him? Gauge his reaction.
+312: Sure thing. 
+313: Mister Barnes... Have you grown so fond of Silverdale that you've decided not to leave?
+314: I spoke with Wendy Bailey, Sheriff... About her missing husband.
+315: She no doubt entertained you with her wild conspiracy stories.
+316: She did, indeed. And I helped her do a little digging.
+317: I see...
+318: She was right, Sheriff. Billings knowingly sold Bailey a dry claim and then had him disposed of when he threatened to bring the Pinkertons into it.
+319: Mister Barnes... When you first came to Silverdale, I told you... I don't like trouble.
+320: I told you to mind yourself. 
+321: That's right.
+322: So mind your SELF, Mister Barnes. Do you understand me?
+323: I think I understand you, Wade. I think I understand you perfectly.
+324: Wade's definitely on the take in one way or another.
+325: As I suspected... It seems justice has been exiled from Silverdale. 
+326: Mister Barnes, I've decided to \1leave town\0. I fear for my life. 
+327: Can't say I blame you, ma'am.
+328: Some acquaintances are waiting for me outside of town. Perhaps you'd be willing to escort me to them?
+329: Certainly. Let's get going.
+330: Thank you, Mister Barnes. For everything.
+331: Best of luck to you.
+332: The Butler Didn't Do It
+333: Reach the gold mine!
+334: Defeat the gang and the Sheriff!
+335: Enter the gold mine!
+336: Roland Butler is somewhere in this abandoned mine! Find him!
+337: Any luck puttin' your memories together, Barnes?
+338: Not yet, sir. Still got no idea how I ended up in Silverdale.
+339: The day we met, Barnes... When the Butler boys got the jump on me in the cemetery...
+340: \1Roland Butler\0, leader of the gang, he got away.
+341: I just got word that he and the rest of his outfit are hiding out in an abandoned mine northwest of town.
+342: You put him down for good... and I'll give you whatever money you need to spring your brother outta that Laredo jail.
+343: You got yourself a deal, Wade. Sit tight.
+344: Hey! You even know who your master IS?
+345: We can do this the easy way, Butler!
+346: Hey, how's Cash Robbins doin'? Was you that dragged him in to Wade, right? How'd that turn out?
+347: You know my boys were protecting Cash. They was gonna escort him to the state capital... 
+348: To testify against 'Sheriff' Wade. Cash had evidence that Wade was working with Billings to run people off their land. 
+349: And then turn around and sell that land to suckers looking to strike it rich. 
+350: Does that scenario sound familiar to you?
+351: ... ...
+352: I'll interpret your silence to mean you're not surprised. 
+353: I need money to save my brother's life, Butler. Wade offered me that money.
+354: You're doing a dirty man's dirty work, Barnes. You think you can walk away clean?
+355: I guarantee you a wanted poster is being drawn up right now. With your face on it. Wade don't like loose ends.
+356: Look, me and my boys target trains and banks, sure. But we're the good folk. 
+357: We give most of the money we make to the needy. We're like Robin Hood. 
+358: So what do you suggest we do now?
+359: I suggest we head back to town and get rid of the Sheriff of Nottingham.
+360: And then I'll give you the money you need.
+361: Shoot the TNT to break through the barricade.
+362: Looks like the Sheriff sent us another rodeo clown! 
+363: Get him, boys!
+364: Leave the Town
+365: Arrive at the train station to leave the town.
+366: Look what we got here, boys. A troublemaker consorting with a known criminal.
+367: Let's show 'em what justice looks like in Silverdale.
+368: Mister Barnes? I have a letter for you.
+369: For me? How'd you know to find me here?
+370: Where else would you be? Here you go, sir. It's from your brother.
+371: My brother? But he's in jail. In Laredo.
+372: No. He's not. He is in danger, though. And he needs your help.
+373: What are you talking about?
+374: I'm afraid I can say no more. Good day.
+375: So what's the letter say?
+376: It's a map... to some place called Olson's Hollow. You know it?
+377: Sure! Olson's Hollow is a ghost town. 'Bout a day's ride east of here.
+378: It was built around a mine, but the mine tapped out. Shortly after that, there was a big ol' flood.
+379: I don't understand what's going on. How did my brother get out of jail? 
+380: And why does he want me to go to some ghost town in the middle of nowhere?
+381: Only one way to find out. Good luck to you, Barnes.
+382: I can lead you there.
+383: Find the Antidote Herb
+384: A farmer has been bitten by a snake. Find the herb to make the antidote near the lake.
+385: Dagnabit all straight to tarnation! 
+386: Something wrong, mister?
+387: My pa, back at our ranch. He went and got bit by a snake. 
+388: Rode into town to buy some antidote, but they've up and sold out!
+389: I could make it myself if I had ten herbs.
+390: Where do they grow?
+391: By Lake No Name Lake. I can pay you, of course!
+392: Stay put.
+393: Here you go.
+394: Thanks!
+395: Hey! Barnes! Feel like helpin' a fat rascal out?
+396: Are you the fat rascal?
+397: You betcha! ... I run a kitchen out of my wagon, right? Hot pork and beans, and the like. Right?
+398: My stews are a local favorite.
+399: Well - somebody made off with my wagon. I tried to chase him down, but during the chase, my beloved pots and pans were scattered all over...
+400: To add injury to insult, I was tossed from my horse and my leg snapped like a twig... So the good-for-nothin' got away. 
+401: I can always get a new wagon but those \1pots and pans\0... Those are my babies.
+402: Think you can gather 'em up and bring 'em back? There's 10 pieces. 
+403: Sure, I think I can do that.
+404: The pork n' beans probably attracted some wolves... Might wanna make sure you got a firearm.
+405: Here's everything I could find.
+406: My babies! My precious babies! Daddy missed you so much...
+407: Thanks a bunch, Barnes. You're an alright sort. 
+408: Wanted
+409: Take care of \1Dick Jameson Jr.\0.
+410: We need Dick Jameson Jr. dealt with.
+411: What's he wanted for?
+412: For senselessly messing with Fred Olson's pigs.
+413: One man for a couple of pigs? Don't seem right.
+414: Well... Olson's got friends in high places. 
+415: Jameson was last seen by Kibble Creek to the west. 
+416: Done.
+417: Wanted
+418: Deal with \1Jaron French\0 or bring him back to the Sheriff.
+419: We need Jaron French taken care of.
+420: What'd he do?
+421: Messed with the wrong people.
+422: He and some fellas are hiding out up on Bald Man's Top, northwest o' town.
+423: Done.
+424: Wanted
+425: Deal with \1Buck Banker\0 or bring him back to the Sheriff.
+426: We need a man by the name of Buck Banker dealt with.
+427: What's he wanted for?
+428: Can't you guess?
+429: Buck Banker had a thing for banks?
+430: Guess he thought he was bein' funny.
+431: The bank owners aren't amused.
+432: He's hiding out on Gold Rush Mountain.
+433: Done.
+434: Wanted
+435: Take care of \1Rock Brock McGock\0.
+436: There's a fella who goes by the name of Rock Brock McGock. 
+437: Let me guess. You need someone to deal with him.
+438: Banana Rama Fo Fama!
+439: ...Huh?
+440: That was me saying "yes." Enthusiastic-like.
+441: He was last spotted riding out toward Gold Rush Mountain. 
+442: Done.
+443: Win the Race
+444: Finish the race in first place.
+445: Yahoo! Yeehaw! Giddyup!
+446: You talkin' to me?
+447: You up for a horseback race?
+448: Why not?
+449: 3, 2, 1, GO!
+450: Good race. You're not half bad in the saddle.
+451: Better luck next time, son.

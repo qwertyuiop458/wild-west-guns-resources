@@ -1,0 +1,165 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 9,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 15
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 18
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 17
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 17
+  },
+  {
+   "index": 7,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "index": 8,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 15
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 43,
+ "pixel_format": -30584,
+ "palette_count": 3,
+ "colors_per_palette": 12,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF281106",
+   "FF36180A",
+   "FF6B290F",
+   "FFDB7B55",
+   "FFC34D1F",
+   "FFF6C17C",
+   "FF852220",
+   "FF873D20",
+   "FF321A12",
+   "FF412519",
+   "FF300D02"
+  ],
+  [
+   "00FF00FF",
+   "FF281106",
+   "FF36180A",
+   "FFD2672C",
+   "FFFFECD2",
+   "FFFDB78C",
+   "FFFFFEF2",
+   "FF844B24",
+   "FF873D20",
+   "FF321A12",
+   "FF412519",
+   "FF300D02"
+  ],
+  [
+   "00FF00FF",
+   "FF585858",
+   "FF606060",
+   "FF797979",
+   "FFC6C6C6",
+   "FFA7A7A7",
+   "FFDEDEDE",
+   "FF8D8D8D",
+   "FF8D8D8D",
+   "FF616161",
+   "FF6A6A6A",
+   "FF595959"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  105,
+  233,
+  395,
+  514,
+  642,
+  770,
+  923,
+  1036
+ ],
+ "end_pos": 1360,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  105,
+  128,
+  162,
+  119,
+  128,
+  128,
+  153,
+  113,
+  113
+ ]
+}

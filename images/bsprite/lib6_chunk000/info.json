@@ -1,0 +1,192 @@
+{
+ "version_word": 1503,
+ "flags": 16875777,
+ "module_count": 2,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 40,
+   "h": 36
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 2,
+   "h": 2
+  }
+ ],
+ "fmodule_count": 2,
+ "fmodules": [
+  {
+   "index": 0,
+   "module": 0,
+   "x": -22,
+   "y": -19,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 1,
+   "module": 1,
+   "x": 0,
+   "y": 0,
+   "palette": 0,
+   "flags": 0
+  }
+ ],
+ "frame_rects_pool": [],
+ "frame_count": 2,
+ "frames": [
+  {
+   "index": 0,
+   "fmodule_count": 1,
+   "fmodule_first": 0,
+   "rect_count": 0
+  },
+  {
+   "index": 1,
+   "fmodule_count": 1,
+   "fmodule_first": 1,
+   "rect_count": 0
+  }
+ ],
+ "frame_rect_cum": [
+  0,
+  0,
+  0
+ ],
+ "frame_bound_rects": [
+  [
+   -22,
+   -19,
+   40,
+   36
+  ],
+  [
+   0,
+   0,
+   2,
+   2
+  ]
+ ],
+ "aframe_count": 6,
+ "aframes": [
+  {
+   "index": 0,
+   "frame": 0,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  },
+  {
+   "index": 1,
+   "frame": 1,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  },
+  {
+   "index": 2,
+   "frame": 1,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  },
+  {
+   "index": 3,
+   "frame": 1,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  },
+  {
+   "index": 4,
+   "frame": 1,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  },
+  {
+   "index": 5,
+   "frame": 1,
+   "time": 1,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  }
+ ],
+ "anim_count": 6,
+ "anims": [
+  {
+   "index": 0,
+   "aframe_count": 1,
+   "aframe_first": 0
+  },
+  {
+   "index": 1,
+   "aframe_count": 1,
+   "aframe_first": 1
+  },
+  {
+   "index": 2,
+   "aframe_count": 1,
+   "aframe_first": 2
+  },
+  {
+   "index": 3,
+   "aframe_count": 1,
+   "aframe_first": 3
+  },
+  {
+   "index": 4,
+   "aframe_count": 1,
+   "aframe_first": 4
+  },
+  {
+   "index": 5,
+   "aframe_count": 1,
+   "aframe_first": 5
+  }
+ ],
+ "pos_after_anims": 96,
+ "pixel_format": -30584,
+ "palette_count": 1,
+ "colors_per_palette": 10,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF220000",
+   "FF17A704",
+   "FF083C1C",
+   "FF0B671D",
+   "FF44FC0C",
+   "FFD97B0D",
+   "FF65654E",
+   "FFFDE83D",
+   "FF8C7F79"
+  ]
+ ],
+ "data_format": 25840,
+ "rle_E": 4,
+ "rle_D": 15,
+ "module_blob_offsets": [
+  0,
+  489
+ ],
+ "end_pos": 636,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  489,
+  1
+ ]
+}

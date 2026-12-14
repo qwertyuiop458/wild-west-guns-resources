@@ -1,0 +1,353 @@
+000: Select
+001: OK
+002: Back
+003: CANCEL
+004: NEXT
+005: SKIP
+006: Yes
+007: No
+008: Menu
+009: Do you want sound?
+010: Sound
+011: Music
+012: ON
+013: OFF
+014: LOADING
+015: Touch on screen to continue
+016: Touch on screen to continue
+017: Exit Game?
+018: GAME OVER
+019: Are you sure?
+020: Starting a new game will erase your current game. Are you sure?
+021: Main Menu
+022: Main Menu
+023: LOCATION
+024: NEW GAME
+025: PLAY GAME
+026: PLAY MORE GAMES!
+027: FREE CHAT!
+028: MORE GAMES & FREE CHAT!
+029: Achievements 
+030: Options
+031: HELP
+032: Controls
+033: CONTROL TYPE
+034: HORSE CONTROLS
+035: ABSOLUTE
+036: RELATIVE
+037: About
+038: Credits
+039: Exit
+040: Level
+041: Difficulty
+042: Easy
+043: Normal
+044: Hard
+045:  LOCKED
+046: Choose a difficulty
+047: \0Current difficulty is set to \1%s0
+048: RESET GAME
+049: This will delete all your progress. Are you sure?
+050: Game reset!
+051: PAUSED
+052: OBJECTIVE
+053: PAUSE
+054: Continue
+055: Resume
+056: Restart Level
+057: Back to main menu?
+058: Try again?
+059: Treasure Map
+060: Page
+061: Movement
+062: Use the virtual D-Pad to move. 
+You can take cover behind objects. You will automatically crouch when you are next to these.
+Hold up/down or left/right on the virtual D-Pad to jump over cover or obstacles.
+063: Riding a Horse
+064: Touch the mount horse icon to get on a horse when you are near one.
+Touch the dismount icon when you are on a horse to get off.
+Use the virtual D-Pad to ride.
+Hold the virtual D-Pad to make the horse run faster.
+When you are on a horse, touch up-left, down-left, up-right and down-right on the virtual D-Pad to move diagonally.
+065: Shooting
+066: Touch the gun icon to shoot. 
+Touch the switch weapon icon to switch weapons.
+You can deal great damage to enemies in a single shot if you take them by surprise.
+When you're on a horse, you can only use your revolver.
+When you take damage, you can recover slowly if you move to a safe place where there are no enemies around.
+067: Wanted System
+068: If you attack innocent bystanders, you will become wanted. Your wanted level will be represented by stars: 1 star is the lowest level and 5 stars are the highest level. To decrease your wanted level, go to a church and donate money. If your wanted level is at 1 star, it will automatically decrease if you don't commit any crimes.
+Your wanted level will decrease only when there are no law enforcement officers in sight. If there are, your wanted level will not decrease.
+069: Cover System
+070: When you are fighting an enemy, move close to boulders or boxes to get behind cover. While you're in cover, it's safer to shoot at enemies.
+071: Radar
+072: The radar indicates the location of your next mission, as well as the location of the gun shop, horse shop, cart station and church.
+073: Call Horse
+074: After meeting Eli Moore in the Great Plains and visiting his farm to choose a horse, you can touch the whistle icon to call your horse anywhere.
+075: Chests
+076: There are many chests hidden around the map. Whenever you open a chest, you'll get $100. Open more chests to earn more money.
+077: 1 on 1 Fight
+078: In duel mode, \1touch up, left, right, down on the virtual D-Pad\0 to move the targeting area over your enemies. \1Touch the gun icon\0 to shoot at the target. Deplete your enemies' life gauges before time runs out. Note that your enemies are weak in the heart. If you target this weak spot, you will deal greater damage.
+079: Taking Horses
+080: When you are close to someone else's horse, touch the mount horse icon to ride it.
+If you take a horse while someone else is riding it and the sheriff's men see you, you'll become wanted.
+If your wanted level is already at one star, it will not increase.
+081: Control Settings
+082: Touch the mini-map to open the in-game menu.
+083: Special Events
+084: If you help people attacked by wolves, you will receive a reward in cash.
+
+If you help the Sheriff's men capture wanted criminals, you'll also receive a reward.
+
+If you give beggars money, your wanted level will decrease by one star (if you are wanted).
+
+You can give money to beggars only if you are on foot.
+085: Weapons
+086: You can purchase weapons at the Gunsmith weapon shop.
+
+However, some weapons will be locked.
+
+Weapons will become unlocked throughout the course of the game.
+
+Double-R will be unlocked after the main racing mission in the Desert.
+
+Rifle will be unlocked in the Swamp.
+
+If you have a Revolver, Shotgun, Rifle and Double-R, you can buy upgrades for these weapons in the shop.
+
+In the shop, you can buy ammo for all weapons except for Justice, which you can obtain from other characters.
+
+The maximum amount of ammo you can hold for all weapons is 200.
+087: Riding Tips
+088: You can jump over low obstacles if your horse is running fast enough.
+
+You can get off your horse anytime and anywhere, except during racing and wanted missions.
+089: Icon Types
+090: This icon represents a horse shop, where you can purchase horses.
+You can access it only on foot.
+091: This icon represents a weapon shop, where you can purchase weapons and ammo.
+You can access it only on foot.
+092: This icon represents a church, where you can donate money to reduce your wanted level.
+You can access it only on foot.
+093: The icon represents a station. Use this to travel quickly between different areas.
+094: This icon is used to represent main story missions and missions where you must defeat wolves.
+095: This icon is used to represent horse racing missions.
+096: This icon is used to represent wanted missions where you can help the Sheriff capture wanted criminals.
+097: This icon is used to represent random events. Throughout the game, you will encounter random events, such as defeating wolves, giving money to beggars or helping the Sheriff's men.
+098: Treasure Maps
+099: There are two Treasure Maps in the game. One is in the Desert, another is in the Swamp.  
+
+If you don't get a treasure map and do not find a key item, you will not be able to finish certain missions in the Desert or the Swamp.
+
+You can check the Treasure Map in the in-game menu.
+100: This icon represents a mission point where you can continue or complete your mission. You can access it only while riding a horse.
+101: This icon represents a mission point where you can continue or complete your mission. You can access it only on foot.
+102: This icon represents a mission point where you can continue or complete your mission. You can access it on foot or while riding a horse.
+103: Gold Mine Maze
+104: In the gold mine maze, you will proceed to the next area of the maze if you walk through the correct exit. However, if you take the wrong exit, you will return to the starting point of the maze and will have to try again.
+105: Pursuit Missions
+106: In missions where you are required to follow someone, you will fail the mission if you shoot any bystanders.
+107: Mission
+108: Select Mission 
+109: CHAPTER
+110: \1Wild West Guns\0
+
+
+© 2011 Gameloft All Rights Reserved. Gameloft and the Gameloft logo are trademarks of Gameloft in the US and/or other countries.
+
+
+Version %s0
+
+\1Info and Customer Care:\0
+www.gameloft.com
+support@gameloft.com
+
+\1EXECUTIVE PRODUCER\0
+Barnabe Anglade
+
+\1PRODUCER\0
+Ye Jing
+
+\1GAME DESIGNERS\0
+Zhang3 Lei
+Yang Wei Qing
+Fan Ni
+Chen Can
+Zhong Xiang
+
+\1GRAPHICS\0
+Zou Xu Bin
+Yang2 Hua
+Fa Qin Dong
+Wang Wei Jun
+Zhou Li Sha
+Gong Xue Qin
+Li Jia
+
+\1PROGRAMMERS\0
+Li2 Lian Ji
+Yang He
+Zhao Yue Min
+Xian Jian Hui
+
+\1LOCALIZATION MANAGER\0
+Alexis Green-Painchaud
+
+\1LOCALIZATION COORDINATORS\0
+Alicja Buffa
+Fred Leung
+
+\1LOCALIZATION\0
+Owen Weiss
+Timothy LeClair
+Matthew Aulis
+Angela Roberts
+
+\1SOUND DIRECTOR\0
+Jorge Peirano
+
+\1SOUND DESIGNER\0
+Diego Zaldivar
+
+\1SOUND QA MANAGER\0
+Ulrich Frantz
+
+\1SOUND QA TESTERS\0
+Samuel Araiza
+Jorge Tabasco
+
+\1QA MANAGER\0
+Lam Hong Phu
+
+\1QA COORDINATOR\0
+Nguyen Chi Thanh
+
+\1QA PROJECT MANAGER\0
+Nguyen Phuc Gia Huy 
+
+\1QA LEAD\0
+Tran Xuan Dai 
+
+\1QA TESTERS\0
+Tran Tuan Long 
+Tang Ngo Tuong Van 
+Tran Ngo Duy Bach 
+Tran Hoai Khang 
+Nguyen Thanh Binh 
+Nguyen Dinh Sang 
+
+\1SPECIAL THANKS TO\0
+Arnaud Ragot
+Stanislas Dewavrin
+Li Kai Jun
+Luo Jun Jie
+
+111: © 2011 Gameloft. All Rights Reserved.
+
+Wild West Guns is a trademark and copyright of Gameloft. All Rights Reserved.
+112: © 2011 Gameloft
+113: Good Job! 
+114: Mission Complete! 
+115: Prestige
+116: $
+117: €
+118: You picked up some 
+119: lost goods.
+120: Checkpoint...
+121: REPUTATION
+122: Set me free!
+123: Touch the dismount icon to cancel
+124: Did you like this game? Check out other Gameloft games!
+125: BAG
+126: IN-GAME MENU
+127: VIEW OBJECTIVE
+128: NEW OBJECTIVE!
+129: OBJECTIVE COMPLETED!
+130: SCORE
+131: Items
+132: Enemies Defeated
+133: Time Elapsed
+134: Health
+135: Retries
+136: Total Score
+137: 
+138: GREAT PLAINS
+139: DESERT
+140: SWAMP
+141: GOLD MINE
+142: GHOST TOWN
+143: SMALL GOLD MINE 
+144: SMALL GOLD MINE 01
+145: SMALL GOLD MINE 02
+146: SMALL GOLD MINE 03
+147: COUNT
+148: Are you sure you want to restart the level?
+149: Wild West Guns
+150: QUICK PLAY
+151: VIP ZONE
+152: Upgrade
+153: Buy
+154: For
+155: Power
+156: Range
+157: Aim
+158: Ammo
+159: BROWNIE
+160: DIABLO
+161: SIERRA
+162: JEWEL
+163: GOLIATH
+164: PHOENIX
+165: Sorry, you don't have enough money.
+166: UNLOCKED
+167: 
+168: Do you want to donate
+169: for salvation?
+170: You Have
+171: Revolver
+172: Rifle
+173: You got a revolver.
+174: You got a rifle.
+175: Give money to the beggar?
+176: 
+177: 
+178: 
+179: Revolver
+180: Shotgun
+181: Rifle
+182: Double-R
+183: Justice
+184: Dynamite
+185: Firebomb
+186: The shops in town are open. Why not have a look?
+187: You've been spotted!
+188: You lost him!
+189: You are now wanted. Your wanted level will be represented by stars: 1 star is the lowest level and 5 stars is the highest level. To decrease your wanted level, go to a church and donate money. If your wanted level is at 1 star, it will automatically decrease if you don't commit any crimes.
+190: Follow
+191: DESERT
+192: SWAMP
+193: Item
+194: Price
+195: HOTEL
+196: GUNSMITH
+197: Defeat Barnes
+198: CEMETERY
+199: STATION
+200: SALOON
+201: SHERIFF
+202: GAME RESET!
+203: MISSION COMPLETED 
+204: MISSION FAILED
+205: REST IN PEACE
+206: WANTED
+207: MISSION FAILED
+208: GO
+209: Where to, sir?
+210: Sorry, you already have this horse.
+211: +
+212: Lv.
+213: Unlocked in the Swamp
+214: Unlocked after the main racing mission in the Desert
+215: Do you want to go the
+216: You are too far away from the target. Move in closer!
+217: 

@@ -1,0 +1,6 @@
+Файл «0» из JAR (45 байт) — список MIME-типов аудио, читается p.b("/0") в p.java (используется в e.java:5389 при инициализации звука h). Формат: u8 count, далее строки вида u8 len + UTF-8.
+
+0. audio/x-wav
+1. audio/midi
+2. audio/amr
+3. audio/mpeg

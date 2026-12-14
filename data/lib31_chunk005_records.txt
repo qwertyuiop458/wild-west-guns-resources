@@ -1,0 +1,21 @@
+Служебные записи lib31 chunk5 (e.v() в e.java): заголовок 8 байт [type u8 | s16 | s16 | s16 | u8], далее поля по типу (201-208).
+Записей: 18; прочитано 435/435 байт
+
+#0   type=205 (wave setup) hdr=(3, -1, 1, 13) fields=[7, 0, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#1   type=205 (wave setup) hdr=(12, 131, 80, 13) fields=[7, 2, 255, 0, 1, 0, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#2   type=205 (wave setup) hdr=(4, 392, 80, 13) fields=[7, 2, 255, 0, 1, 0, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#3   type=205 (wave setup) hdr=(11, 262, 81, 13) fields=[7, 2, 255, 0, 1, 0, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#4   type=204 (effect/zone) hdr=(16, 262, 42, 10) fields=[225, 50, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#5   type=204 (effect/zone) hdr=(17, 262, 60, 10) fields=[225, 50, 0, 255, 1, 1, 0, 0, 0, 0] size=23
+#6   type=205 (wave setup) hdr=(8, 43, 226, 13) fields=[1, 29, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#7   type=205 (wave setup) hdr=(2, 597, 319, 13) fields=[6, 46, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#8   type=205 (wave setup) hdr=(13, 452, 291, 13) fields=[6, 41, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#9   type=205 (wave setup) hdr=(6, 375, 255, 13) fields=[1, 28, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#10  type=205 (wave setup) hdr=(7, 376, 133, 13) fields=[1, 0, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#11  type=204 (effect/zone) hdr=(9, 59, 326, 10) fields=[140, 23, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#12  type=204 (effect/zone) hdr=(21, 59, 281, 10) fields=[140, 23, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#13  type=204 (effect/zone) hdr=(22, 59, 303, 10) fields=[140, 23, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#14  type=204 (effect/zone) hdr=(10, 226, 119, 10) fields=[140, 30, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#15  type=204 (effect/zone) hdr=(19, 226, 143, 10) fields=[140, 30, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#16  type=204 (effect/zone) hdr=(1, 59, 166, 10) fields=[105, 16, 0, 1, 1, 0, 0, 0, 0, 0] size=23
+#17  type=201 (spawn A) hdr=(20, 42, 224, 7) fields=[303, 134, 0, 0, 0, 1, 0] size=17

@@ -1,0 +1,285 @@
+000: Preston Sirk
+001: Buck Good
+002: Follower
+003: Turner
+004: James
+005: Jerkey
+006: Dell
+007: Beggar
+008: Deputy Sheriff
+009: Jack Barnes
+010: Phosphate
+011: Bandit Boss
+012: Find a Phosphorous Coin and join the Phosphorous community.
+013: Get out of there now!
+014: \1Touch up, left, right and down on the virtual D-Pad\0 to move. \1Touch up-left, up-right, down-left, down-right\0 to move diagonally.
+015: Get the Phosphorous Coin
+016: Get the Phosphorous Coin.
+017: The Phosphorous Coin
+018: Pardon, sir... I'm lookin' for a place called Phosphorous. You heard of it?
+019: Are you one of THEM?! WHERE is she?! Where's my WIFE?!
+020: Calm down, hoss. I don't know what you're on about. I'm just tryin' to find my brother...
+021: Oh... I'm... sorry, friend... Sounds like we're in the same boat, then. My wife, she... She left our home! She came here to this bog to join up with this 'Phosphorous community.' Now I can't even get in to see her! They've got the place surrounded by fences, guards...
+022: What? How come?
+023: I don't know... The place is run by a madman named Phosphate. 
+024: Some of his followers came through our town recently, promising a better way of life. 
+025: My family has been struggling for quite some time. 
+026: I suppose my wife was... vulnerable to such gilded talk. 
+027: She believed because she WANTED to believe. 
+028: Now, I... I don't know what to do... Those men in the north house may know something, but I'm afraid to talk to them.
+029: Nice place. Now to find this Phosphorous bunch.
+030: 
+031: Find Buck
+032: Find someone who has information about Phosphorous in the north.
+033: Anybody home?
+034: Looky-loo! A stranger! Welcome to my abode, ya'll!
+035: You know anything about this community nearby called Phosphorous?
+036: Sure but do dee-do! Them's a wacky bunch, they is! Wacky wacky! You gotta say some funny words, and then thems gives you a special coin! That coin means you've been picked! There was a lady folk, she came by 'bout a week ago, she was runnin' away from them wacky-doos! She gave me her special coin, say she don't want it no more!
+037: Any chance you'd be willing to part with that coin?
+038: Hm... Well, my dimwit brother was fixin' to go get a kind of plant we need to season our dinner. You escort him there and make sure no wild animals don't eat him or nothin'... And the coin's yours!
+039: Sounds reasonable.
+040: Malachy!! Get out here! 
+041: Go with the nice man. He gonna keep you safe while you fetch the Figgle Leaf.
+042: Alright, partner, got your plant. 
+043: Woowee! There ya'll is! Just in time! We was gettin' hungry! You gonna stay for supper.
+044: That's real nice, but I'll just take the coin and be out of your hair.
+045: That weren't a question, friend! That was a fact. You gonna stay for supper... ...'Cause you IS our supper! Ha ha!
+046: What kinda sick--?!
+047: THAT... is a big pile of human bones... Guess my friends have been busy.
+048: Here we go! This must be the Phosphorous Coin.
+049: Stay back!
+050: I said stay back!
+051: Find the Seasoning
+052: Follow the guide and find the seasoning.
+053: Return to Buck
+054: Return to Buck.
+055: Get Info in the Village
+056: Get info in the village.
+057: Hey, I'm a new guy here. Can I ask you some questions?
+058: I'm busy, stranger! Besides, I have nothing to tell you, now get away!
+059: Hey there, can you do me a favor...?
+060: I have no interest in helping strangers.
+061: I'm new here. Can I ask you something?
+062: No.
+063: What's with these people, anyway?
+064: Get used to it, stranger. You can call it... tradition.
+065: Finally, someone willing to talk! Are you like those others back there?
+066: Actually, no. Many people in Phosphorous are afraid to leave. \1Phosphate\0 frightens us.
+067: Phosphate, the leader of Phosphorous?
+068: Yes, that's right. As his followers, we have orders to remain very quiet and secretive, so it's always hard for newcomers to integrate.
+069: No kidding! No one's been willing to talk to me! Now listen up, I need to talk to this Phosphate. How can I get to him?
+070: That's impossible, my friend. Our community is divided into tiers, and only those who have access to the highest tier may speak with Phosphate. If you want to see him, I'm afraid you will have to prove yourself.
+071: So do I need to find some kind of item to get into the next tier?
+072: Clever boy. You can \1go around our village\0 to see what you can do. Who knows? You just might be able to find what you seek.
+073: Thanks and... er, what's your name, friend?
+074: We have no names in Phosphorous.
+075: Get away, stranger! This is not your place!
+076: You can't enter! Get out!
+077: You got a coin? Alright, you can enter. But remember - you're a tier one. Eyes are watching you.
+078: Show your coin.
+079: What coin?
+080: Bah! Be gone!
+081: Take the Dynamite
+082: Take the dynamite.
+083: You must be one of the new acolytes.
+084: Uh... Yeah. That's right. 
+085: What made you come to Phosphorous?
+086: Oh, you know... Just wanted to be a part of utopia.  
+087: How did you hear about our great community?
+088: My brother came here. You know where he might be? His name's William.
+089: We don't have names here.
+090: Oh... Well...
+091: Are you sure he's here?
+092: Yeah. He wrote me a letter. Went on and on about the great barbecues you guys have and...
+093: A letter? But non-supervised contact with the outside world is not permissible. 
+094: Right... Well, he... smuggled it out, I guess.
+095: He should not have done that! But I won't report him if... You do me a favor.
+096: What do you need?
+097: I was responsible for going into Silverdale and buying some dynamite. On the way back, I was robbed. If Phosphate finds out, I'll be exiled!
+098: So you need me to find the bandits and recover your dynamite.
+099: In exchange for my silence.
+100: Alright. 
+101: Don't cause a scene. Be stealthy. Sneak in and get the TNT.
+102: Now THIS is a lot of dynamite... Maybe I'll keep a stick or two for myself. Never know when you might need to make things go boom.
+103: You got it! Thanks! I won't say anything about your brother writing a letter.
+104: And I won't tell anyone that you let bandits get the jump on you.
+105: Good luck finding your brother.
+106: The Treasure Map
+107: Help the man get his lovely back.
+108: You look upset, friend.
+109: I will regard you and say goodbye! Go! Just... Go!
+110: Something wrong?
+111: Find her, can't... Need to get her back... I want her back!
+112: Lady problems, eh? I understand those.
+113: He took her! He... he stole her away from me! The one with the green eyes! He took her!
+114: Find the One with Green Eyes
+115: Find the one with green eyes in the front door.
+116: Hey, green eyes. There's a jittery fellow who seems a little upset with you.
+117: He's never getting her back. She's gone! 
+118: Who's gone? Who are we talking about?
+119: Race me and find out! Yaaah!
+120: Win the Horse Race!
+121: Win the horse race!
+122: You won... I can't believe you won! Well, rules are rules... She's all yours. Here.
+123: This is a map.
+124: It leads to her. 
+125: Find the Treasure
+126: Bring the treasure to its owner.
+127: What the-? Horse bones? ... Think I'll take this back to my jittery friend and find out what's going on.
+128: Return the Treasure to the Villager
+129: Return the treasure to the villager.
+130: My beauty! My girl! You found her!
+131: This is the 'she' you were talking about?
+132: We raced, we-! And I lost, I lost! The rules were clear. He wins, he takes her from me. He brought her leg bone. He mocked me. "Ha ha, I didn't even want her! Now she's gone!" He wouldn't show me where she was. 
+133: Well, here. Just follow this map. You'll find your beauty. 
+134: I'm coming, my darling!
+135: Save the Woman
+136: Save the woman.
+137: Did you hear about the traitor?
+138: What traitor?
+139: One of the new ones. She told Phosphate she wanted to leave. He told her that wasn't an option. So she tried to escape. She was trying to get back to her husband on the outside. But they caught her. They're going to send her into the arms of the Great Sleeper.
+140: The what now?
+141: They're going to punish her... once and for all.
+142: Right. I thought that's what you meant.
+143: Go to the Front Gate
+144: Go to the front gate.
+145: Time to send that poor woman into the arms of the Great Sleeper.
+146: Follow the Villager
+147: Follow the villager without being discovered.
+148: Save the Woman
+149: Set off a bomb behind the man.
+150: If you have any words of repentance… Best to utter them now!
+151: Need to do something quick! ...
+152: I had a feeling this dynamite would come in handy.
+153: Touch the bomb icon to set the dynamite, then touch it again to make it explode. Make sure you are far enough away, or you will get hurt in the blast. You must take out the man before time runs out
+154: Send the Woman Back
+155: Send the woman to her husband.
+156: Are you Mr. Sirk's wife? 
+157: How did you know? Do you know my husband?
+158: No time to explain. Come on; let's get you back to your husband!
+159: My dear? Is that you?!
+160: I'm sorry, Preston. I'll never leave you!
+161: This carriage is broken. It may take time to repair it.
+162: Thanks for everything. In return, I'll tell you the code that you can use to get closer to Phosphate.
+163: Got it. I'll be on my way now, so you two take care of yourselves.
+164: Defeat James
+165: Set off a bomb near James and his men to defeat them.
+166: Are you new to our community?
+167: Yeah, it's, uh... quite a place you got here.
+168: My name is Phosphate. I lead these good people.
+169: I thought names were kind of a no-no around here.
+170: Only because one must earn one's name. And most of my children have yet to ascend from the darkness enveloping them.
+171: Some of them have even been whispering heresy against me. Would you prove your conviction, sir?
+172: How so?
+173: These rats must be made an example of.
+174: Find them. And send them from this world.
+175: My lord, do you really trust him?
+176: I trust nobody. But he should make an excellent pawn. If he cannot get rid of those rats, then the rats will get rid of him.
+177: My wise lord...
+178: Those rats will never learn, and so they will never reach true enlightenment here. Change your ways and you will find salvation!
+179: Don't move!
+180: Reach for the sky!
+181: I gotta get out of here!
+182: Seems like they're gone...
+183: Feds! What have I gotten myself into?!
+184: Escape from the Feds
+185: Escape from the feds.
+186: You've returned... I wasn't expecting you here so soon...
+187: Those "rats" were federal marshals!
+188: Really? ... Well then, you've done the community a great service.
+189: You knew, didn't you?
+190: You are truly one of us now, my boy. 
+191: The federal government has been seeking to destroy everything we've built.
+192: They're not the only ones infiltrating our community.
+193: Bandits. Opportunists. I've been watching them for quite some time.
+194: I want you to take care of them.
+195: Defeat the Bandit
+196: Find and defeat the bandit.
+197: A hunter? ... Interesting.
+198: Catch me if you can!
+199: So long! Ha ha ha!
+200: Hahahaha!
+201: You beat all my men! I'm impressed!
+202: You won't be for long.
+203: Wait, are you...? Are you William's brother? You got his eyes!
+204: You know my brother?
+205: Sure but do! Soon as I met him, I knew I was talking to an outlaw.
+206: We got a way of recognizing a certain quality in each other. Ha ha!
+207: He came to join the whackadoos 'cause he said something was troubling him. 
+208: He couldn't get behind Phosphate's insanity, though. 
+209: He found out about a guy who lives in a cave. The Man Who Walks in Darkness.
+210: Supposed to have great wisdom to share. So he set off looking for him.
+211: Any idea where he went?
+212: A cave. Just north of the old ghost town.
+213: Much obliged.
+214: Sorry about your men.
+215: Enh. They were useless, anyhow.
+216: I admire your courage, but your abilities leave something to be desired.
+217: Wolf King Dell
+218: Defeat or lasso Dell.
+219: We've had something of a wolf problem lately. They sneak in through our fences, attack our livestock. There's a man living among them named Dell. He's dubbed himself the King of Wolves. It is in our community's interest to deal with him. You would do yourself a favor to be the one to rid us of this 'Wolf King.' Phosphate would surely take notice.
+220: You wouldn't be Dell by any chance, would you?
+221: The king of wolves! Dell! I'm Dell!
+222: Come out, children! Come out and play!
+223: We thank you for your help. This Dell character... was he really a man?
+224: Nope. More like a wolf with a man's face.
+225: The Best Horse
+226: Prove which horse is the best by winning the race!
+227: My horse can get going much faster than yours!
+228: Mine's a long haul horse! It's got more stamina than yours!
+229: Still. Mine's better.
+230: Is not!
+231: How about a race, boys? Then we'll know whose is better.
+232: Good idea.
+233: Yeah yeah! Good idea!
+234: DEFIANT FOLLOWER
+235: LOUD FOLLOWER
+236: Looks like MY horse is the best.
+237: That's only because the race was too short! Mine would've won in the long run.
+238: Wrong! It's because the race was too long! My horse was ahead at first!
+239: You've got it. I'll go back and prepare our dinner. Don't keep us waiting now!
+240: You've got the swamp treasure map.
+241: Go back to the ghost town.
+242: The Pretend Police
+243: Find and defeat the deviant madman.
+244: Several of the womenfolk have gone missing over the last month. 
+245: That can't be good news. 
+246: It gets worse. One of our missionaries came across a massive pile of bones on a nearby mountain. Our great leader would be grateful if you could track this monster down and send him from this world.
+247: Oooh! A visitor! Bet you came to drag me in and get a reward! Is that right, fella? Well, wait, wait, don't shoot! Let's do this like men. Let me get my revolver! Be right back!
+248: Hey, man, is this your woman?! AH HA HA HA!
+249: I found him! I found the deviant! He ended a poor woman, just now!
+250: Now I'm the good guy and you're the bad guy! HA HA HA!
+251: We found his diary in his tent. What a twisted mind. 
+252: The community of Phosphorous thanks you.
+253: Deviant Madman
+254: The Brothers Green
+255: Find and beat down the Green brothers.
+256: Do you know Jimmy and Johnny Green? They're very zealous. TOO Zealous for Phosphate's liking.
+257: What did they do?
+258: They've been venturing out into the world to spread the good word. 
+259: Seems harmless enough.
+260: Their way of spreading the word is to cut down all non-believers. Phosphate doesn't want that sort of attention. I'm afraid it's THEIR turn to be cut down.
+261: The government put a bounty on us! But I don't think it's high enough! It's an insult to Phosphate!
+262: Well... If I put you down right now, the bounty on ME will go even higher!
+263: No! You can't!
+264: I'm kidding. We just need to make our message a little clearer and a little louder!
+265: You got somethin' in mind?
+266: Sure do. We're gonna set the world on fire!
+267: Look at that... It's beautiful, ain't it?
+268: When you said we was gonna set the world on fire... I didn't realize you meant we'd do it real-like.
+269: Look! Over there! A non-believer! Cut him down in the name of judgment!
+270: I will tell Phosphate of your deeds. 
+271: Yeah, uh... You do that.
+272: Jimmy Green
+273: Johnny Green
+274: Hold up! Big brother!
+275: Jimmy! No!!!
+276: Defeat Buck
+277: Defeat Buck and his family.
+278: Go back to the Sheriff.
+279: Catch up with the bandit and don't let him get too far away.
+280: Buck's Family
+281: Defeat all bandits.
+282: Go back to town.
+283: Preston's wife
+284: Bandit

@@ -1,0 +1,155 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 9,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 14,
+   "h": 15
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 18
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 13,
+   "h": 17
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "index": 6,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 18,
+   "h": 17
+  },
+  {
+   "index": 7,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "index": 8,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 15,
+   "h": 15
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 43,
+ "pixel_format": -30584,
+ "palette_count": 2,
+ "colors_per_palette": 14,
+ "palettes": [
+  [
+   "00FF00FF",
+   "FF68290C",
+   "FF3C1B0C",
+   "FF7E3C17",
+   "FFB9682F",
+   "FF653414",
+   "FFC76F38",
+   "FFF7A866",
+   "FFD38355",
+   "FF934B24",
+   "FFF6C27B",
+   "FF51271A",
+   "FFBE4A18",
+   "FF7C4B25"
+  ],
+  [
+   "00FF00FF",
+   "FF68290C",
+   "FF3C1B0C",
+   "FF7E3C17",
+   "FFF0B040",
+   "FF653414",
+   "FFC76F38",
+   "FFF8F8F8",
+   "FFF8F090",
+   "FF934B24",
+   "FFF6C27B",
+   "FF51271A",
+   "FFEA8100",
+   "FF7C4B25"
+  ]
+ ],
+ "data_format": 5632,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  105,
+  233,
+  395,
+  506,
+  634,
+  762,
+  915,
+  1028
+ ],
+ "end_pos": 1320,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  105,
+  128,
+  162,
+  111,
+  128,
+  128,
+  153,
+  113,
+  113
+ ]
+}

@@ -1,0 +1,1254 @@
+Объекты уровня 4 (lib14 chunk0, читается в e.A()).
+Формат записи (e.a(r), e.java:7230): type u8 | id s16 | x_px s16 | y_px s16 | nParams u8 | params s16*n.
+Координаты s/t в движке = x_px*256 (фикс). Класс объекта по type: {5: 'l', 7: 'l', 11: 'l', 12: 'l', 13: 'l', 16: 'l', 19: 'l', 21: 'l', 22: 'l', 26: 'l', 27: 'l', 28: 'l', 30: 'l', 31: 'l', 32: 'l', 33: 'l', 35: 'l', 37: 'l', 38: 'l', 100: 'l', 101: 'l', 102: 'l', 104: 'l', 1001: 'l', 1: 'g', 8: 'g', 29: 'g', 36: 'g', 3: 'n', 9: 'n', 18: 'n', 20: 'n', 34: 'n', 4: 'f', 14: 'f', 25: 'f', 50: 'i', 2: 'c'}.
+Всего записей: 1248; поток прочитан ровно до конца файла (25494 байт).
+Сводка по типам: type 1 x808 (g), type 2 x1 (c), type 3 x7 (n), type 4 x24 (f), type 5 x4 (l), type 6 x15 (m), type 7 x5 (l), type 9 x82 (n), type 11 x5 (l), type 13 x174 (l), type 14 x2 (f), type 15 x4 (m), type 19 x17 (l), type 22 x26 (l), type 26 x1 (l), type 28 x18 (l), type 31 x1 (l), type 34 x1 (n), type 35 x18 (l), type 50 x17 (i), type 108 x15 (m), type 109 x3 (m)
+
+#0    type=4     class=f id=150    pos=(0,5760) params=[0, 1920, 1920]
+#1    type=4     class=f id=151    pos=(0,7680) params=[0, 1914, 1346]
+#2    type=4     class=f id=1446   pos=(2792,2066) params=[0, 1050, 918]
+#3    type=4     class=f id=23     pos=(2993,1383) params=[0, 848, 684]
+#4    type=4     class=f id=95     pos=(2384,1449) params=[0, 611, 615]
+#5    type=4     class=f id=97     pos=(2384,903) params=[0, 611, 548]
+#6    type=4     class=f id=163    pos=(-49,-93) params=[0, 611, 548]
+#7    type=4     class=f id=148    pos=(2385,359) params=[0, 609, 548]
+#8    type=4     class=f id=149    pos=(2993,546) params=[0, 618, 440]
+#9    type=4     class=f id=358    pos=(3609,543) params=[0, 660, 443]
+#10   type=4     class=f id=152    pos=(2799,2981) params=[0, 1043, 860]
+#11   type=4     class=f id=153    pos=(1920,3840) params=[0, 1920, 1920]
+#12   type=4     class=f id=154    pos=(1920,5760) params=[0, 1920, 1920]
+#13   type=4     class=f id=155    pos=(1914,7680) params=[0, 1931, 1956]
+#14   type=4     class=f id=1447   pos=(4268,360) params=[0, 1106, 759]
+#15   type=4     class=f id=156    pos=(4766,1916) params=[0, 995, 1925]
+#16   type=4     class=f id=584    pos=(3839,1383) params=[0, 929, 2459]
+#17   type=4     class=f id=157    pos=(3840,3840) params=[0, 1920, 1920]
+#18   type=4     class=f id=158    pos=(3840,5760) params=[0, 1920, 1920]
+#19   type=4     class=f id=159    pos=(3840,7680) params=[0, 1931, 2033]
+#20   type=4     class=f id=144    pos=(5372,359) params=[0, 962, 1560]
+#21   type=4     class=f id=160    pos=(5759,1917) params=[0, 1920, 1920]
+#22   type=4     class=f id=161    pos=(5760,3840) params=[0, 1920, 1920]
+#23   type=4     class=f id=162    pos=(5760,5760) params=[0, 1920, 1920]
+#24   type=6     class=m id=37     pos=(3858,9603) params=[-32768, 96, 96, 0, 0, 38, 0, -1]
+#25   type=6     class=m id=1061   pos=(3597,2570) params=[-24576, 215, 147, 0, 0, 1861, 0, -1] | params[0] биты: flag13(->w&8192)
+#26   type=6     class=m id=1070   pos=(3333,1548) params=[-24576, 192, 174, 0, 0, 1862, 0, -1] | params[0] биты: flag13(->w&8192)
+#27   type=6     class=m id=1085   pos=(2576,1254) params=[-24576, 333, 102, 0, 0, 1864, 0, -1] | params[0] биты: flag13(->w&8192)
+#28   type=3     class=n id=1877   pos=(2712,1128) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 0, 0, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#29   type=26    class=l id=1086   pos=(2753,1196) params=[8, 1, 12, 7, 100, 3, 0] | params[0] биты: flag3(->w&8)
+#30   type=9     class=n id=1087   pos=(2682,881) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 2, 75, 130, 4, -1, 1600, -1, 0, 3, 2, 3] | params[0] биты: flag3(->w&8)
+#31   type=9     class=n id=1088   pos=(2741,882) params=[8, 2, 0, 1, 4, 0, -50, -50, 150, 150, 10, 1, 75, 130, 16, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#32   type=9     class=n id=1089   pos=(2799,882) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 7, 75, 130, 128, -1, 1600, -1, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#33   type=9     class=n id=1090   pos=(2741,1425) params=[8, 2, 0, 3, 8, 0, -50, -50, 150, 150, 10, 1, 75, 130, 128, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#34   type=6     class=m id=1091   pos=(2630,758) params=[-24576, 222, 138, 0, 0, 1866, 0, -1] | params[0] биты: flag13(->w&8192)
+#35   type=3     class=n id=1875   pos=(2501,825) params=[8, 2, 0, 1, 4, -1, -50, -50, 150, 150, 0, 0, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#36   type=3     class=n id=1876   pos=(2472,864) params=[8, 2, 0, 0, 1, -1, -50, -50, 150, 150, 0, 0, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#37   type=3     class=n id=1878   pos=(2514,875) params=[8, 2, 0, 2, 7, -1, -50, -50, 150, 150, 0, 0, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#38   type=6     class=m id=1111   pos=(3302,857) params=[-24576, 89, 87, 0, 0, 1868, 0, -1] | params[0] биты: flag13(->w&8192)
+#39   type=9     class=n id=1869   pos=(3102,821) params=[8, 2, 0, 0, 1, 1, -50, -50, 150, 150, 10, 1, 75, 130, 16, -1, 1600, -1, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#40   type=50    class=i id=44     pos=(2901,8691) params=[0, 0, 5007, 5008, 0, 49, 0, 0, 0, 0, -1, 0, 51, 0, 0, 0, 0, 47, 0, 48, 46, 0, 0, 0, 43, 0, 30, 0, 0, 0]
+#41   type=14    class=f id=58     pos=(1734,8151) params=[8192, 858, 822, 2, 1, 0, 0, 0, -1, 4] | params[0] биты: flag13(->w&8192)
+#42   type=14    class=f id=59     pos=(1013,7859) params=[8192, 246, 636, 2, 2, 0, 0, 0, -1, 4] | params[0] биты: flag13(->w&8192)
+#43   type=6     class=m id=1883   pos=(2357,8778) params=[-16384, 158, 158, 1, 43, 1884, 0, -1]
+#44   type=6     class=m id=1885   pos=(1928,8688) params=[-16384, 185, 266, 1, 43, 1437, 0, -1]
+#45   type=6     class=m id=1438   pos=(1272,8435) params=[-16384, 158, 158, 1, 43, 1439, 0, -1]
+#46   type=6     class=m id=1440   pos=(1032,8180) params=[-16384, 269, 140, 1, 43, 1441, 0, -1]
+#47   type=6     class=m id=300    pos=(923,7173) params=[-16384, 95, 72, 1, 43, 10006, 0, -1]
+#48   type=50    class=i id=60     pos=(1442,8202) params=[0, 1, 5022, 5023, 0, 64, 0, 0, 162, 5, 2, 0, 0, 0, 0, 0, 0, 62, 0, 63, 61, 0, 0, -1, -1, 0, 0, 0, 0, 0]
+#49   type=7     class=l id=66     pos=(1769,7145) params=[8, 0, 26, 162, 60] | params[0] биты: flag3(->w&8)
+#50   type=7     class=l id=67     pos=(1659,7175) params=[8, 0, 26, 162, 60] | params[0] биты: flag3(->w&8)
+#51   type=7     class=l id=68     pos=(3300,6435) params=[8, 0, 26, 162, 60] | params[0] биты: flag3(->w&8)
+#52   type=7     class=l id=69     pos=(2472,6051) params=[8, 0, 26, 162, 60] | params[0] биты: flag3(->w&8)
+#53   type=7     class=l id=70     pos=(2081,5816) params=[8, 0, 26, 162, 60] | params[0] биты: flag3(->w&8)
+#54   type=11    class=l id=72     pos=(1449,6636) params=[8, 0, 5, 1, 0, -50, -50, 150, 150, 6, 2, 100, -1, 30, 60, 9000, 6, 75, 6000] | params[0] биты: flag3(->w&8)
+#55   type=11    class=l id=73     pos=(1524,6960) params=[8, 0, 5, 2, 0, -50, -50, 150, 150, 6, 2, 100, -1, 30, 60, 9000, 6, 75, 6000] | params[0] биты: flag3(->w&8)
+#56   type=11    class=l id=74     pos=(1527,6095) params=[8, 0, 5, 1, 0, -50, -50, 150, 150, 6, 2, 100, -1, 30, 60, 9000, 6, 75, 6000] | params[0] биты: flag3(->w&8)
+#57   type=11    class=l id=75     pos=(2298,5942) params=[8, 0, 5, 1, 0, -50, -50, 150, 150, 6, 2, 100, -1, 30, 60, 9000, 6, 75, 6000] | params[0] биты: flag3(->w&8)
+#58   type=11    class=l id=76     pos=(2250,6329) params=[8, 0, 5, 2, 0, -50, -50, 150, 150, 6, 2, 100, -1, 30, 60, 9000, 6, 75, 6000] | params[0] биты: flag3(->w&8)
+#59   type=50    class=i id=29     pos=(1466,8202) params=[0, 0, 5022, 5023, 0, 0, 0, 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 1890, 0, 1891, 0, 0, 0, -1, -1, 0, 0, 0, 0, 0]
+#60   type=50    class=i id=10004  pos=(953,6744) params=[0, 0, 0, 0, 0, 51, 0, 0, 0, 0, -1, 0, 51, 0, 0, 0, 500, 10005, 0, 705, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#61   type=50    class=i id=789    pos=(929,6744) params=[0, 17, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 790, 0, 791, 776, 0, 0, 2, 774, 0, 0, 0, 0, 0]
+#62   type=9     class=n id=792    pos=(3570,4356) params=[8, 2, 0, 0, 7, 0, -50, -50, 150, 150, 10, 0, 100, 789, 16, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#63   type=9     class=n id=793    pos=(3879,4530) params=[8, 2, 0, 0, 7, 1, -50, -50, 150, 150, 10, 0, 100, 789, 4, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#64   type=9     class=n id=764    pos=(3749,4718) params=[8, 2, 0, 0, 8, 0, -50, -50, 150, 150, 10, 0, 100, 789, 8, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#65   type=9     class=n id=765    pos=(3863,4385) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 0, 100, 789, 8, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#66   type=9     class=n id=766    pos=(3575,4560) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 0, 100, 789, 16, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#67   type=9     class=n id=774    pos=(3746,4362) params=[2056, 2, 0, 0, 4, 0, -50, -50, 150, 150, 10, 0, 500, 789, 4, -1, 1600, -1, 5004, 0, -1, 3] | params[0] биты: flag3(->w&8), flag11(->w&0x200000)
+#68   type=50    class=i id=1298   pos=(953,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 1299, 0, 0, 0, 500, 1879, 0, 1880, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#69   type=5     class=l id=1886   pos=(3255,4478) params=[8, 0, 2, 4, 1, 2, 30, 1024, 9, 2040, 3060, 3825, 80, 86, 100, 0, 900, 0, 0, 0, 3, 0] | params[0] биты: flag3(->w&8)
+#70   type=50    class=i id=28     pos=(929,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, -1, 0, -1, 0, 51, 0, 0, 0, 0, 115, 0, 103, 98, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#71   type=19    class=l id=1889   pos=(4175,6501) params=[8, 1, 12, 3, 0, 0] | params[0] биты: flag3(->w&8)
+#72   type=50    class=i id=71     pos=(953,6744) params=[0, 0, 0, 0, 0, 33, 0, 0, 0, 1, -1, 0, 33, 0, 0, 0, 0, 117, 0, 52, 118, 0, 1, -1, 0, 0, 0, 0, 0, 0]
+#73   type=28    class=l id=116    pos=(3516,3942) params=[8, 1, 12, 3, 100, 4, 0, 1] | params[0] биты: flag3(->w&8)
+#74   type=50    class=i id=120    pos=(977,6744) params=[0, 0, 0, 0, 0, 50, 0, 0, 0, 1, -1, 0, 50, 0, 0, 0, 0, 122, 0, 119, 123, 0, 1, -1, 0, 0, 0, 0, 0, 0]
+#75   type=28    class=l id=121    pos=(6000,5600) params=[8, 1, 12, 3, 100, 4, 0, 1] | params[0] биты: flag3(->w&8)
+#76   type=50    class=i id=125    pos=(1001,6744) params=[0, 0, 0, 0, 0, 129, 0, 0, 0, 1, -1, 0, 129, 0, 0, 0, 0, 127, 0, 124, 128, 0, 1, -1, 0, 0, 0, 0, 2, 0]
+#77   type=50    class=i id=706    pos=(1049,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 708, 0, 709, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#78   type=50    class=i id=347    pos=(1073,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64, 0, 0, 0, 0, 707, 0, 424, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#79   type=50    class=i id=130    pos=(1025,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 132, 0, 131, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#80   type=9     class=n id=1860   pos=(3557,3509) params=[8, 2, 0, 1, 8, 0, -50, -50, 150, 150, 10, 7, 75, 130, 4, -1, 1600, -1, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#81   type=9     class=n id=1053   pos=(3563,3143) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 1, 75, 130, 4, -1, 1600, -1, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#82   type=9     class=n id=1054   pos=(3618,3144) params=[8, 2, 0, 1, 4, 0, -50, -50, 150, 150, 10, 5, 75, 130, 128, -1, 1600, -1, 0, 4, 3, 3] | params[0] биты: flag3(->w&8)
+#83   type=9     class=n id=1055   pos=(3335,2561) params=[8, 2, 0, 0, 4, 0, -50, -50, 150, 150, 10, 1, 75, 130, 8, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#84   type=9     class=n id=1056   pos=(3057,2990) params=[8, 2, 0, 3, 1, 0, -50, -50, 150, 150, 10, 5, 75, 130, 16, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#85   type=9     class=n id=1057   pos=(3094,3044) params=[8, 2, 0, 3, 7, 1, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, -1, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#86   type=9     class=n id=1058   pos=(3903,2549) params=[8, 2, 0, 1, 8, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#87   type=9     class=n id=1059   pos=(3948,2549) params=[8, 2, 0, 1, 7, 0, -50, -50, 150, 150, 10, 0, 75, 130, 128, -1, 1600, -1, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#88   type=9     class=n id=1060   pos=(3984,2552) params=[8, 2, 0, 1, 8, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, -1, 0, 3, 3, 3] | params[0] биты: flag3(->w&8)
+#89   type=9     class=n id=1063   pos=(3465,2703) params=[8, 2, 0, 0, 4, 1, -50, -50, 150, 150, 10, 5, 75, 130, 128, 0, 1600, -1, 0, 3, 5, 3] | params[0] биты: flag3(->w&8)
+#90   type=9     class=n id=1065   pos=(3965,2645) params=[8, 2, 0, 2, 7, 0, -50, -50, 150, 150, 10, 7, 75, 130, 4, -1, 1600, -1, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#91   type=9     class=n id=1066   pos=(3944,2088) params=[8, 2, 0, 1, 4, 0, -50, -50, 150, 150, 10, 1, 75, 130, 8, -1, 1600, -1, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#92   type=9     class=n id=1067   pos=(3570,1830) params=[8, 2, 0, 0, 1, 1, -50, -50, 150, 150, 10, 5, 75, 130, 16, -1, 1600, -1, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#93   type=9     class=n id=1068   pos=(3908,1791) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 7, 75, 130, 16, -1, 1600, -1, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#94   type=9     class=n id=1069   pos=(3968,1580) params=[8, 2, 0, 1, 4, 0, -50, -50, 150, 150, 10, 0, 75, 130, 128, -1, 1600, -1, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#95   type=9     class=n id=1071   pos=(3039,1565) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 1, 75, 130, 4, -1, 1600, 1863, 0, 1, 4, 3] | params[0] биты: flag3(->w&8)
+#96   type=9     class=n id=1072   pos=(3011,1614) params=[8, 2, 0, 0, 8, 0, -50, -50, 150, 150, 10, 5, 75, 130, 4, -1, 1600, 1863, 0, 1, 3, 3] | params[0] биты: flag3(->w&8)
+#97   type=9     class=n id=1073   pos=(3068,1649) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 6, 75, 130, 4, -1, 1600, 1863, 0, 1, 3, 3] | params[0] биты: flag3(->w&8)
+#98   type=9     class=n id=1074   pos=(3039,1716) params=[8, 2, 0, 0, 4, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, 1863, 0, 1, 3, 3] | params[0] биты: flag3(->w&8)
+#99   type=9     class=n id=1075   pos=(3837,1610) params=[8, 2, 0, 2, 9, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, 1863, 0, 1, -1, 3] | params[0] биты: flag3(->w&8)
+#100  type=9     class=n id=1076   pos=(3795,1707) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, 1863, 0, 1, 3, 3] | params[0] биты: flag3(->w&8)
+#101  type=9     class=n id=1077   pos=(3071,1565) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 1, 75, 130, 8, -1, 1600, 0, 0, 1, 3, 3] | params[0] биты: flag3(->w&8)
+#102  type=9     class=n id=1078   pos=(3093,1614) params=[8, 2, 0, 0, 4, 0, -50, -50, 150, 150, 10, 5, 75, 130, 4, -1, 1600, 0, 0, 1, 4, 3] | params[0] биты: flag3(->w&8)
+#103  type=9     class=n id=1079   pos=(3039,1658) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 1, 75, 130, 8, -1, 1600, 0, 0, 1, 4, 3] | params[0] биты: flag3(->w&8)
+#104  type=9     class=n id=1080   pos=(3071,1719) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 5, 75, 130, 16, -1, 1600, 0, 0, 1, 4, 3] | params[0] биты: flag3(->w&8)
+#105  type=9     class=n id=1081   pos=(2930,1787) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 6, 75, 130, 128, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#106  type=9     class=n id=1082   pos=(2676,1577) params=[8, 2, 0, 0, 7, 0, -50, -50, 150, 150, 10, 7, 75, 130, 128, -1, 1600, 0, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#107  type=9     class=n id=1083   pos=(2655,1791) params=[8, 2, 0, 0, 4, 1, -50, -50, 150, 150, 10, 1, 75, 130, 128, -1, 1600, 0, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#108  type=9     class=n id=1094   pos=(2889,584) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, 0, 0, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#109  type=9     class=n id=1095   pos=(3203,767) params=[8, 2, 0, 2, 3, 13, -50, -50, 150, 150, 10, 0, 75, 130, 16, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#110  type=9     class=n id=1096   pos=(3381,809) params=[8, 2, 0, 2, 1, 13, -50, -50, 150, 150, 10, 0, 75, 130, 4, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#111  type=9     class=n id=1097   pos=(3564,713) params=[8, 2, 0, 2, 1, 13, -50, -50, 150, 150, 10, 7, 75, 130, 4, -1, 1600, 0, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#112  type=9     class=n id=1098   pos=(3561,839) params=[8, 2, 0, 2, 8, 1, -50, -50, 150, 150, 10, 6, 75, 130, 128, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#113  type=9     class=n id=1099   pos=(3771,863) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 1, 75, 130, 4, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#114  type=9     class=n id=1100   pos=(3743,710) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 6, 75, 130, 4, -1, 1600, 0, 0, 1, 5, 3] | params[0] биты: flag3(->w&8)
+#115  type=9     class=n id=1101   pos=(3740,788) params=[8, 2, 0, 2, 8, 0, -50, -50, 150, 150, 10, 5, 75, 130, 4, -1, 1600, 0, 0, 3, 2, 3] | params[0] биты: flag3(->w&8)
+#116  type=9     class=n id=1102   pos=(3921,840) params=[8, 2, 0, 2, 1, 0, -50, -50, 150, 150, 10, 7, 75, 130, 16, -1, 1600, 0, 0, 1, 2, 3] | params[0] биты: flag3(->w&8)
+#117  type=9     class=n id=1107   pos=(4221,689) params=[8, 2, 0, 2, 7, 0, -50, -50, 150, 150, 10, 6, 75, 130, 4, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#118  type=9     class=n id=1109   pos=(4220,771) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 7, 75, 130, 256, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#119  type=9     class=n id=1110   pos=(4128,918) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 5, 75, 130, 4, -1, 1600, 0, 0, 1, 0, 3] | params[0] биты: flag3(->w&8)
+#120  type=50    class=i id=373    pos=(1049,6744) params=[0, 27, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 2009, 0, 374, 0, 0, 0, -1, 2007, 0, 0, 0, 0, 0]
+#121  type=6     class=m id=2010   pos=(4286,615) params=[8192, 24, 318, 6, 0, 0, 0, -1] | params[0] биты: flag13(->w&8192)
+#122  type=6     class=m id=375    pos=(5265,438) params=[8192, 24, 470, 6, 0, 0, 0, -1] | params[0] биты: flag13(->w&8192)
+#123  type=9     class=n id=2012   pos=(4280,684) params=[8, 2, 0, 0, 9, 1, -50, -50, 150, 150, 10, 1, 100, 373, 128, 0, 1600, 588, 0, 1, 0, 0] | params[0] биты: flag3(->w&8)
+#124  type=9     class=n id=376    pos=(4280,852) params=[8, 2, 0, 0, 8, 1, -50, -50, 150, 150, 10, 1, 100, 373, 128, 0, 1600, 588, 0, 1, 4, 0] | params[0] биты: flag3(->w&8)
+#125  type=9     class=n id=457    pos=(4277,770) params=[8, 2, 0, 0, 4, 1, -50, -50, 150, 150, 10, 1, 100, 373, 16, 10, 1600, 588, 0, 3, 0, 6] | params[0] биты: flag3(->w&8)
+#126  type=9     class=n id=459    pos=(4979,615) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 1, 100, 373, 8, 10, 1600, 588, 0, 1, 3, 4] | params[0] биты: flag3(->w&8)
+#127  type=9     class=n id=497    pos=(4979,825) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 1, 100, 373, 8, 0, 1600, 588, 0, 1, 3, 4] | params[0] биты: flag3(->w&8)
+#128  type=9     class=n id=2013   pos=(5231,651) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 1, 100, 373, 16, 0, 1600, -1, 0, 2, 3, 6] | params[0] биты: flag3(->w&8)
+#129  type=9     class=n id=589    pos=(5231,747) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 1, 100, 373, 16, 0, 1600, -1, 0, 1, 0, 6] | params[0] биты: flag3(->w&8)
+#130  type=50    class=i id=653    pos=(1073,6744) params=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 687, 0, 0, 0, 0, 2014, 0, 654, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0]
+#131  type=9     class=n id=2019   pos=(5549,839) params=[0, 2, 0, 2, 8, 0, -50, -50, 150, 150, 10, 6, 100, 653, 16, -1, 1600, -1, 0, 1, -1, 6]
+#132  type=9     class=n id=680    pos=(5784,809) params=[0, 2, 0, 2, 3, 0, -50, -50, 150, 150, 10, 7, 100, 653, 16, -1, 1600, -1, 0, 4, 3, 6]
+#133  type=6     class=m id=2020   pos=(5330,726) params=[-24576, 116, 225, 0, 0, 2021, 0, -1] | params[0] биты: flag13(->w&8192)
+#134  type=6     class=m id=681    pos=(5775,960) params=[-24576, 171, 32, 0, 0, 2022, 0, -1] | params[0] биты: flag13(->w&8192)
+#135  type=50    class=i id=655    pos=(1097,6744) params=[0, 18, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 2015, 0, 656, 0, 0, 0, -1, 2007, 0, 0, 0, 0, 0]
+#136  type=50    class=i id=658    pos=(1121,6744) params=[0, 0, 0, 0, 140, 0, 0, 0, 0, 0, 0, 0, 687, 0, 0, 0, 0, 2016, 0, 659, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+#137  type=9     class=n id=2017   pos=(5789,2898) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 0, 100, 658, 4, -1, 1600, -1, 0, 1, 3, 6] | params[0] биты: flag3(->w&8)
+#138  type=9     class=n id=660    pos=(5637,2895) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 0, 100, 658, 4, -1, 1600, -1, 0, 1, 3, 6] | params[0] биты: flag3(->w&8)
+#139  type=9     class=n id=661    pos=(5468,2753) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 0, 100, 658, 4, -1, 1600, -1, 0, 1, 3, 6] | params[0] биты: flag3(->w&8)
+#140  type=9     class=n id=662    pos=(5345,2748) params=[8, 2, 0, 0, 3, 0, -50, -50, 150, 150, 10, 0, 100, 658, 4, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#141  type=9     class=n id=663    pos=(5063,2231) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 0, 100, 658, 4, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#142  type=9     class=n id=664    pos=(4895,2213) params=[8, 2, 0, 0, 4, 1, -50, -50, 150, 150, 10, 1, 100, 658, 8, -1, 1600, -1, 0, 1, 4, 6] | params[0] биты: flag3(->w&8)
+#143  type=9     class=n id=665    pos=(4665,2517) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 1, 100, 658, 8, -1, 1600, -1, 0, 1, 2, 4] | params[0] биты: flag3(->w&8)
+#144  type=9     class=n id=666    pos=(4634,2663) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 5, 100, 658, 4, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#145  type=9     class=n id=667    pos=(4268,3563) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 10, 5, 100, 658, 8, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#146  type=9     class=n id=668    pos=(4775,3606) params=[8, 2, 0, 3, 1, 0, -50, -50, 150, 150, 10, 2, 100, 658, 8, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#147  type=9     class=n id=669    pos=(5261,3686) params=[8, 2, 0, 2, 3, 0, -50, -50, 150, 150, 10, 0, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#148  type=9     class=n id=670    pos=(5489,3395) params=[8, 2, 0, 1, 4, 0, -50, -50, 150, 150, 10, 0, 100, 658, 128, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#149  type=9     class=n id=671    pos=(5838,3435) params=[8, 2, 0, 2, 1, 0, -50, -50, 150, 150, 10, 0, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#150  type=9     class=n id=672    pos=(6225,3303) params=[8, 2, 0, 2, 4, 0, -50, -50, 150, 150, 10, 0, 100, 658, 128, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#151  type=9     class=n id=673    pos=(5708,4046) params=[8, 2, 0, 2, 1, 0, -50, -50, 150, 150, 10, 7, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#152  type=9     class=n id=674    pos=(5484,4208) params=[8, 2, 0, 3, 1, 0, -50, -50, 150, 150, 10, 2, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#153  type=9     class=n id=675    pos=(5867,4410) params=[8, 2, 0, 3, 4, 0, -50, -50, 150, 150, 10, 0, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#154  type=9     class=n id=676    pos=(6150,4544) params=[8, 2, 0, 2, 3, 0, -50, -50, 150, 150, 10, 5, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#155  type=9     class=n id=677    pos=(6368,4164) params=[8, 2, 0, 1, 3, 0, -50, -50, 150, 150, 10, 5, 100, 658, 128, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#156  type=9     class=n id=678    pos=(6542,4163) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 7, 100, 658, 128, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#157  type=9     class=n id=679    pos=(6413,3918) params=[8, 2, 0, 1, 1, 0, -50, -50, 150, 150, 10, 1, 100, 658, 16, -1, 1600, -1, 0, 1, 2, 6] | params[0] биты: flag3(->w&8)
+#158  type=5     class=l id=2018   pos=(6051,2105) params=[8, 0, 2, 2, 1, 2, 30, 1024, 9, 2040, 3060, 3825, 95, 100, 105, 0, 900, 0, 0, 0, 2, 0] | params[0] биты: flag3(->w&8)
+#159  type=2     class=c id=10     pos=(3909,9680) params=[0, 2, 0, 2, 450, 511, 0, 1888, 10]
+#160  type=5     class=l id=1888   pos=(2,2) params=[0, 0, 2, 0, 1, 2, 30, 1024, 6, 2040, 3060, 3825, 80, 86, 100, -2, 900, 0, 0, 0, 0, 0]
+#161  type=3     class=n id=30     pos=(3906,9678) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 0, 0, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#162  type=9     class=n id=43     pos=(885,7233) params=[8, 2, 0, 0, 11, 0, -50, -50, 150, 150, 10, 0, 999, 0, 0, -1, 1600, -1, 5001, 0, -1, 3] | params[0] биты: flag3(->w&8)
+#163  type=3     class=n id=57     pos=(497,7215) params=[8, 2, 0, 0, 1, 0, -50, -50, 150, 150, 0, 5002, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#164  type=3     class=n id=657    pos=(5856,1787) params=[8, 2, 0, 0, 10, 0, -50, -50, 150, 150, 0, 5006, 0, 3, 0, -1, -1, -1] | params[0] биты: flag3(->w&8)
+#165  type=5     class=l id=1887   pos=(486,6836) params=[0, 0, 2, 0, 1, 2, 30, 1024, 9, 2040, 3060, 3825, 95, 100, 105, 0, 900, 0, 0, 0, 3, 0]
+#166  type=1     class=g id=849    pos=(3705,9515) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#167  type=1     class=g id=10002  pos=(3377,9609) params=[8, 0, 5, 11] | sprite: lib=0 sub=5 anim=11
+#168  type=1     class=g id=850    pos=(3693,9425) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#169  type=1     class=g id=851    pos=(3515,9417) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#170  type=1     class=g id=852    pos=(3306,9426) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#171  type=1     class=g id=853    pos=(3285,9425) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#172  type=1     class=g id=854    pos=(3221,9212) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#173  type=1     class=g id=1137   pos=(2924,8984) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#174  type=1     class=g id=1300   pos=(2679,8856) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#175  type=1     class=g id=1138   pos=(2523,9008) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#176  type=1     class=g id=1301   pos=(2540,9002) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#177  type=1     class=g id=1143   pos=(2139,9008) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#178  type=1     class=g id=1144   pos=(1665,8976) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#179  type=1     class=g id=1145   pos=(1680,8991) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#180  type=1     class=g id=1146   pos=(1422,8861) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#181  type=1     class=g id=1148   pos=(1301,8796) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#182  type=1     class=g id=1149   pos=(1325,8796) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#183  type=1     class=g id=1150   pos=(1149,8759) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#184  type=1     class=g id=1151   pos=(1146,8594) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#185  type=1     class=g id=1152   pos=(971,8585) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#186  type=1     class=g id=1153   pos=(623,8769) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#187  type=1     class=g id=1154   pos=(647,8769) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#188  type=1     class=g id=1156   pos=(284,8916) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#189  type=1     class=g id=1157   pos=(225,8733) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#190  type=1     class=g id=1158   pos=(249,8490) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#191  type=1     class=g id=1159   pos=(231,8505) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#192  type=1     class=g id=1160   pos=(431,8337) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#193  type=1     class=g id=1161   pos=(315,8042) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#194  type=1     class=g id=1162   pos=(791,8163) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#195  type=1     class=g id=1163   pos=(915,8058) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#196  type=1     class=g id=1164   pos=(909,7896) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#197  type=1     class=g id=1165   pos=(768,7793) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#198  type=1     class=g id=1166   pos=(767,7667) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#199  type=1     class=g id=1167   pos=(1181,7421) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#200  type=1     class=g id=1302   pos=(1200,7413) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#201  type=1     class=g id=1185   pos=(1283,7683) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#202  type=1     class=g id=1304   pos=(1307,7695) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#203  type=1     class=g id=1186   pos=(1353,8078) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#204  type=1     class=g id=1187   pos=(1659,8258) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#205  type=1     class=g id=1189   pos=(1755,7988) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#206  type=1     class=g id=1190   pos=(2337,7971) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#207  type=1     class=g id=1191   pos=(2820,7730) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#208  type=1     class=g id=1202   pos=(2586,7397) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#209  type=1     class=g id=1203   pos=(2561,7410) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#210  type=1     class=g id=1204   pos=(2460,7028) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#211  type=1     class=g id=1320   pos=(3129,6456) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#212  type=1     class=g id=1321   pos=(3062,6191) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#213  type=1     class=g id=1322   pos=(3039,6221) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#214  type=1     class=g id=1323   pos=(3512,6366) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#215  type=1     class=g id=1324   pos=(3516,5987) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#216  type=1     class=g id=1325   pos=(4085,5940) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#217  type=1     class=g id=1326   pos=(4304,6353) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#218  type=1     class=g id=1327   pos=(4007,6407) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#219  type=1     class=g id=1328   pos=(4028,6426) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#220  type=1     class=g id=1205   pos=(2217,6971) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#221  type=1     class=g id=1206   pos=(2151,6966) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#222  type=1     class=g id=1207   pos=(2078,6696) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#223  type=1     class=g id=1208   pos=(1779,6828) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#224  type=1     class=g id=1209   pos=(1652,6590) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#225  type=1     class=g id=1210   pos=(1910,6638) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#226  type=1     class=g id=1211   pos=(1833,6251) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#227  type=1     class=g id=1212   pos=(1805,6263) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#228  type=1     class=g id=1213   pos=(1329,6264) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#229  type=1     class=g id=1214   pos=(666,5997) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#230  type=1     class=g id=1215   pos=(1020,5816) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#231  type=1     class=g id=1216   pos=(1712,5772) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#232  type=1     class=g id=1217   pos=(1694,5784) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#233  type=1     class=g id=1218   pos=(1806,5385) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#234  type=1     class=g id=1219   pos=(1809,5024) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#235  type=1     class=g id=1220   pos=(1935,4565) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#236  type=1     class=g id=1221   pos=(1950,4584) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#237  type=1     class=g id=1222   pos=(2261,4215) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#238  type=1     class=g id=1223   pos=(2510,3927) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#239  type=1     class=g id=1224   pos=(3305,3767) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#240  type=1     class=g id=1225   pos=(3270,3776) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#241  type=1     class=g id=1226   pos=(3341,3455) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#242  type=1     class=g id=1233   pos=(3173,3198) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#243  type=1     class=g id=1234   pos=(3149,3186) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#244  type=1     class=g id=1235   pos=(2846,3401) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#245  type=1     class=g id=1236   pos=(2888,2928) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#246  type=1     class=g id=1241   pos=(3056,2520) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#247  type=1     class=g id=1242   pos=(3276,2250) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#248  type=1     class=g id=1243   pos=(3306,2240) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#249  type=1     class=g id=1244   pos=(3797,2240) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#250  type=1     class=g id=1245   pos=(4145,2295) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#251  type=1     class=g id=1246   pos=(4148,2589) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#252  type=1     class=g id=1248   pos=(3971,2798) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#253  type=1     class=g id=1249   pos=(4310,3068) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#254  type=1     class=g id=1250   pos=(4332,2777) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#255  type=1     class=g id=1251   pos=(4541,3282) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#256  type=1     class=g id=1252   pos=(4526,3293) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#257  type=1     class=g id=1253   pos=(4017,3306) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#258  type=1     class=g id=1254   pos=(4925,3320) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#259  type=1     class=g id=1255   pos=(4839,3021) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#260  type=1     class=g id=1262   pos=(4950,2523) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#261  type=1     class=g id=1263   pos=(4932,2540) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#262  type=1     class=g id=1265   pos=(5805,2513) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#263  type=1     class=g id=1264   pos=(5391,2495) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#264  type=1     class=g id=1319   pos=(5346,2228) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#265  type=1     class=g id=1266   pos=(5151,1923) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#266  type=1     class=g id=1267   pos=(4617,1944) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#267  type=1     class=g id=1268   pos=(4641,1935) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#268  type=1     class=g id=1269   pos=(4478,2417) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#269  type=1     class=g id=1270   pos=(4454,2393) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#270  type=1     class=g id=1257   pos=(5414,3020) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#271  type=1     class=g id=1258   pos=(5435,3041) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#272  type=1     class=g id=1259   pos=(5897,2978) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#273  type=1     class=g id=1260   pos=(6146,2741) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#274  type=1     class=g id=1261   pos=(6192,2379) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#275  type=1     class=g id=1256   pos=(5339,3305) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#276  type=1     class=g id=1247   pos=(3939,2768) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#277  type=1     class=g id=1237   pos=(2877,2909) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#278  type=1     class=g id=1238   pos=(3332,2949) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#279  type=1     class=g id=1239   pos=(3573,2766) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#280  type=1     class=g id=1240   pos=(3908,2949) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#281  type=1     class=g id=1227   pos=(3756,3474) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#282  type=1     class=g id=1228   pos=(3722,3584) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#283  type=1     class=g id=1229   pos=(3845,3770) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#284  type=1     class=g id=1230   pos=(3873,3758) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#285  type=1     class=g id=1231   pos=(4244,3692) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#286  type=1     class=g id=1232   pos=(4527,3761) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#287  type=1     class=g id=1271   pos=(4808,3986) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#288  type=1     class=g id=1272   pos=(5234,3869) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#289  type=1     class=g id=1273   pos=(5222,3894) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#290  type=1     class=g id=1274   pos=(5147,4322) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#291  type=1     class=g id=1275   pos=(5522,4326) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#292  type=1     class=g id=1276   pos=(5642,4430) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#293  type=1     class=g id=1277   pos=(5537,4704) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#294  type=1     class=g id=1278   pos=(5775,4922) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#295  type=1     class=g id=1279   pos=(5798,4931) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#296  type=1     class=g id=1282   pos=(6095,5288) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#297  type=1     class=g id=1283   pos=(6378,5382) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#298  type=1     class=g id=1284   pos=(6399,5391) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#299  type=1     class=g id=1280   pos=(6338,4671) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#300  type=1     class=g id=1285   pos=(6575,4473) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#301  type=1     class=g id=1316   pos=(6566,4502) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#302  type=1     class=g id=1286   pos=(6636,4029) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#303  type=1     class=g id=1287   pos=(6659,4052) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#304  type=1     class=g id=1288   pos=(6240,4086) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#305  type=1     class=g id=1289   pos=(6225,4071) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#306  type=1     class=g id=1290   pos=(5621,3642) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#307  type=1     class=g id=1291   pos=(5682,3774) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#308  type=1     class=g id=1292   pos=(6381,3642) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#309  type=1     class=g id=1317   pos=(6041,3920) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#310  type=1     class=g id=1318   pos=(6068,3818) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#311  type=1     class=g id=1293   pos=(6554,3425) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#312  type=1     class=g id=1294   pos=(6632,3137) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#313  type=1     class=g id=1295   pos=(6633,2892) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#314  type=1     class=g id=1296   pos=(6648,2906) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#315  type=1     class=g id=1281   pos=(5910,4655) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#316  type=1     class=g id=1192   pos=(3203,8099) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#317  type=1     class=g id=1193   pos=(3216,8108) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#318  type=1     class=g id=1194   pos=(3002,8390) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#319  type=1     class=g id=1197   pos=(3593,7904) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#320  type=1     class=g id=1198   pos=(3578,8441) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#321  type=1     class=g id=1199   pos=(3602,8451) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#322  type=1     class=g id=1200   pos=(4176,7895) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#323  type=1     class=g id=1305   pos=(4148,7907) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#324  type=1     class=g id=1201   pos=(4835,7832) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#325  type=1     class=g id=1306   pos=(5198,6971) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#326  type=1     class=g id=1307   pos=(5225,6663) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#327  type=1     class=g id=1308   pos=(5247,6680) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#328  type=1     class=g id=1309   pos=(5427,6606) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#329  type=1     class=g id=1310   pos=(5768,6503) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#330  type=1     class=g id=1311   pos=(5969,6230) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#331  type=1     class=g id=1312   pos=(5993,5877) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#332  type=1     class=g id=1313   pos=(6017,5895) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#333  type=1     class=g id=1314   pos=(6162,5832) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#334  type=1     class=g id=1315   pos=(6522,5823) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#335  type=1     class=g id=1195   pos=(2676,8345) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#336  type=1     class=g id=1196   pos=(2700,8355) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#337  type=1     class=g id=1188   pos=(1637,8274) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#338  type=1     class=g id=1168   pos=(749,7356) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#339  type=1     class=g id=1169   pos=(429,7361) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#340  type=1     class=g id=1170   pos=(408,7355) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#341  type=1     class=g id=1171   pos=(216,7241) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#342  type=1     class=g id=1172   pos=(228,7031) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#343  type=1     class=g id=1173   pos=(228,6759) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#344  type=1     class=g id=1174   pos=(426,6561) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#345  type=1     class=g id=1175   pos=(438,6548) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#346  type=1     class=g id=1176   pos=(459,6239) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#347  type=1     class=g id=1177   pos=(876,6428) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#348  type=1     class=g id=1178   pos=(1002,6686) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#349  type=1     class=g id=1179   pos=(1188,6707) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#350  type=1     class=g id=1180   pos=(1307,6917) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#351  type=1     class=g id=1181   pos=(1286,6923) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#352  type=1     class=g id=1182   pos=(1454,7193) params=[32, 0, 18, 64] | sprite: lib=0 sub=18 anim=64
+#353  type=1     class=g id=1303   pos=(1469,7172) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#354  type=1     class=g id=1297   pos=(1836,7242) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#355  type=1     class=g id=1183   pos=(1172,6965) params=[32, 0, 18, 62] | sprite: lib=0 sub=18 anim=62
+#356  type=1     class=g id=1184   pos=(861,6831) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#357  type=1     class=g id=1136   pos=(3207,9188) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#358  type=1     class=g id=855    pos=(3152,9036) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#359  type=1     class=g id=856    pos=(4002,9155) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#360  type=1     class=g id=857    pos=(4091,9293) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#361  type=1     class=g id=858    pos=(4026,8766) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#362  type=1     class=g id=859    pos=(4037,8751) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#363  type=1     class=g id=860    pos=(3627,8682) params=[32, 0, 18, 63] | sprite: lib=0 sub=18 anim=63
+#364  type=1     class=g id=861    pos=(2924,8888) params=[32, 0, 18, 61] | sprite: lib=0 sub=18 anim=61
+#365  type=1     class=g id=53     pos=(410,7169) params=[0, 0, 17, 1] | sprite: lib=0 sub=17 anim=1
+#366  type=1     class=g id=239    pos=(960,7376) params=[0, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#367  type=1     class=g id=79     pos=(962,7379) params=[0, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#368  type=1     class=g id=268    pos=(518,7002) params=[0, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#369  type=1     class=g id=342    pos=(1341,6798) params=[0, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#370  type=1     class=g id=341    pos=(345,6792) params=[0, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#371  type=1     class=g id=269    pos=(356,7020) params=[0, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#372  type=1     class=g id=343    pos=(1098,6564) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#373  type=1     class=g id=270    pos=(717,7242) params=[0, 0, 18, 11] | sprite: lib=0 sub=18 anim=11
+#374  type=1     class=g id=54     pos=(515,7275) params=[32, 0, 25, 86] | sprite: lib=0 sub=25 anim=86
+#375  type=1     class=g id=55     pos=(347,7218) params=[0, 0, 19, 14] | sprite: lib=0 sub=19 anim=14
+#376  type=1     class=g id=56     pos=(398,7280) params=[0, 0, 19, 44] | sprite: lib=0 sub=19 anim=44
+#377  type=1     class=g id=80     pos=(3896,9512) params=[0, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#378  type=1     class=g id=492    pos=(5378,6303) params=[0, 0, 18, 50] | sprite: lib=0 sub=18 anim=50
+#379  type=1     class=g id=493    pos=(5322,6164) params=[0, 0, 18, 50] | sprite: lib=0 sub=18 anim=50
+#380  type=1     class=g id=494    pos=(5681,5913) params=[0, 0, 18, 50] | sprite: lib=0 sub=18 anim=50
+#381  type=1     class=g id=496    pos=(5345,5745) params=[0, 0, 18, 53] | sprite: lib=0 sub=18 anim=53
+#382  type=1     class=g id=498    pos=(5754,6017) params=[0, 0, 18, 54] | sprite: lib=0 sub=18 anim=54
+#383  type=1     class=g id=90     pos=(3960,9270) params=[0, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#384  type=1     class=g id=91     pos=(3344,9317) params=[0, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#385  type=1     class=g id=380    pos=(3872,9303) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#386  type=1     class=g id=381    pos=(3792,8994) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#387  type=1     class=g id=382    pos=(3423,8910) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#388  type=1     class=g id=383    pos=(2777,8621) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#389  type=1     class=g id=384    pos=(2510,8882) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#390  type=1     class=g id=385    pos=(2409,8685) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#391  type=1     class=g id=390    pos=(1274,8355) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#392  type=1     class=g id=391    pos=(537,7929) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#393  type=1     class=g id=394    pos=(974,7665) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#394  type=1     class=g id=395    pos=(575,6834) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#395  type=1     class=g id=427    pos=(375,6818) params=[1, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#396  type=1     class=g id=429    pos=(818,6138) params=[1, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#397  type=1     class=g id=430    pos=(1332,6105) params=[1, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#398  type=1     class=g id=426    pos=(1037,7154) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#399  type=1     class=g id=396    pos=(1245,6480) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#400  type=1     class=g id=428    pos=(1512,6947) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#401  type=1     class=g id=397    pos=(2381,6351) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#402  type=1     class=g id=399    pos=(2442,6524) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#403  type=1     class=g id=400    pos=(3525,6738) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#404  type=1     class=g id=432    pos=(2874,6864) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#405  type=1     class=g id=433    pos=(3216,7578) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#406  type=1     class=g id=434    pos=(3954,7671) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#407  type=1     class=g id=435    pos=(4131,6993) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#408  type=1     class=g id=436    pos=(4667,7080) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#409  type=1     class=g id=437    pos=(4826,6896) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#410  type=1     class=g id=401    pos=(4593,6417) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#411  type=1     class=g id=402    pos=(5051,5955) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#412  type=1     class=g id=405    pos=(5342,6077) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#413  type=1     class=g id=406    pos=(4923,4595) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#414  type=1     class=g id=407    pos=(4272,4572) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#415  type=1     class=g id=408    pos=(4212,4755) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#416  type=1     class=g id=409    pos=(4002,4722) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#417  type=1     class=g id=412    pos=(3702,5117) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#418  type=1     class=g id=413    pos=(3999,5480) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#419  type=1     class=g id=414    pos=(3621,5291) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#420  type=1     class=g id=415    pos=(2625,4485) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#421  type=1     class=g id=416    pos=(2712,4637) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#422  type=1     class=g id=419    pos=(2862,4335) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#423  type=1     class=g id=756    pos=(3929,4398) params=[0, 0, 23, 74] | sprite: lib=0 sub=23 anim=74
+#424  type=1     class=g id=761    pos=(3747,4197) params=[0, 0, 23, 100] | sprite: lib=0 sub=23 anim=100
+#425  type=1     class=g id=751    pos=(3384,4398) params=[0, 0, 23, 75] | sprite: lib=0 sub=23 anim=75
+#426  type=1     class=g id=769    pos=(4106,4761) params=[0, 0, 23, 75] | sprite: lib=0 sub=23 anim=75
+#427  type=1     class=g id=755    pos=(3923,4578) params=[0, 0, 23, 67] | sprite: lib=0 sub=23 anim=67
+#428  type=1     class=g id=763    pos=(3560,4409) params=[0, 0, 23, 125] | sprite: lib=0 sub=23 anim=125
+#429  type=1     class=g id=775    pos=(4098,4200) params=[0, 0, 23, 120] | sprite: lib=0 sub=23 anim=120
+#430  type=1     class=g id=783    pos=(3737,4190) params=[0, 0, 23, 120] | sprite: lib=0 sub=23 anim=120
+#431  type=1     class=g id=785    pos=(4097,4397) params=[0, 0, 23, 120] | sprite: lib=0 sub=23 anim=120
+#432  type=1     class=g id=787    pos=(3738,4764) params=[0, 0, 23, 120] | sprite: lib=0 sub=23 anim=120
+#433  type=1     class=g id=777    pos=(3381,4764) params=[0, 0, 23, 126] | sprite: lib=0 sub=23 anim=126
+#434  type=1     class=g id=773    pos=(3383,4194) params=[0, 0, 23, 126] | sprite: lib=0 sub=23 anim=126
+#435  type=1     class=g id=757    pos=(3920,4403) params=[0, 0, 23, 65] | sprite: lib=0 sub=23 anim=65
+#436  type=1     class=g id=779    pos=(4101,4761) params=[0, 0, 23, 65] | sprite: lib=0 sub=23 anim=65
+#437  type=1     class=g id=767    pos=(3381,4416) params=[0, 0, 23, 65] | sprite: lib=0 sub=23 anim=65
+#438  type=1     class=g id=758    pos=(3839,4464) params=[0, 0, 23, 66] | sprite: lib=0 sub=23 anim=66
+#439  type=1     class=g id=780    pos=(4173,4857) params=[0, 0, 23, 66] | sprite: lib=0 sub=23 anim=66
+#440  type=1     class=g id=768    pos=(3449,4523) params=[0, 0, 23, 66] | sprite: lib=0 sub=23 anim=66
+#441  type=1     class=g id=431    pos=(3107,4007) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#442  type=1     class=g id=455    pos=(3522,2543) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#443  type=1     class=g id=535    pos=(3918,1880) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#444  type=1     class=g id=536    pos=(3509,1461) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#445  type=1     class=g id=539    pos=(2613,1596) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#446  type=1     class=g id=540    pos=(2568,774) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#447  type=1     class=g id=541    pos=(3464,729) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#448  type=1     class=g id=542    pos=(3791,801) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#449  type=1     class=g id=543    pos=(4278,701) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#450  type=1     class=g id=544    pos=(4754,555) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#451  type=1     class=g id=545    pos=(4641,782) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#452  type=1     class=g id=546    pos=(4973,906) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#453  type=1     class=g id=547    pos=(5657,794) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#454  type=1     class=g id=548    pos=(5534,821) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#455  type=1     class=g id=549    pos=(4889,680) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#456  type=1     class=g id=537    pos=(3758,1451) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#457  type=1     class=g id=538    pos=(3078,1643) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#458  type=1     class=g id=456    pos=(3165,3102) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#459  type=1     class=g id=461    pos=(3180,2646) params=[0, 0, 23, 173] | sprite: lib=0 sub=23 anim=173
+#460  type=1     class=g id=460    pos=(3084,2886) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#461  type=1     class=g id=458    pos=(2988,3290) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#462  type=1     class=g id=410    pos=(4331,4095) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#463  type=1     class=g id=520    pos=(5546,4122) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#464  type=1     class=g id=521    pos=(6132,4521) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#465  type=1     class=g id=522    pos=(5883,4028) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#466  type=1     class=g id=524    pos=(6128,3377) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#467  type=1     class=g id=525    pos=(5585,3236) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#468  type=1     class=g id=527    pos=(5882,2762) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#469  type=1     class=g id=528    pos=(5159,2751) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#470  type=1     class=g id=530    pos=(4691,2142) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#471  type=1     class=g id=550    pos=(5621,1995) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#472  type=1     class=g id=133    pos=(5625,1433) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#473  type=1     class=g id=1038   pos=(5987,1485) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#474  type=1     class=g id=1040   pos=(6129,1961) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#475  type=1     class=g id=1039   pos=(6099,1517) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#476  type=1     class=g id=1133   pos=(6093,1679) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#477  type=1     class=g id=531    pos=(4532,2826) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#478  type=1     class=g id=551    pos=(4461,3108) params=[0, 0, 23, 173] | sprite: lib=0 sub=23 anim=173
+#479  type=1     class=g id=532    pos=(4409,3477) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#480  type=1     class=g id=533    pos=(5073,3611) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#481  type=1     class=g id=534    pos=(4817,3702) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#482  type=1     class=g id=529    pos=(5438,2868) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#483  type=1     class=g id=526    pos=(6507,3065) params=[0, 0, 23, 173] | sprite: lib=0 sub=23 anim=173
+#484  type=1     class=g id=523    pos=(6405,3852) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#485  type=1     class=g id=411    pos=(4004,4278) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#486  type=1     class=g id=403    pos=(5115,5747) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#487  type=1     class=g id=404    pos=(5624,5625) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#488  type=1     class=g id=398    pos=(2081,5720) params=[0, 0, 23, 176] | sprite: lib=0 sub=23 anim=176
+#489  type=1     class=g id=392    pos=(911,8475) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#490  type=1     class=g id=393    pos=(374,8682) params=[1, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#491  type=1     class=g id=387    pos=(1968,8600) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#492  type=1     class=g id=388    pos=(2499,8357) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#493  type=1     class=g id=389    pos=(2265,8291) params=[0, 0, 23, 175] | sprite: lib=0 sub=23 anim=175
+#494  type=1     class=g id=386    pos=(1992,8711) params=[0, 0, 23, 173] | sprite: lib=0 sub=23 anim=173
+#495  type=1     class=g id=96     pos=(3368,9318) params=[0, 0, 18, 29] | sprite: lib=0 sub=18 anim=29
+#496  type=1     class=g id=92     pos=(3528,9216) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#497  type=1     class=g id=85     pos=(3317,9206) params=[0, 0, 18, 0] | sprite: lib=0 sub=18 anim=0
+#498  type=1     class=g id=87     pos=(3386,9204) params=[0, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#499  type=1     class=g id=88     pos=(3477,9069) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#500  type=1     class=g id=143    pos=(3297,8594) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#501  type=1     class=g id=145    pos=(3330,8300) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#502  type=1     class=g id=176    pos=(3027,8429) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#503  type=1     class=g id=177    pos=(2124,8703) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#504  type=1     class=g id=178    pos=(1575,8342) params=[0, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#505  type=1     class=g id=179    pos=(1362,8165) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#506  type=1     class=g id=181    pos=(365,8460) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#507  type=1     class=g id=182    pos=(618,7773) params=[0, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#508  type=1     class=g id=185    pos=(1134,7443) params=[0, 0, 18, 39] | sprite: lib=0 sub=18 anim=39
+#509  type=1     class=g id=186    pos=(1062,7248) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#510  type=1     class=g id=187    pos=(351,6602) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#511  type=1     class=g id=188    pos=(749,5945) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#512  type=1     class=g id=189    pos=(1304,6225) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#513  type=1     class=g id=190    pos=(1361,5850) params=[0, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#514  type=1     class=g id=191    pos=(1529,6303) params=[0, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#515  type=1     class=g id=192    pos=(1637,6726) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#516  type=1     class=g id=193    pos=(1758,6867) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#517  type=1     class=g id=194    pos=(1799,6884) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#518  type=1     class=g id=184    pos=(1289,7773) params=[512, 0, 18, 39] | sprite: lib=0 sub=18 anim=39
+#519  type=1     class=g id=180    pos=(1437,8222) params=[512, 0, 18, 39] | sprite: lib=0 sub=18 anim=39
+#520  type=1     class=g id=138    pos=(3797,8729) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#521  type=1     class=g id=81     pos=(3552,9203) params=[1, 0, 18, 35] | sprite: lib=0 sub=18 anim=35
+#522  type=1     class=g id=240    pos=(3317,9159) params=[1, 0, 18, 34] | sprite: lib=0 sub=18 anim=34
+#523  type=1     class=g id=322    pos=(3533,8772) params=[1, 0, 18, 34] | sprite: lib=0 sub=18 anim=34
+#524  type=1     class=g id=100    pos=(4013,9392) params=[0, 0, 18, 24] | sprite: lib=0 sub=18 anim=24
+#525  type=1     class=g id=99     pos=(3834,9393) params=[513, 0, 18, 25] | sprite: lib=0 sub=18 anim=25
+#526  type=1     class=g id=86     pos=(3528,9200) params=[1, 0, 18, 0] | sprite: lib=0 sub=18 anim=0
+#527  type=1     class=g id=93     pos=(3761,8742) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#528  type=1     class=g id=101    pos=(3837,8798) params=[1, 0, 18, 7] | sprite: lib=0 sub=18 anim=7
+#529  type=1     class=g id=102    pos=(3918,8744) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#530  type=1     class=g id=104    pos=(2979,8445) params=[1, 0, 18, 57] | sprite: lib=0 sub=18 anim=57
+#531  type=1     class=g id=244    pos=(3053,8540) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#532  type=1     class=g id=250    pos=(2258,8769) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#533  type=1     class=g id=327    pos=(1352,8693) params=[0, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#534  type=1     class=g id=251    pos=(1644,8544) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#535  type=1     class=g id=320    pos=(1826,8078) params=[1, 0, 18, 35] | sprite: lib=0 sub=18 anim=35
+#536  type=1     class=g id=321    pos=(1904,8016) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#537  type=1     class=g id=252    pos=(692,7877) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#538  type=1     class=g id=259    pos=(450,7992) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#539  type=1     class=g id=778    pos=(869,7782) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#540  type=1     class=g id=794    pos=(1079,7539) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#541  type=1     class=g id=260    pos=(360,8832) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#542  type=1     class=g id=291    pos=(1290,8622) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#543  type=1     class=g id=253    pos=(587,8666) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#544  type=1     class=g id=254    pos=(1095,8324) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#545  type=1     class=g id=261    pos=(1965,8474) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#546  type=1     class=g id=262    pos=(2006,8522) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#547  type=1     class=g id=286    pos=(2538,8289) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#548  type=1     class=g id=499    pos=(2853,7613) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#549  type=1     class=g id=500    pos=(3615,7763) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#550  type=1     class=g id=501    pos=(2828,7439) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#551  type=1     class=g id=287    pos=(2390,8618) params=[1, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#552  type=1     class=g id=257    pos=(1248,8442) params=[1, 0, 18, 11] | sprite: lib=0 sub=18 anim=11
+#553  type=1     class=g id=258    pos=(554,8205) params=[1, 0, 18, 11] | sprite: lib=0 sub=18 anim=11
+#554  type=1     class=g id=256    pos=(1109,8219) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#555  type=1     class=g id=265    pos=(1110,6434) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#556  type=1     class=g id=266    pos=(1145,6435) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#557  type=1     class=g id=350    pos=(3746,5999) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#558  type=1     class=g id=462    pos=(5433,3854) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#559  type=1     class=g id=465    pos=(6467,4191) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#560  type=1     class=g id=502    pos=(6570,3779) params=[1, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#561  type=1     class=g id=463    pos=(5405,3855) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#562  type=1     class=g id=466    pos=(4740,3345) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#563  type=1     class=g id=473    pos=(6003,2450) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#564  type=1     class=g id=475    pos=(5744,1334) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#565  type=1     class=g id=471    pos=(3933,2409) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#566  type=1     class=g id=469    pos=(3755,2870) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#567  type=1     class=g id=467    pos=(4746,3347) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#568  type=1     class=g id=472    pos=(6006,2454) params=[1, 0, 18, 1] | sprite: lib=0 sub=18 anim=1
+#569  type=1     class=g id=474    pos=(6105,1362) params=[1, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#570  type=1     class=g id=470    pos=(3965,2408) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#571  type=1     class=g id=468    pos=(3753,2870) params=[1, 0, 18, 1] | sprite: lib=0 sub=18 anim=1
+#572  type=1     class=g id=464    pos=(6422,4191) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#573  type=1     class=g id=352    pos=(3752,6000) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#574  type=1     class=g id=353    pos=(3756,6659) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#575  type=1     class=g id=351    pos=(3756,6660) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#576  type=1     class=g id=315    pos=(1881,8483) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#577  type=1     class=g id=316    pos=(773,6617) params=[1, 0, 18, 0] | sprite: lib=0 sub=18 anim=0
+#578  type=1     class=g id=319    pos=(576,6501) params=[513, 0, 18, 30] | sprite: lib=0 sub=18 anim=30
+#579  type=1     class=g id=317    pos=(548,6618) params=[0, 0, 18, 0] | sprite: lib=0 sub=18 anim=0
+#580  type=1     class=g id=318    pos=(657,6618) params=[512, 0, 18, 2] | sprite: lib=0 sub=18 anim=2
+#581  type=1     class=g id=267    pos=(1016,6008) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#582  type=1     class=g id=255    pos=(1155,8220) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#583  type=1     class=g id=288    pos=(668,6117) params=[1, 0, 18, 35] | sprite: lib=0 sub=18 anim=35
+#584  type=1     class=g id=359    pos=(1185,5924) params=[1, 0, 18, 35] | sprite: lib=0 sub=18 anim=35
+#585  type=1     class=g id=344    pos=(1163,5936) params=[1, 0, 18, 34] | sprite: lib=0 sub=18 anim=34
+#586  type=1     class=g id=263    pos=(1019,8246) params=[0, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#587  type=1     class=g id=264    pos=(1256,8213) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#588  type=1     class=g id=245    pos=(3930,8835) params=[1, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#589  type=1     class=g id=1445   pos=(2234,8084) params=[1, 0, 18, 7] | sprite: lib=0 sub=18 anim=7
+#590  type=1     class=g id=1443   pos=(2168,8028) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#591  type=1     class=g id=139    pos=(1868,8117) params=[1, 0, 18, 34] | sprite: lib=0 sub=18 anim=34
+#592  type=1     class=g id=112    pos=(1539,8352) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#593  type=1     class=g id=135    pos=(902,8232) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#594  type=1     class=g id=289    pos=(1076,8297) params=[1, 0, 18, 35] | sprite: lib=0 sub=18 anim=35
+#595  type=1     class=g id=290    pos=(1088,8322) params=[1, 0, 18, 34] | sprite: lib=0 sub=18 anim=34
+#596  type=1     class=g id=137    pos=(822,8234) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#597  type=1     class=g id=146    pos=(560,7785) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#598  type=1     class=g id=113    pos=(1466,8309) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#599  type=1     class=g id=147    pos=(1175,7503) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#600  type=1     class=g id=164    pos=(1394,5862) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#601  type=1     class=g id=225    pos=(576,6299) params=[0, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#602  type=1     class=g id=165    pos=(1463,5861) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#603  type=1     class=g id=168    pos=(1440,6315) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#604  type=1     class=g id=338    pos=(1655,6750) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#605  type=1     class=g id=339    pos=(1794,7050) params=[1, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#606  type=1     class=g id=346    pos=(2144,6048) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#607  type=1     class=g id=357    pos=(1514,5981) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#608  type=1     class=g id=377    pos=(2733,5861) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#609  type=1     class=g id=378    pos=(3206,5409) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#610  type=1     class=g id=379    pos=(2420,5193) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#611  type=1     class=g id=421    pos=(2240,4917) params=[1, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#612  type=1     class=g id=422    pos=(2351,5048) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#613  type=1     class=g id=423    pos=(2337,5199) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#614  type=1     class=g id=425    pos=(3761,6513) params=[1, 0, 18, 58] | sprite: lib=0 sub=18 anim=58
+#615  type=1     class=g id=348    pos=(2612,6642) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#616  type=1     class=g id=340    pos=(1560,6765) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#617  type=1     class=g id=169    pos=(1824,5495) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#618  type=1     class=g id=170    pos=(2030,4613) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#619  type=1     class=g id=171    pos=(2091,4512) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#620  type=1     class=g id=173    pos=(2604,3974) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#621  type=1     class=g id=174    pos=(3138,3825) params=[0, 0, 18, 57] | sprite: lib=0 sub=18 anim=57
+#622  type=1     class=g id=195    pos=(3113,3812) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#623  type=1     class=g id=196    pos=(3764,3816) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#624  type=1     class=g id=197    pos=(4632,3843) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#625  type=1     class=g id=198    pos=(4931,4146) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#626  type=1     class=g id=199    pos=(5891,5129) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#627  type=1     class=g id=200    pos=(6153,5340) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#628  type=1     class=g id=201    pos=(6206,5345) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#629  type=1     class=g id=202    pos=(5927,3837) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#630  type=1     class=g id=203    pos=(5049,3362) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#631  type=1     class=g id=206    pos=(4820,3063) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#632  type=1     class=g id=207    pos=(5456,2555) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#633  type=1     class=g id=208    pos=(5106,1982) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#634  type=1     class=g id=209    pos=(5201,1985) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#635  type=1     class=g id=271    pos=(3161,2346) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#636  type=1     class=g id=272    pos=(2832,2967) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#637  type=1     class=g id=204    pos=(5606,3095) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#638  type=1     class=g id=205    pos=(6120,3093) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#639  type=1     class=g id=517    pos=(3191,3891) params=[0, 0, 18, 28] | sprite: lib=0 sub=18 anim=28
+#640  type=1     class=g id=518    pos=(3617,3782) params=[0, 0, 18, 30] | sprite: lib=0 sub=18 anim=30
+#641  type=1     class=g id=519    pos=(3327,3833) params=[512, 0, 18, 31] | sprite: lib=0 sub=18 anim=31
+#642  type=1     class=g id=476    pos=(3647,3888) params=[1, 0, 18, 0] | sprite: lib=0 sub=18 anim=0
+#643  type=1     class=g id=479    pos=(3536,3879) params=[32, 0, 18, 13] | sprite: lib=0 sub=18 anim=13
+#644  type=1     class=g id=480    pos=(3629,3855) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#645  type=1     class=g id=481    pos=(3480,3167) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#646  type=1     class=g id=478    pos=(3509,3897) params=[0, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#647  type=1     class=g id=477    pos=(3551,3899) params=[512, 0, 18, 2] | sprite: lib=0 sub=18 anim=2
+#648  type=1     class=g id=175    pos=(2300,4395) params=[1, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#649  type=1     class=g id=229    pos=(2760,3990) params=[1, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#650  type=1     class=g id=230    pos=(3747,3911) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#651  type=1     class=g id=482    pos=(4151,3614) params=[0, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#652  type=1     class=g id=484    pos=(4886,3630) params=[0, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#653  type=1     class=g id=485    pos=(5039,3470) params=[0, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#654  type=1     class=g id=507    pos=(5097,2864) params=[0, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#655  type=1     class=g id=508    pos=(4478,2960) params=[0, 0, 18, 37] | sprite: lib=0 sub=18 anim=37
+#656  type=1     class=g id=552    pos=(4485,3044) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#657  type=1     class=g id=553    pos=(5649,3326) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#658  type=1     class=g id=554    pos=(6183,3426) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#659  type=1     class=g id=555    pos=(6030,3404) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#660  type=1     class=g id=558    pos=(4856,2223) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#661  type=1     class=g id=581    pos=(5852,1550) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#662  type=1     class=g id=582    pos=(5912,1385) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#663  type=1     class=g id=1128   pos=(5655,1892) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#664  type=1     class=g id=1129   pos=(6044,1869) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#665  type=1     class=g id=1042   pos=(5867,1334) params=[0, 0, 18, 46] | sprite: lib=0 sub=18 anim=46
+#666  type=1     class=g id=1122   pos=(5813,1674) params=[0, 0, 18, 41] | sprite: lib=0 sub=18 anim=41
+#667  type=1     class=g id=1124   pos=(5862,1629) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#668  type=1     class=g id=1135   pos=(5870,1727) params=[0, 0, 18, 44] | sprite: lib=0 sub=18 anim=44
+#669  type=1     class=g id=1123   pos=(5855,1316) params=[0, 0, 18, 42] | sprite: lib=0 sub=18 anim=42
+#670  type=1     class=g id=1092   pos=(5871,1310) params=[0, 0, 18, 44] | sprite: lib=0 sub=18 anim=44
+#671  type=1     class=g id=1048   pos=(5927,1148) params=[0, 0, 18, 43] | sprite: lib=0 sub=18 anim=43
+#672  type=1     class=g id=1125   pos=(5897,1094) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#673  type=1     class=g id=1041   pos=(5885,1449) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#674  type=1     class=g id=1134   pos=(5841,1500) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#675  type=1     class=g id=1126   pos=(5675,1469) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#676  type=1     class=g id=1127   pos=(6030,1542) params=[0, 0, 18, 43] | sprite: lib=0 sub=18 anim=43
+#677  type=1     class=g id=565    pos=(5112,2664) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#678  type=1     class=g id=569    pos=(3677,1958) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#679  type=1     class=g id=572    pos=(3386,1554) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#680  type=1     class=g id=573    pos=(2649,1695) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#681  type=1     class=g id=575    pos=(2765,957) params=[0, 0, 18, 59] | sprite: lib=0 sub=18 anim=59
+#682  type=1     class=g id=576    pos=(2762,797) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#683  type=1     class=g id=577    pos=(2813,635) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#684  type=1     class=g id=578    pos=(3353,788) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#685  type=1     class=g id=579    pos=(3791,741) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#686  type=1     class=g id=580    pos=(4797,738) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#687  type=1     class=g id=574    pos=(2676,1617) params=[1, 0, 18, 46] | sprite: lib=0 sub=18 anim=46
+#688  type=1     class=g id=570    pos=(3740,1923) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#689  type=1     class=g id=571    pos=(3515,1560) params=[0, 0, 18, 48] | sprite: lib=0 sub=18 anim=48
+#690  type=1     class=g id=566    pos=(5162,2615) params=[1, 0, 18, 46] | sprite: lib=0 sub=18 anim=46
+#691  type=1     class=g id=567    pos=(5081,2765) params=[1, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#692  type=1     class=g id=583    pos=(5628,2850) params=[1, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#693  type=1     class=g id=568    pos=(5369,4155) params=[1, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#694  type=1     class=g id=562    pos=(4878,2295) params=[0, 0, 18, 43] | sprite: lib=0 sub=18 anim=43
+#695  type=1     class=g id=563    pos=(4902,2295) params=[0, 0, 18, 42] | sprite: lib=0 sub=18 anim=42
+#696  type=1     class=g id=564    pos=(4871,2340) params=[0, 0, 18, 41] | sprite: lib=0 sub=18 anim=41
+#697  type=1     class=g id=559    pos=(5400,4112) params=[0, 0, 18, 46] | sprite: lib=0 sub=18 anim=46
+#698  type=1     class=g id=560    pos=(5352,4094) params=[0, 0, 18, 44] | sprite: lib=0 sub=18 anim=44
+#699  type=1     class=g id=561    pos=(5376,4094) params=[0, 0, 18, 44] | sprite: lib=0 sub=18 anim=44
+#700  type=1     class=g id=556    pos=(5346,3671) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#701  type=1     class=g id=557    pos=(4503,3602) params=[0, 0, 18, 47] | sprite: lib=0 sub=18 anim=47
+#702  type=1     class=g id=510    pos=(4827,3138) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#703  type=1     class=g id=511    pos=(5663,2588) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#704  type=1     class=g id=509    pos=(4755,2246) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#705  type=1     class=g id=483    pos=(4265,3492) params=[0, 0, 18, 55] | sprite: lib=0 sub=18 anim=55
+#706  type=1     class=g id=183    pos=(3480,2354) params=[0, 0, 18, 57] | sprite: lib=0 sub=18 anim=57
+#707  type=1     class=g id=232    pos=(3717,2436) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#708  type=1     class=g id=233    pos=(4616,2075) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#709  type=1     class=g id=512    pos=(4665,2075) params=[0, 0, 18, 19] | sprite: lib=0 sub=18 anim=19
+#710  type=1     class=g id=513    pos=(4700,2090) params=[0, 0, 18, 25] | sprite: lib=0 sub=18 anim=25
+#711  type=1     class=g id=514    pos=(4640,1998) params=[512, 0, 18, 31] | sprite: lib=0 sub=18 anim=31
+#712  type=1     class=g id=515    pos=(5247,1994) params=[512, 0, 18, 24] | sprite: lib=0 sub=18 anim=24
+#713  type=1     class=g id=234    pos=(5766,2639) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#714  type=1     class=g id=235    pos=(5624,1335) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#715  type=1     class=g id=210    pos=(4080,3890) params=[0, 0, 18, 7] | sprite: lib=0 sub=18 anim=7
+#716  type=1     class=g id=212    pos=(4605,3822) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#717  type=1     class=g id=213    pos=(4832,4089) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#718  type=1     class=g id=214    pos=(5133,4385) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#719  type=1     class=g id=215    pos=(5376,4598) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#720  type=1     class=g id=216    pos=(5853,5106) params=[1, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#721  type=1     class=g id=231    pos=(6143,5450) params=[1, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#722  type=1     class=g id=211    pos=(4155,3830) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#723  type=1     class=g id=217    pos=(4409,3344) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#724  type=1     class=g id=218    pos=(4488,3345) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#725  type=1     class=g id=220    pos=(4950,3377) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#726  type=1     class=g id=221    pos=(5207,3375) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#727  type=1     class=g id=222    pos=(5486,3101) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#728  type=1     class=g id=223    pos=(4449,2471) params=[0, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#729  type=1     class=g id=516    pos=(4452,2537) params=[512, 0, 18, 27] | sprite: lib=0 sub=18 anim=27
+#730  type=1     class=g id=224    pos=(5630,3110) params=[0, 0, 18, 57] | sprite: lib=0 sub=18 anim=57
+#731  type=1     class=g id=219    pos=(4583,3303) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#732  type=1     class=g id=172    pos=(2214,4328) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#733  type=1     class=g id=166    pos=(1701,5919) params=[1, 0, 18, 7] | sprite: lib=0 sub=18 anim=7
+#734  type=1     class=g id=167    pos=(1113,5861) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#735  type=1     class=g id=114    pos=(1587,8490) params=[1, 0, 18, 10] | sprite: lib=0 sub=18 anim=10
+#736  type=1     class=g id=869    pos=(2306,8028) params=[1, 0, 18, 6] | sprite: lib=0 sub=18 anim=6
+#737  type=1     class=g id=105    pos=(2654,8529) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#738  type=1     class=g id=1444   pos=(357,8562) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#739  type=1     class=g id=276    pos=(402,8570) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#740  type=1     class=g id=277    pos=(1322,8174) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#741  type=1     class=g id=226    pos=(399,6711) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#742  type=1     class=g id=227    pos=(1272,6401) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#743  type=1     class=g id=228    pos=(815,6048) params=[0, 0, 18, 33] | sprite: lib=0 sub=18 anim=33
+#744  type=1     class=g id=83     pos=(3989,9371) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#745  type=1     class=g id=89     pos=(3959,9041) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#746  type=1     class=g id=292    pos=(2970,7509) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#747  type=1     class=g id=298    pos=(3210,7067) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#748  type=1     class=g id=301    pos=(2640,6971) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#749  type=1     class=g id=302    pos=(2910,6249) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#750  type=1     class=g id=303    pos=(2609,5835) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#751  type=1     class=g id=803    pos=(2909,5951) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#752  type=1     class=g id=804    pos=(2549,6491) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#753  type=1     class=g id=805    pos=(3299,5171) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#754  type=1     class=g id=836    pos=(3209,5651) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#755  type=1     class=g id=837    pos=(3839,5621) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#756  type=1     class=g id=838    pos=(3929,5292) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#757  type=1     class=g id=839    pos=(3659,4931) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#758  type=1     class=g id=806    pos=(4679,5952) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#759  type=1     class=g id=807    pos=(4889,4902) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#760  type=1     class=g id=808    pos=(4559,4749) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#761  type=1     class=g id=810    pos=(4560,4452) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#762  type=1     class=g id=809    pos=(3180,4361) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#763  type=1     class=g id=349    pos=(2459,5471) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#764  type=1     class=g id=827    pos=(2549,4991) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#765  type=1     class=g id=828    pos=(2130,5412) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#766  type=1     class=g id=829    pos=(2249,4542) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#767  type=1     class=g id=308    pos=(1559,6492) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#768  type=1     class=g id=800    pos=(2010,6369) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#769  type=1     class=g id=309    pos=(389,6881) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#770  type=1     class=g id=797    pos=(749,6672) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#771  type=1     class=g id=310    pos=(387,7241) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#772  type=1     class=g id=304    pos=(3149,4902) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#773  type=1     class=g id=438    pos=(2880,3164) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#774  type=1     class=g id=439    pos=(3449,1994) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#775  type=1     class=g id=440    pos=(2550,1812) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#776  type=1     class=g id=441    pos=(2940,1482) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#777  type=1     class=g id=442    pos=(2669,1302) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#778  type=1     class=g id=443    pos=(2670,971) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#779  type=1     class=g id=444    pos=(2549,674) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#780  type=1     class=g id=445    pos=(2999,552) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#781  type=1     class=g id=446    pos=(3269,672) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#782  type=1     class=g id=447    pos=(3929,672) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#783  type=1     class=g id=453    pos=(4379,1001) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#784  type=1     class=g id=454    pos=(4020,1484) params=[1, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#785  type=1     class=g id=448    pos=(4499,431) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#786  type=1     class=g id=449    pos=(5190,521) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#787  type=1     class=g id=450    pos=(5310,884) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#788  type=1     class=g id=451    pos=(5910,794) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#789  type=1     class=g id=452    pos=(5219,2171) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#790  type=1     class=g id=505    pos=(5099,2562) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#791  type=1     class=g id=506    pos=(4170,3434) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#792  type=1     class=g id=621    pos=(6510,3222) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#793  type=1     class=g id=504    pos=(6119,1784) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#794  type=1     class=g id=1132   pos=(5849,1059) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#795  type=1     class=g id=1130   pos=(5849,1992) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#796  type=1     class=g id=305    pos=(4290,5022) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#797  type=1     class=g id=306    pos=(4950,5475) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#798  type=1     class=g id=489    pos=(5715,5679) params=[1, 0, 18, 54] | sprite: lib=0 sub=18 anim=54
+#799  type=1     class=g id=586    pos=(6096,5691) params=[32, 0, 18, 55] | sprite: lib=0 sub=18 anim=55
+#800  type=1     class=g id=1442   pos=(6107,5787) params=[0, 0, 18, 55] | sprite: lib=0 sub=18 anim=55
+#801  type=1     class=g id=585    pos=(6089,5720) params=[0, 0, 18, 36] | sprite: lib=0 sub=18 anim=36
+#802  type=1     class=g id=490    pos=(5598,6186) params=[1, 0, 18, 50] | sprite: lib=0 sub=18 anim=50
+#803  type=1     class=g id=491    pos=(5387,5741) params=[1, 0, 18, 51] | sprite: lib=0 sub=18 anim=51
+#804  type=1     class=g id=495    pos=(5418,5823) params=[1, 0, 18, 52] | sprite: lib=0 sub=18 anim=52
+#805  type=1     class=g id=307    pos=(5850,6279) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#806  type=1     class=g id=486    pos=(4920,6402) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#807  type=1     class=g id=487    pos=(4680,6252) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#808  type=1     class=g id=488    pos=(4890,5862) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#809  type=1     class=g id=299    pos=(3900,7064) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#810  type=1     class=g id=610    pos=(5069,7032) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#811  type=1     class=g id=354    pos=(3570,6311) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#812  type=1     class=g id=355    pos=(3366,6144) params=[0, 0, 18, 7] | sprite: lib=0 sub=18 anim=7
+#813  type=1     class=g id=273    pos=(3450,6063) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#814  type=1     class=g id=274    pos=(3351,6546) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#815  type=1     class=g id=367    pos=(3969,6369) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#816  type=1     class=g id=417    pos=(3510,6497) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#817  type=1     class=g id=418    pos=(3953,6006) params=[512, 0, 18, 40] | sprite: lib=0 sub=18 anim=40
+#818  type=1     class=g id=356    pos=(3569,6035) params=[0, 0, 18, 9] | sprite: lib=0 sub=18 anim=9
+#819  type=1     class=g id=295    pos=(3081,7083) params=[0, 0, 20, 156] | sprite: lib=0 sub=20 anim=156
+#820  type=1     class=g id=297    pos=(4466,7226) params=[0, 0, 20, 156] | sprite: lib=0 sub=20 anim=156
+#821  type=1     class=g id=296    pos=(3927,7142) params=[0, 0, 20, 156] | sprite: lib=0 sub=20 anim=156
+#822  type=1     class=g id=293    pos=(3900,7602) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#823  type=1     class=g id=294    pos=(4560,7691) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#824  type=1     class=g id=243    pos=(2279,8561) params=[32, 0, 18, 32] | sprite: lib=0 sub=18 anim=32
+#825  type=1     class=g id=82     pos=(3405,8724) params=[513, 0, 18, 2] | sprite: lib=0 sub=18 anim=2
+#826  type=1     class=g id=275    pos=(3395,8153) params=[1, 0, 18, 5] | sprite: lib=0 sub=18 anim=5
+#827  type=1     class=g id=247    pos=(3405,8154) params=[513, 0, 18, 2] | sprite: lib=0 sub=18 anim=2
+#828  type=1     class=g id=84     pos=(3429,9203) params=[513, 0, 18, 2] | sprite: lib=0 sub=18 anim=2
+#829  type=1     class=g id=236    pos=(3537,9221) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#830  type=1     class=g id=94     pos=(3332,9093) params=[513, 0, 18, 30] | sprite: lib=0 sub=18 anim=30
+#831  type=1     class=g id=237    pos=(3285,8717) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#832  type=1     class=g id=278    pos=(2136,8784) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#833  type=1     class=g id=279    pos=(2133,8796) params=[513, 0, 18, 4] | sprite: lib=0 sub=18 anim=4
+#834  type=1     class=g id=280    pos=(2142,8486) params=[513, 0, 18, 4] | sprite: lib=0 sub=18 anim=4
+#835  type=1     class=g id=281    pos=(2145,8508) params=[513, 0, 18, 4] | sprite: lib=0 sub=18 anim=4
+#836  type=1     class=g id=282    pos=(2144,8507) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#837  type=1     class=g id=283    pos=(2139,8741) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#838  type=1     class=g id=284    pos=(1592,8462) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#839  type=1     class=g id=285    pos=(1646,8453) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#840  type=1     class=g id=311    pos=(476,7931) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#841  type=1     class=g id=312    pos=(866,8325) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#842  type=1     class=g id=313    pos=(845,8312) params=[512, 0, 18, 4] | sprite: lib=0 sub=18 anim=4
+#843  type=1     class=g id=314    pos=(848,8004) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#844  type=1     class=g id=241    pos=(3071,9090) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#845  type=1     class=g id=242    pos=(3051,9113) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#846  type=1     class=g id=238    pos=(2709,8535) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#847  type=1     class=g id=323    pos=(3398,8430) params=[1, 0, 18, 1] | sprite: lib=0 sub=18 anim=1
+#848  type=1     class=g id=324    pos=(3395,8525) params=[1, 0, 18, 1] | sprite: lib=0 sub=18 anim=1
+#849  type=1     class=g id=325    pos=(3455,8540) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#850  type=1     class=g id=326    pos=(3462,8513) params=[1, 0, 18, 38] | sprite: lib=0 sub=18 anim=38
+#851  type=1     class=g id=248    pos=(3383,8759) params=[1, 0, 18, 14] | sprite: lib=0 sub=18 anim=14
+#852  type=1     class=g id=249    pos=(3590,8822) params=[513, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#853  type=1     class=g id=246    pos=(3452,8139) params=[512, 0, 18, 3] | sprite: lib=0 sub=18 anim=3
+#854  type=1     class=g id=328    pos=(2702,8528) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#855  type=1     class=g id=331    pos=(2550,8070) params=[0, 0, 18, 18] | sprite: lib=0 sub=18 anim=18
+#856  type=1     class=g id=332    pos=(1646,8474) params=[0, 0, 18, 19] | sprite: lib=0 sub=18 anim=19
+#857  type=1     class=g id=333    pos=(693,7793) params=[0, 0, 18, 19] | sprite: lib=0 sub=18 anim=19
+#858  type=1     class=g id=334    pos=(447,6713) params=[0, 0, 18, 21] | sprite: lib=0 sub=18 anim=21
+#859  type=1     class=g id=335    pos=(867,6041) params=[0, 0, 18, 22] | sprite: lib=0 sub=18 anim=22
+#860  type=1     class=g id=336    pos=(1322,6395) params=[0, 0, 18, 22] | sprite: lib=0 sub=18 anim=22
+#861  type=1     class=g id=337    pos=(1748,6972) params=[0, 0, 18, 20] | sprite: lib=0 sub=18 anim=20
+#862  type=1     class=g id=329    pos=(3513,8736) params=[0, 0, 18, 19] | sprite: lib=0 sub=18 anim=19
+#863  type=1     class=g id=330    pos=(3617,9159) params=[0, 0, 18, 20] | sprite: lib=0 sub=18 anim=20
+#864  type=1     class=g id=136    pos=(6677,5672) params=[8, 0, 0, 0] | sprite: lib=0 sub=0 anim=0
+#865  type=1     class=g id=1329   pos=(3983,9314) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#866  type=1     class=g id=1330   pos=(3665,9198) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#867  type=1     class=g id=1331   pos=(3384,9102) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#868  type=1     class=g id=1332   pos=(3956,8984) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#869  type=1     class=g id=1333   pos=(3602,8786) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#870  type=1     class=g id=1334   pos=(3213,8693) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#871  type=1     class=g id=1335   pos=(2594,8457) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#872  type=1     class=g id=1336   pos=(2274,8504) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#873  type=1     class=g id=1337   pos=(2103,8925) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#874  type=1     class=g id=1338   pos=(2396,8924) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#875  type=1     class=g id=1339   pos=(1706,8498) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#876  type=1     class=g id=1340   pos=(1568,8826) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#877  type=1     class=g id=1341   pos=(1284,8570) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#878  type=1     class=g id=1342   pos=(782,8583) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#879  type=1     class=g id=1343   pos=(354,8789) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#880  type=1     class=g id=1344   pos=(473,8487) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#881  type=1     class=g id=1345   pos=(734,8256) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#882  type=1     class=g id=1346   pos=(1101,8115) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#883  type=1     class=g id=1347   pos=(449,7935) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#884  type=1     class=g id=1348   pos=(863,7728) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#885  type=1     class=g id=1349   pos=(1199,7751) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#886  type=1     class=g id=1350   pos=(1074,7482) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#887  type=1     class=g id=1351   pos=(951,7263) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#888  type=1     class=g id=1352   pos=(380,7197) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#889  type=1     class=g id=1353   pos=(875,6935) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#890  type=1     class=g id=1354   pos=(386,6825) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#891  type=1     class=g id=1355   pos=(509,6645) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#892  type=1     class=g id=1356   pos=(743,6615) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#893  type=1     class=g id=1357   pos=(1109,6324) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#894  type=1     class=g id=1358   pos=(606,6113) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#895  type=1     class=g id=1359   pos=(924,5981) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#896  type=1     class=g id=1360   pos=(1268,5903) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#897  type=1     class=g id=1361   pos=(1772,5880) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#898  type=1     class=g id=1362   pos=(2615,5784) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#899  type=1     class=g id=1363   pos=(2906,5900) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#900  type=1     class=g id=1364   pos=(3204,5597) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#901  type=1     class=g id=1365   pos=(3746,5891) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#902  type=1     class=g id=1366   pos=(3833,5567) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#903  type=1     class=g id=1367   pos=(3569,6258) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#904  type=1     class=g id=1368   pos=(3267,6131) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#905  type=1     class=g id=1369   pos=(3968,6143) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#906  type=1     class=g id=1370   pos=(3747,6555) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#907  type=1     class=g id=1371   pos=(2984,6582) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#908  type=1     class=g id=1372   pos=(2910,6195) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#909  type=1     class=g id=1373   pos=(2550,6449) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#910  type=1     class=g id=1374   pos=(2003,6326) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#911  type=1     class=g id=1375   pos=(2084,6620) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#912  type=1     class=g id=1376   pos=(2643,6918) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#913  type=1     class=g id=1377   pos=(3203,7022) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#914  type=1     class=g id=1378   pos=(2963,7464) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#915  type=1     class=g id=1379   pos=(3891,7557) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#916  type=1     class=g id=1380   pos=(4562,7635) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#917  type=1     class=g id=1381   pos=(4521,7181) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#918  type=1     class=g id=1385   pos=(5072,6969) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#919  type=1     class=g id=1382   pos=(3896,7008) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#920  type=1     class=g id=1383   pos=(4913,6348) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#921  type=1     class=g id=1384   pos=(4674,6200) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#922  type=1     class=g id=1386   pos=(4674,5894) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#923  type=1     class=g id=1387   pos=(4884,5807) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#924  type=1     class=g id=1388   pos=(4950,5420) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#925  type=1     class=g id=1389   pos=(3924,5234) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#926  type=1     class=g id=1390   pos=(3297,5112) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#927  type=1     class=g id=1391   pos=(3660,4875) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#928  type=1     class=g id=1392   pos=(3146,4851) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#929  type=1     class=g id=1393   pos=(3176,4307) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#930  type=1     class=g id=1400   pos=(2883,3860) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#931  type=1     class=g id=1401   pos=(3968,3863) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#932  type=1     class=g id=1402   pos=(4386,3863) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#933  type=1     class=g id=1403   pos=(4701,3957) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#934  type=1     class=g id=1408   pos=(5685,3882) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#935  type=1     class=g id=1409   pos=(5403,3737) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#936  type=1     class=g id=1410   pos=(5325,3401) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#937  type=1     class=g id=1413   pos=(5900,3132) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#938  type=1     class=g id=1416   pos=(5402,2597) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#939  type=1     class=g id=1417   pos=(5091,2508) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#940  type=1     class=g id=1418   pos=(5996,2342) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#941  type=1     class=g id=1419   pos=(5210,2124) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#942  type=1     class=g id=1422   pos=(4937,2022) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#943  type=1     class=g id=1423   pos=(3924,2295) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#944  type=1     class=g id=1424   pos=(3441,1938) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#945  type=1     class=g id=1425   pos=(2943,1425) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#946  type=1     class=g id=1426   pos=(2670,1248) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#947  type=1     class=g id=1427   pos=(2666,926) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#948  type=1     class=g id=1428   pos=(2543,620) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#949  type=1     class=g id=1429   pos=(2996,501) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#950  type=1     class=g id=1430   pos=(3266,611) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#951  type=1     class=g id=1431   pos=(3920,623) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#952  type=1     class=g id=1432   pos=(4379,942) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#953  type=1     class=g id=1433   pos=(5309,824) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#954  type=1     class=g id=1434   pos=(5907,741) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#955  type=1     class=g id=1435   pos=(5849,1001) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#956  type=1     class=g id=1436   pos=(5184,471) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#957  type=1     class=g id=1420   pos=(5840,1941) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#958  type=1     class=g id=1421   pos=(6116,1725) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#959  type=1     class=g id=1414   pos=(6506,3164) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#960  type=1     class=g id=1415   pos=(6242,3551) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#961  type=1     class=g id=1411   pos=(4731,3230) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#962  type=1     class=g id=1412   pos=(4169,3383) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#963  type=1     class=g id=1404   pos=(5057,4355) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#964  type=1     class=g id=1405   pos=(5610,4859) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#965  type=1     class=g id=1406   pos=(6018,5366) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#966  type=1     class=g id=1407   pos=(5843,6227) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#967  type=1     class=g id=1394   pos=(2360,4293) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#968  type=1     class=g id=1395   pos=(2246,4490) params=[32, 0, 18, 67] | sprite: lib=0 sub=18 anim=67
+#969  type=1     class=g id=1396   pos=(1914,4833) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#970  type=1     class=g id=1397   pos=(2541,4937) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#971  type=1     class=g id=1398   pos=(2118,5360) params=[32, 0, 18, 66] | sprite: lib=0 sub=18 anim=66
+#972  type=1     class=g id=1399   pos=(2451,5418) params=[32, 0, 18, 65] | sprite: lib=0 sub=18 anim=65
+#973  type=1     class=g id=2000   pos=(3911,9672) params=[8, 0, 0, 0] | sprite: lib=0 sub=0 anim=0
+#974  type=13    class=l id=746    pos=(3389,4577) params=[0, 0, 23, 155, 0, 200]
+#975  type=13    class=l id=752    pos=(3750,4400) params=[0, 0, 23, 155, 0, 200]
+#976  type=13    class=l id=770    pos=(3569,4761) params=[0, 0, 23, 155, 0, 200]
+#977  type=13    class=l id=760    pos=(3570,4185) params=[0, 0, 23, 155, 0, 200]
+#978  type=13    class=l id=747    pos=(4103,4580) params=[0, 0, 23, 163, 0, 300]
+#979  type=13    class=l id=753    pos=(4106,4397) params=[0, 0, 23, 165, 0, 100]
+#980  type=13    class=l id=771    pos=(3384,4758) params=[0, 0, 23, 165, 0, 100]
+#981  type=13    class=l id=754    pos=(4107,4187) params=[0, 0, 23, 165, 0, 100]
+#982  type=13    class=l id=750    pos=(3564,4398) params=[0, 0, 23, 167, 0, 400]
+#983  type=13    class=l id=772    pos=(3924,4758) params=[0, 0, 23, 167, 0, 400]
+#984  type=13    class=l id=759    pos=(3384,4182) params=[0, 0, 23, 168, 0, 300]
+#985  type=13    class=l id=748    pos=(3570,4577) params=[0, 0, 23, 156, 0, 100]
+#986  type=13    class=l id=749    pos=(3929,4577) params=[0, 0, 23, 159, 0, 300]
+#987  type=13    class=l id=762    pos=(3929,4185) params=[0, 0, 23, 160, 0, 200]
+#988  type=13    class=l id=784    pos=(3752,4757) params=[0, 0, 23, 160, 0, 200]
+#989  type=13    class=l id=1858   pos=(3438,3528) params=[0, 0, 19, 16, 0, 100]
+#990  type=13    class=l id=862    pos=(3488,3528) params=[0, 0, 19, 16, 0, 100]
+#991  type=13    class=l id=863    pos=(3537,3528) params=[0, 0, 19, 16, 0, 100]
+#992  type=13    class=l id=864    pos=(3588,3528) params=[0, 0, 19, 16, 0, 100]
+#993  type=13    class=l id=865    pos=(3639,3528) params=[0, 0, 19, 16, 0, 100]
+#994  type=13    class=l id=866    pos=(3536,3167) params=[0, 0, 19, 16, 0, 100]
+#995  type=13    class=l id=345    pos=(3600,3318) params=[0, 0, 19, 16, 0, 100]
+#996  type=13    class=l id=880    pos=(2991,2925) params=[0, 0, 19, 16, 0, 100]
+#997  type=13    class=l id=881    pos=(3041,2925) params=[0, 0, 19, 16, 0, 100]
+#998  type=13    class=l id=882    pos=(3090,2925) params=[0, 0, 19, 16, 0, 100]
+#999  type=13    class=l id=883    pos=(3140,2925) params=[0, 0, 19, 16, 0, 100]
+#1000 type=13    class=l id=886    pos=(3090,3072) params=[0, 0, 19, 15, 0, 100]
+#1001 type=13    class=l id=900    pos=(3786,1911) params=[0, 0, 19, 15, 0, 100]
+#1002 type=13    class=l id=877    pos=(3389,2519) params=[0, 0, 19, 18, 0, 100]
+#1003 type=13    class=l id=878    pos=(3389,2543) params=[0, 0, 19, 18, 0, 100]
+#1004 type=13    class=l id=879    pos=(3389,2568) params=[0, 0, 19, 18, 0, 100]
+#1005 type=13    class=l id=889    pos=(3996,2568) params=[0, 0, 19, 16, 0, 100]
+#1006 type=13    class=l id=890    pos=(3947,2568) params=[0, 0, 19, 16, 0, 100]
+#1007 type=13    class=l id=891    pos=(3897,2568) params=[0, 0, 19, 16, 0, 100]
+#1008 type=13    class=l id=893    pos=(3920,2001) params=[0, 0, 19, 16, 0, 100]
+#1009 type=13    class=l id=907    pos=(3839,1764) params=[0, 0, 19, 16, 0, 100]
+#1010 type=13    class=l id=895    pos=(3782,1958) params=[0, 0, 19, 16, 0, 100]
+#1011 type=13    class=l id=896    pos=(3782,1979) params=[0, 0, 19, 16, 0, 100]
+#1012 type=13    class=l id=904    pos=(3954,1611) params=[0, 0, 19, 16, 0, 100]
+#1013 type=13    class=l id=921    pos=(3509,1515) params=[0, 0, 19, 16, 0, 100]
+#1014 type=13    class=l id=932    pos=(3414,1728) params=[0, 0, 19, 16, 0, 100]
+#1015 type=13    class=l id=951    pos=(2675,918) params=[0, 0, 19, 16, 0, 100]
+#1016 type=13    class=l id=960    pos=(2814,731) params=[0, 0, 19, 26, 0, 100]
+#1017 type=13    class=l id=967    pos=(3329,696) params=[0, 0, 19, 26, 0, -1]
+#1018 type=13    class=l id=997    pos=(4533,758) params=[0, 0, 19, 26, 0, 100]
+#1019 type=13    class=l id=998    pos=(4607,758) params=[0, 0, 19, 26, 0, 100]
+#1020 type=13    class=l id=999    pos=(4680,758) params=[0, 0, 19, 26, 0, 100]
+#1021 type=13    class=l id=1000   pos=(4752,758) params=[0, 0, 19, 26, 0, 100]
+#1022 type=13    class=l id=1001   pos=(4824,758) params=[0, 0, 19, 26, 0, 100]
+#1023 type=13    class=l id=977    pos=(3510,921) params=[0, 0, 19, 26, 0, 100]
+#1024 type=13    class=l id=961    pos=(2742,731) params=[0, 0, 19, 26, 0, 100]
+#1025 type=13    class=l id=962    pos=(2669,731) params=[0, 0, 19, 26, 0, 100]
+#1026 type=13    class=l id=954    pos=(2724,918) params=[0, 0, 19, 16, 0, 100]
+#1027 type=13    class=l id=955    pos=(2774,918) params=[0, 0, 19, 16, 0, 100]
+#1028 type=13    class=l id=956    pos=(2825,918) params=[0, 0, 19, 16, 0, 100]
+#1029 type=13    class=l id=1008   pos=(4527,498) params=[0, 0, 19, 16, 0, 100]
+#1030 type=13    class=l id=1019   pos=(4532,951) params=[0, 0, 19, 16, 0, 100]
+#1031 type=13    class=l id=1020   pos=(4581,951) params=[0, 0, 19, 16, 0, 100]
+#1032 type=13    class=l id=1021   pos=(4631,951) params=[0, 0, 19, 16, 0, 100]
+#1033 type=13    class=l id=1022   pos=(4680,951) params=[0, 0, 19, 16, 0, 100]
+#1034 type=13    class=l id=1023   pos=(4730,951) params=[0, 0, 19, 16, 0, 100]
+#1035 type=13    class=l id=1024   pos=(4779,951) params=[0, 0, 19, 16, 0, 100]
+#1036 type=13    class=l id=1025   pos=(4830,951) params=[0, 0, 19, 16, 0, 100]
+#1037 type=13    class=l id=1009   pos=(4578,498) params=[0, 0, 19, 16, 0, 100]
+#1038 type=13    class=l id=1010   pos=(4631,498) params=[0, 0, 19, 16, 0, 100]
+#1039 type=13    class=l id=1011   pos=(4682,498) params=[0, 0, 19, 16, 0, 100]
+#1040 type=13    class=l id=1012   pos=(4730,498) params=[0, 0, 19, 16, 0, 100]
+#1041 type=13    class=l id=1013   pos=(4773,498) params=[0, 0, 19, 16, 0, 100]
+#1042 type=13    class=l id=1014   pos=(4830,498) params=[0, 0, 19, 16, 0, 100]
+#1043 type=13    class=l id=1015   pos=(4887,498) params=[0, 0, 19, 16, 0, 100]
+#1044 type=13    class=l id=933    pos=(3464,1728) params=[0, 0, 19, 16, 0, 100]
+#1045 type=13    class=l id=934    pos=(3513,1728) params=[0, 0, 19, 16, 0, 100]
+#1046 type=13    class=l id=930    pos=(3452,1515) params=[0, 0, 19, 16, 0, 100]
+#1047 type=13    class=l id=927    pos=(3569,1520) params=[0, 0, 19, 16, 0, 100]
+#1048 type=13    class=l id=928    pos=(3569,1538) params=[0, 0, 19, 16, 0, 100]
+#1049 type=13    class=l id=929    pos=(3569,1557) params=[0, 0, 19, 16, 0, 100]
+#1050 type=13    class=l id=935    pos=(3569,1590) params=[0, 0, 19, 16, 0, 100]
+#1051 type=13    class=l id=936    pos=(3569,1608) params=[0, 0, 19, 16, 0, 100]
+#1052 type=13    class=l id=937    pos=(3569,1632) params=[0, 0, 19, 16, 0, 100]
+#1053 type=13    class=l id=908    pos=(3450,1877) params=[0, 0, 19, 16, 0, 100]
+#1054 type=13    class=l id=909    pos=(3510,1877) params=[0, 0, 19, 16, 0, 100]
+#1055 type=13    class=l id=911    pos=(3569,1878) params=[0, 0, 19, 16, 0, 100]
+#1056 type=13    class=l id=912    pos=(3561,1922) params=[0, 0, 19, 15, 0, 100]
+#1057 type=13    class=l id=420    pos=(3575,1944) params=[0, 0, 19, 15, 0, 100]
+#1058 type=13    class=l id=913    pos=(3761,1505) params=[0, 0, 19, 15, 0, 100]
+#1059 type=13    class=l id=915    pos=(3783,1527) params=[0, 0, 19, 15, 0, 100]
+#1060 type=13    class=l id=916    pos=(3759,1545) params=[0, 0, 19, 15, 0, 100]
+#1061 type=13    class=l id=922    pos=(3561,1668) params=[0, 0, 19, 15, 0, 100]
+#1062 type=13    class=l id=923    pos=(3558,1701) params=[0, 0, 19, 15, 0, 100]
+#1063 type=13    class=l id=938    pos=(3330,1533) params=[0, 0, 19, 15, 0, 100]
+#1064 type=13    class=l id=939    pos=(3288,1533) params=[0, 0, 19, 15, 0, 100]
+#1065 type=13    class=l id=940    pos=(3309,1553) params=[0, 0, 19, 15, 0, 100]
+#1066 type=13    class=l id=942    pos=(3284,1620) params=[0, 0, 19, 20, 0, 100]
+#1067 type=13    class=l id=966    pos=(3167,905) params=[0, 0, 19, 20, 0, 100]
+#1068 type=13    class=l id=943    pos=(3314,1695) params=[0, 0, 19, 20, 0, 100]
+#1069 type=13    class=l id=944    pos=(3798,2028) params=[0, 0, 19, 20, 0, 100]
+#1070 type=13    class=l id=941    pos=(3290,1508) params=[0, 0, 19, 15, 0, 100]
+#1071 type=13    class=l id=952    pos=(2621,911) params=[0, 0, 19, 15, 0, 100]
+#1072 type=13    class=l id=968    pos=(3320,747) params=[0, 0, 19, 15, 0, 100]
+#1073 type=13    class=l id=969    pos=(3335,771) params=[0, 0, 19, 15, 0, 100]
+#1074 type=13    class=l id=970    pos=(3320,807) params=[0, 0, 19, 15, 0, 100]
+#1075 type=13    class=l id=971    pos=(3341,827) params=[0, 0, 19, 15, 0, 100]
+#1076 type=13    class=l id=972    pos=(3309,840) params=[0, 0, 19, 15, 0, 100]
+#1077 type=13    class=l id=973    pos=(3345,857) params=[0, 0, 19, 15, 0, 100]
+#1078 type=13    class=l id=982    pos=(3693,651) params=[0, 0, 19, 15, 0, 100]
+#1079 type=13    class=l id=980    pos=(3699,677) params=[0, 0, 19, 15, 0, 100]
+#1080 type=13    class=l id=981    pos=(3683,701) params=[0, 0, 19, 15, 0, 100]
+#1081 type=13    class=l id=983    pos=(3701,651) params=[0, 0, 19, 15, 0, 100]
+#1082 type=13    class=l id=984    pos=(3704,761) params=[0, 0, 19, 20, 0, 100]
+#1083 type=13    class=l id=987    pos=(3885,812) params=[0, 0, 19, 20, 0, 100]
+#1084 type=13    class=l id=1016   pos=(4877,807) params=[0, 0, 19, 20, 0, 100]
+#1085 type=13    class=l id=1017   pos=(4934,555) params=[0, 0, 19, 20, 0, 100]
+#1086 type=13    class=l id=988    pos=(3885,872) params=[0, 0, 19, 20, 0, 100]
+#1087 type=13    class=l id=985    pos=(3704,821) params=[0, 0, 19, 20, 0, 100]
+#1088 type=13    class=l id=986    pos=(3719,866) params=[0, 0, 19, 15, 0, 100]
+#1089 type=13    class=l id=989    pos=(3840,921) params=[0, 0, 19, 15, 0, 100]
+#1090 type=13    class=l id=992    pos=(3885,912) params=[0, 0, 19, 15, 0, 100]
+#1091 type=13    class=l id=990    pos=(3873,935) params=[0, 0, 19, 15, 0, 100]
+#1092 type=13    class=l id=991    pos=(3863,899) params=[0, 0, 19, 15, 0, 100]
+#1093 type=13    class=l id=1018   pos=(4932,609) params=[0, 0, 19, 15, 0, 100]
+#1094 type=13    class=l id=1028   pos=(4943,926) params=[0, 0, 19, 15, 0, 100]
+#1095 type=13    class=l id=1029   pos=(4925,947) params=[0, 0, 19, 15, 0, 100]
+#1096 type=13    class=l id=1030   pos=(4955,962) params=[0, 0, 19, 15, 0, 100]
+#1097 type=13    class=l id=1031   pos=(4928,981) params=[0, 0, 19, 15, 0, 100]
+#1098 type=13    class=l id=1026   pos=(4940,936) params=[0, 0, 19, 15, 0, 100]
+#1099 type=13    class=l id=1033   pos=(4881,951) params=[0, 0, 19, 16, 0, 100]
+#1100 type=13    class=l id=975    pos=(3321,783) params=[0, 0, 19, 15, 0, 100]
+#1101 type=13    class=l id=976    pos=(3330,819) params=[0, 0, 19, 15, 0, 100]
+#1102 type=13    class=l id=953    pos=(2630,936) params=[0, 0, 19, 15, 0, 100]
+#1103 type=13    class=l id=924    pos=(3563,1646) params=[0, 0, 19, 15, 0, 100]
+#1104 type=13    class=l id=925    pos=(3561,1730) params=[0, 0, 19, 15, 0, 100]
+#1105 type=13    class=l id=917    pos=(3789,1560) params=[0, 0, 19, 15, 0, 100]
+#1106 type=13    class=l id=918    pos=(3773,1587) params=[0, 0, 19, 15, 0, 100]
+#1107 type=13    class=l id=919    pos=(3765,1643) params=[0, 0, 19, 15, 0, 100]
+#1108 type=13    class=l id=920    pos=(3774,1499) params=[0, 0, 19, 15, 0, 100]
+#1109 type=13    class=l id=905    pos=(4005,1611) params=[0, 0, 19, 16, 0, 100]
+#1110 type=13    class=l id=906    pos=(4056,1611) params=[0, 0, 19, 16, 0, 100]
+#1111 type=13    class=l id=894    pos=(3969,2001) params=[0, 0, 19, 16, 0, 100]
+#1112 type=13    class=l id=867    pos=(3587,3167) params=[0, 0, 19, 16, 0, 100]
+#1113 type=13    class=l id=868    pos=(3638,3167) params=[0, 0, 19, 16, 0, 100]
+#1114 type=13    class=l id=884    pos=(3221,3065) params=[0, 0, 18, 23, 0, 100]
+#1115 type=13    class=l id=885    pos=(3152,3065) params=[0, 0, 18, 23, 0, 100]
+#1116 type=13    class=l id=870    pos=(3866,2702) params=[0, 0, 18, 23, 0, 100]
+#1117 type=13    class=l id=887    pos=(4049,2489) params=[0, 0, 18, 15, 0, 100]
+#1118 type=13    class=l id=901    pos=(3846,1797) params=[0, 0, 18, 23, 0, 100]
+#1119 type=13    class=l id=931    pos=(3392,1518) params=[0, 0, 18, 23, 0, 100]
+#1120 type=13    class=l id=897    pos=(2645,1629) params=[0, 0, 18, 23, 0, 100]
+#1121 type=13    class=l id=898    pos=(2706,1641) params=[0, 0, 18, 17, 0, 100]
+#1122 type=13    class=l id=946    pos=(2877,1575) params=[0, 0, 18, 17, 0, 100]
+#1123 type=13    class=l id=902    pos=(3990,1775) params=[0, 0, 18, 16, 0, 100]
+#1124 type=13    class=l id=899    pos=(2850,1755) params=[0, 0, 18, 16, 0, 100]
+#1125 type=13    class=l id=947    pos=(2639,1172) params=[0, 0, 18, 16, 0, 100]
+#1126 type=13    class=l id=949    pos=(2820,1110) params=[0, 0, 18, 15, 0, 100]
+#1127 type=13    class=l id=957    pos=(2880,794) params=[0, 0, 18, 15, 0, 100]
+#1128 type=13    class=l id=963    pos=(3090,683) params=[0, 0, 18, 16, 0, 100]
+#1129 type=13    class=l id=964    pos=(3090,744) params=[0, 0, 18, 16, 0, 100]
+#1130 type=13    class=l id=965    pos=(3059,815) params=[0, 0, 18, 16, 0, 100]
+#1131 type=13    class=l id=978    pos=(3510,732) params=[0, 0, 18, 15, 0, 100]
+#1132 type=13    class=l id=995    pos=(4170,693) params=[0, 0, 18, 16, 0, 100]
+#1133 type=13    class=l id=996    pos=(4170,753) params=[0, 0, 18, 15, 0, 100]
+#1134 type=13    class=l id=979    pos=(3519,774) params=[0, 0, 18, 23, 0, 100]
+#1135 type=13    class=l id=993    pos=(4056,839) params=[0, 0, 18, 23, 0, 100]
+#1136 type=13    class=l id=1032   pos=(5529,914) params=[0, 0, 18, 23, 0, 100]
+#1137 type=13    class=l id=1034   pos=(5738,794) params=[0, 0, 18, 23, 0, 100]
+#1138 type=13    class=l id=994    pos=(4086,899) params=[0, 0, 18, 23, 0, 100]
+#1139 type=13    class=l id=958    pos=(2880,854) params=[0, 0, 18, 16, 0, 100]
+#1140 type=13    class=l id=959    pos=(2880,914) params=[0, 0, 18, 16, 0, 100]
+#1141 type=13    class=l id=950    pos=(2820,1172) params=[0, 0, 18, 16, 0, 100]
+#1142 type=13    class=l id=948    pos=(2639,1235) params=[0, 0, 18, 16, 0, 100]
+#1143 type=13    class=l id=945    pos=(2850,1818) params=[0, 0, 18, 15, 0, 100]
+#1144 type=13    class=l id=903    pos=(3990,1844) params=[0, 0, 18, 15, 0, 100]
+#1145 type=13    class=l id=888    pos=(4049,2562) params=[0, 0, 18, 16, 0, 100]
+#1146 type=13    class=l id=871    pos=(3795,2702) params=[0, 0, 18, 23, 0, 100]
+#1147 type=13    class=l id=892    pos=(3756,2549) params=[0, 0, 18, 23, 0, 100]
+#1148 type=31    class=l id=36     pos=(3423,8135) params=[0, 0, 18, 13]
+#1149 type=28    class=l id=40     pos=(3363,8094) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1150 type=28    class=l id=682    pos=(5828,1298) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1151 type=28    class=l id=683    pos=(5880,1308) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1152 type=28    class=l id=686    pos=(5930,1302) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1153 type=28    class=l id=684    pos=(5843,1326) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1154 type=28    class=l id=685    pos=(5799,1317) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1155 type=28    class=l id=42     pos=(3411,8082) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1156 type=28    class=l id=41     pos=(3458,8090) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1157 type=28    class=l id=1859   pos=(3875,2438) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1158 type=19    class=l id=1870   pos=(2562,791) params=[32, 1, 12, 2, 0, 0] | params[0] биты: flag5
+#1159 type=19    class=l id=1871   pos=(2577,813) params=[32, 1, 12, 2, 0, 0] | params[0] биты: flag5
+#1160 type=19    class=l id=1872   pos=(2567,843) params=[0, 1, 12, 3, 0, 0]
+#1161 type=19    class=l id=1873   pos=(2556,870) params=[0, 1, 12, 3, 0, 0]
+#1162 type=19    class=l id=1874   pos=(2588,887) params=[0, 1, 12, 3, 0, 0]
+#1163 type=28    class=l id=1044   pos=(2826,545) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1164 type=28    class=l id=1045   pos=(2843,570) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1165 type=28    class=l id=1046   pos=(2834,608) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1166 type=28    class=l id=1047   pos=(2855,635) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1167 type=28    class=l id=1035   pos=(3951,2433) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1168 type=28    class=l id=1036   pos=(3951,2402) params=[0, 1, 12, 2, 100, 4, 0, 1]
+#1169 type=28    class=l id=1037   pos=(3918,2454) params=[0, 1, 12, 3, 100, 4, 0, 1]
+#1170 type=19    class=l id=49     pos=(3063,8793) params=[8, 1, 4, 112, 0, 0] | params[0] биты: flag3(->w&8)
+#1171 type=19    class=l id=51     pos=(969,7214) params=[8, 1, 4, 112, 0, 0] | params[0] биты: flag3(->w&8)
+#1172 type=19    class=l id=64     pos=(540,7208) params=[8, 1, 4, 112, 0, 0] | params[0] биты: flag3(->w&8)
+#1173 type=19    class=l id=65     pos=(540,7208) params=[8, 1, 4, 37, 0, 0] | params[0] биты: flag3(->w&8)
+#1174 type=19    class=l id=32     pos=(-4,3) params=[0, 1, 4, 37, 0, 0]
+#1175 type=19    class=l id=33     pos=(6,2) params=[0, 1, 4, 37, 0, 0]
+#1176 type=19    class=l id=50     pos=(30,2) params=[0, 1, 4, 37, 0, 0]
+#1177 type=19    class=l id=129    pos=(54,2) params=[8, 1, 4, 37, 0, 0] | params[0] биты: flag3(->w&8)
+#1178 type=19    class=l id=134    pos=(78,2) params=[0, 1, 4, 37, 0, 0]
+#1179 type=19    class=l id=1299   pos=(102,2) params=[0, 1, 4, 37, 0, 0]
+#1180 type=19    class=l id=687    pos=(1691,7604) params=[8, 1, 4, 81, 0, 0] | params[0] биты: flag3(->w&8)
+#1181 type=35    class=l id=10003  pos=(3576,3194) params=[0, 1, 4, 96, 1, -1]
+#1182 type=35    class=l id=691    pos=(4416,1014) params=[0, 1, 4, 96, 1, -1]
+#1183 type=35    class=l id=692    pos=(5103,459) params=[0, 1, 4, 96, 1, -1]
+#1184 type=35    class=l id=702    pos=(3863,4544) params=[0, 1, 4, 96, 1, -1]
+#1185 type=35    class=l id=703    pos=(1626,8622) params=[0, 1, 4, 96, 1, -1]
+#1186 type=35    class=l id=693    pos=(5108,989) params=[0, 1, 4, 27, 5, -1]
+#1187 type=35    class=l id=694    pos=(3378,620) params=[0, 1, 4, 27, 5, -1]
+#1188 type=35    class=l id=704    pos=(3870,633) params=[0, 1, 4, 27, 5, -1]
+#1189 type=35    class=l id=695    pos=(3344,1541) params=[0, 1, 4, 27, 5, -1]
+#1190 type=35    class=l id=696    pos=(3503,1541) params=[0, 1, 4, 27, 5, -1]
+#1191 type=35    class=l id=697    pos=(3342,1659) params=[0, 1, 4, 27, 5, -1]
+#1192 type=35    class=l id=698    pos=(2774,1760) params=[0, 1, 4, 95, 0, -1]
+#1193 type=35    class=l id=699    pos=(3822,1833) params=[0, 1, 4, 95, 0, -1]
+#1194 type=35    class=l id=700    pos=(3671,2514) params=[0, 1, 4, 95, 0, -1]
+#1195 type=35    class=l id=701    pos=(3555,4190) params=[0, 1, 4, 95, 0, -1]
+#1196 type=35    class=l id=688    pos=(2904,3305) params=[0, 1, 4, 97, 2, -1]
+#1197 type=35    class=l id=689    pos=(4008,1529) params=[0, 1, 4, 97, 2, -1]
+#1198 type=35    class=l id=690    pos=(4425,413) params=[0, 1, 4, 97, 2, -1]
+#1199 type=22    class=l id=926    pos=(0,0) params=[8, 1, 6, 21, 1043, 3] | params[0] биты: flag3(->w&8)
+#1200 type=22    class=l id=1043   pos=(0,0) params=[8, 1, 6, 21, 1084, 3] | params[0] биты: flag3(->w&8)
+#1201 type=22    class=l id=1084   pos=(0,0) params=[8, 1, 6, 23, 1103, 3] | params[0] биты: flag3(->w&8)
+#1202 type=22    class=l id=1103   pos=(0,0) params=[8, 1, 6, 23, 1104, 3] | params[0] биты: flag3(->w&8)
+#1203 type=22    class=l id=1104   pos=(0,0) params=[8, 1, 6, 23, 1105, 3] | params[0] биты: flag3(->w&8)
+#1204 type=22    class=l id=1105   pos=(0,0) params=[8, 1, 6, 23, 1106, 3] | params[0] биты: flag3(->w&8)
+#1205 type=22    class=l id=1106   pos=(0,0) params=[8, 1, 6, 23, 1108, 3] | params[0] биты: flag3(->w&8)
+#1206 type=22    class=l id=1108   pos=(0,0) params=[8, 1, 6, 20, 1115, 3] | params[0] биты: flag3(->w&8)
+#1207 type=22    class=l id=1115   pos=(0,0) params=[8, 1, 6, 23, 1116, 3] | params[0] биты: flag3(->w&8)
+#1208 type=22    class=l id=1116   pos=(0,0) params=[8, 1, 6, 23, 1117, 3] | params[0] биты: flag3(->w&8)
+#1209 type=22    class=l id=1117   pos=(0,0) params=[8, 1, 6, 23, 1139, 3] | params[0] биты: flag3(->w&8)
+#1210 type=22    class=l id=1139   pos=(0,0) params=[8, 1, 6, 21, 1140, 3] | params[0] биты: flag3(->w&8)
+#1211 type=22    class=l id=1140   pos=(0,0) params=[8, 1, 6, 21, 1141, 3] | params[0] биты: flag3(->w&8)
+#1212 type=22    class=l id=1141   pos=(0,0) params=[8, 1, 6, 21, 1142, 3] | params[0] биты: flag3(->w&8)
+#1213 type=22    class=l id=1142   pos=(0,0) params=[8, 1, 6, 21, 1147, 3] | params[0] биты: flag3(->w&8)
+#1214 type=22    class=l id=1147   pos=(0,0) params=[8, 1, 6, 19, 1155, 3] | params[0] биты: flag3(->w&8)
+#1215 type=22    class=l id=1155   pos=(0,0) params=[8, 1, 6, 19, 1759, 3] | params[0] биты: flag3(->w&8)
+#1216 type=22    class=l id=1759   pos=(0,0) params=[8, 1, 6, 18, 1850, 3] | params[0] биты: flag3(->w&8)
+#1217 type=22    class=l id=1850   pos=(0,0) params=[8, 1, 6, 18, 1851, 3] | params[0] биты: flag3(->w&8)
+#1218 type=22    class=l id=1851   pos=(0,0) params=[8, 1, 6, 18, 1852, 3] | params[0] биты: flag3(->w&8)
+#1219 type=22    class=l id=1852   pos=(0,0) params=[8, 1, 6, 18, 1853, 3] | params[0] биты: flag3(->w&8)
+#1220 type=22    class=l id=1853   pos=(0,0) params=[8, 1, 4, 18, 1854, 3] | params[0] биты: flag3(->w&8)
+#1221 type=22    class=l id=1854   pos=(0,0) params=[8, 1, 4, 18, 1855, 3] | params[0] биты: flag3(->w&8)
+#1222 type=22    class=l id=1855   pos=(0,0) params=[8, 1, 4, 18, 1856, 3] | params[0] биты: flag3(->w&8)
+#1223 type=22    class=l id=1856   pos=(0,0) params=[8, 1, 4, 18, 1857, 3] | params[0] биты: flag3(->w&8)
+#1224 type=22    class=l id=1857   pos=(0,0) params=[8, 1, 4, 18, 0, 3] | params[0] биты: flag3(->w&8)
+#1225 type=108   class=m id=2003   pos=(1191,437) params=[0, 2]
+#1226 type=108   class=m id=78     pos=(1215,437) params=[0, 7]
+#1227 type=108   class=m id=106    pos=(1239,437) params=[0, 8]
+#1228 type=108   class=m id=2004   pos=(1223,438) params=[1, 1] | params[0] биты: flipX?
+#1229 type=108   class=m id=107    pos=(1247,438) params=[1, 2] | params[0] биты: flipX?
+#1230 type=108   class=m id=108    pos=(1271,438) params=[1, 4] | params[0] биты: flipX?
+#1231 type=108   class=m id=109    pos=(1295,438) params=[3, 1] | params[0] биты: flipX?, flipY?
+#1232 type=108   class=m id=369    pos=(1319,438) params=[3, 2] | params[0] биты: flipX?, flipY?
+#1233 type=108   class=m id=110    pos=(1319,438) params=[2, 5070] | params[0] биты: flipY?
+#1234 type=108   class=m id=111    pos=(1343,438) params=[2, 5071] | params[0] биты: flipY?
+#1235 type=108   class=m id=140    pos=(1367,438) params=[5, 3] | params[0] биты: flipX?, flag2(->w&4)
+#1236 type=108   class=m id=141    pos=(1391,438) params=[4, 2008] | params[0] биты: flag2(->w&4)
+#1237 type=15    class=m id=2008   pos=(4709,453) params=[0, 0, 0, 0]
+#1238 type=108   class=m id=364    pos=(1415,438) params=[4, 142] | params[0] биты: flag2(->w&4)
+#1239 type=15    class=m id=142    pos=(4977,548) params=[0, 0, 0, 0]
+#1240 type=108   class=m id=366    pos=(1439,438) params=[4, 360] | params[0] биты: flag2(->w&4)
+#1241 type=15    class=m id=360    pos=(4988,918) params=[0, 0, 0, 0]
+#1242 type=108   class=m id=368    pos=(1463,438) params=[4, 362] | params[0] биты: flag2(->w&4)
+#1243 type=15    class=m id=362    pos=(4736,995) params=[0, 0, 0, 0]
+#1244 type=109   class=m id=2006   pos=(1199,491) params=[2003, 108, 110, 109, 78, 2004, 0, 0, 0, 0] | params[0] биты: flipX?, flipY?, flag6(->невидимость 0x8000000), flag9(->w&128)
+#1245 type=109   class=m id=370    pos=(1223,491) params=[78, 107, 141, 369, 2003, 108, 369, 0, 0, 0] | params[0] биты: flipY?, flag2(->w&4), flag3(->w&8), flag6(->невидимость 0x8000000)
+#1246 type=109   class=m id=372    pos=(1247,491) params=[78, 107, 364, 2003, 108, 0, 0, 0, 0, 0] | params[0] биты: flipY?, flag2(->w&4), flag3(->w&8), flag6(->невидимость 0x8000000)
+#1247 type=34    class=n id=2007   pos=(5157,657) params=[8, 2, 0, 0, 3000, 16, 6, 2006, 370, 372, 5005, 2011, 0] | params[0] биты: flag3(->w&8)

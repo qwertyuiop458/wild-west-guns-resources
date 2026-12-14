@@ -1,0 +1,151 @@
+000: Jack Barnes
+001: Ghost
+002: Man in Darkness
+003: Charlie
+004: Jenson
+005: Bandit
+006: William Barnes
+007: Find the Man Who Walks in Darkness
+008: Enter the gold mine and find the way.
+009: Follow the ghost.
+010: Talk with the man.
+011: Ghost
+012: Howdy, stranger.
+013: Where did you come from?
+014: Where did any of us come from?
+015: Who are you? Are you a ghost?
+016: He's waiting for you, Jack.
+017: What? Who?? How did you know my name?
+018: Follow me, Jack... Do not straggle. I wait for no one.
+019: The man you seek is up ahead. 
+020: How do you know who I'm looking for?
+021: All men are looking for him, Jack... Whether or not we know it.
+022: Show Your Courage
+023: Find 5 herbs.
+024: Show Your Courage
+025: Uh... Hey there. My name's Jack. 
+026: You're lost, Jack Barnes. 
+027: How come everyone in this cave knows my name?
+028: We've been expecting you. 
+029: You have?
+030: You seek your brother, do you not?
+031: You know where he is?
+032: You're not ready for the truth, Jack. 
+033: What truth?
+034: Your mind is burdened. You must center yourself.
+035: Explore this cave. Bring me 5 nightshade plants. 
+036: As you seek these things, try to listen to the darkness. Listen to what it's telling you.
+037: Is this a joke?
+038: Go, Jack Barnes. I will say no more until you return.
+039: Go back to the man.
+040: I got your plants.
+041: Those aren't my plants. 
+042: What are you talking about? You asked me to get them.
+043: Not for me. 
+044: Well, I don't want them!
+045: The plants themselves were not the goal. Did you listen to the darkness?
+046: Did you hear what it had to say?
+047: Yeah. It said, "This is stupid."
+048: Perhaps you are not ready yet. Come back when you are.
+049: Show Your Courage
+050: Find the bad guy!
+051: Lasso the bad guy!
+052: Don't get lost.
+053: So what's your story, hoss? You live down here?
+054: You ask a lot of questions.
+055: That's 'cause I GOT a lot of questions.
+056: Where's my brother?
+057: That's a complicated question.
+058: Jack, there's a gang of men hiding out from the law in this cave. They call themselves the Sorrows. 
+059: I need to speak with one of their men, Jenson. 
+060: Lasso him. Bring him back to me.
+061: Why should I?
+062: He knows about your brother.
+063: That's all you had to say. I'll find him.
+064: We meet again. 
+065: Who are you? I don't know you!
+066: How quickly we forget. You and your men destroyed my family's ranch. 
+067: So that I could never identify you, you took my eyes.
+068: That story... It sounds familiar...
+069: I've done a LOT of things in my life. Who can remember everything?
+070: I've never forgotten YOU.
+071: I guess you want revenge. 
+072: No. What would revenge bring me? Nothing.
+073: My friend here is seeking his brother, William Barnes. 
+074: He's unreachable.
+075: But you DO know him. 
+076: Of course I know him! He's the leader of our gang!
+077: Where is he? Talk!
+078: He's... beyond the maze. Through the light.
+079: Thank you. You may go. 
+080: Show Your Courage
+081: Go find the TNT.
+082: The Truth
+083: Blow up the rocks.
+084: The house in Olson's Hollow... Isn't it strange how much it resembles your childhood home?
+085: How do you know about that?
+086: The poor horse, stung by bees on Colin Bailey's land...
+087: Didn't something similar happen to YOUR horse when you were a child?
+088: Just what are you getting at, friend?
+089: Have you been having nightmares, Jack?
+090: Forget this. I'm goin' into this maze. I'm gonna find my brother.
+091: Why did you even set out looking for him?
+092: He was in jail. Rightfully so, but... I wanted to help him. 
+093: The Sheriff wrote to us and said... He said if we paid him money...
+094: ... ...
+095: Is something wrong?
+096: Somethin' don't feel right.
+097: Walk into the maze, Barnes... Follow the path of the light...
+098: There you are. Glad to see you didn't lose yourself.
+099: I know you, don't I?
+100: All men know me... Eventually. 
+101: Walk north, Barnes. Your brother is waiting for you.
+102: He'll show you the way out. 
+103: The way out?
+104: Go.
+105: Find William
+106: You've got a treasure map! Open it in the in-game menu to find the location of the treasure.
+107: We don't need a lamster!
+108: Hey you! Come on!
+109: Bite me!
+110: Well, look who it is! You ready to dance, boy?!
+111: You're not ready, brother! Go deeper!
+112: Hold up!
+113: You're getting close!
+114: Who ARE you?
+115: Don't you recognize me?! You know me, Jack! You've known me all your life!
+116: I don't know what you're talking about.
+117: I'm you! Don't you recognize me?!
+118: You're not me! You're just some washed-up outlaw! 
+119: Exactly!
+120: Let's do this!
+121: You're done. 
+122: Wait, you're--! William!
+123: Good to see you, brother.
+124: When did you become the leader of this gang? The Sorrows?
+125: I'm not the leader of the Sorrows, Jack... You are. 
+126: Or rather... You WERE.
+127: What are you...?
+128: How are you even standing? I shot you!
+129: You didn't shoot me, Jack... The Wilson Gang did. Long, long ago.
+130: The Wilson Gang...
+131: Don't you remember?
+132: You and the Sorrows, you double-crossed them. They were out for blood. They got mine.
+133: No, I... I don't believe this.
+134: You caused a lot of people a lot of grief. 
+135: Stop talking! Just shut up for a second!
+136: I forgive you, Jack. Don't worry. 
+137: I know how cruel Dad was to you. 
+138: Pop... That's a truth, I... I inherited that man's curse.
+139: They caught you. They held you in jail. 
+140: One small window facing the gallows.
+141: You waited for someone to bust you out. But no one came. 
+142: Then, one morning, they walked you outside. To the gallows... 
+143: I... I remember...
+144: You've been living out your regrets, Jack. Trying to right wrongs. 
+145: In trying to save me, you were trying to save yourself. 
+146: But now, it's time to go home. Just follow the light, Jack. Don't be scared. 
+147: William! William-! 
+148: The mine is collapsing! I gotta get out of here!
+149: Thank you... William...
+150: Ride out!

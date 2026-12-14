@@ -1,0 +1,68 @@
+Скрипт событий уровня (lib19 chunk1, читается e.B()).
+Структура: u8 nWaves; на волну: s16 delay, u8 nSubs, s16 (игнорируемое движком);
+на подсобытие: u8 kind, u8 arg, [kind2: s16 object_id | kind3: s16 value], s16 nActions;
+на действие: s16 time, u8 nCmds; на команду: u8 opcode + payload по таблице длин из e.B().
+Волн: 1; команд: 86 (с известной длиной payload: 86).
+Payload показан как hex; интерпретация полей — в исполнителе команд e.java (по опкодам).
+
+== wave 0: delay=38 ignored=47 subs=13
+  sub 0: kind=0 arg=1 actions=6
+    act 0: time=0 cmds=0: 
+    act 1: time=45 cmds=3: op106(3B:24 00 01); op106(3B:25 00 01); op106(3B:27 00 01)
+    act 2: time=53 cmds=3: op106(3B:01 00 01); op106(3B:12 00 01); op106(3B:13 00 01)
+    act 3: time=63 cmds=3: op106(3B:1a 00 01); op106(3B:1b 00 01); op106(3B:1c 00 01)
+    act 4: time=69 cmds=1: op106(3B:1e 00 01)
+    act 5: time=72 cmds=1: op125(2B:1b 00)
+  sub 1: kind=2 arg=1 object_id=36 actions=2
+    act 0: time=0 cmds=2: op21(4B:a2 ff a9 00); op22(2B:00 00)
+    act 1: time=44 cmds=2: op21(4B:c3 02 a9 00); op22(2B:00 00)
+  sub 2: kind=2 arg=1 object_id=37 actions=3
+    act 0: time=0 cmds=2: op21(4B:b5 ff f4 00); op204(2B:24 00)
+    act 1: time=1 cmds=2: op21(4B:b5 ff f4 00); op22(2B:b8 01)
+    act 2: time=44 cmds=1: op21(4B:c0 02 f4 00)
+  sub 3: kind=2 arg=1 object_id=39 actions=2
+    act 0: time=0 cmds=2: op21(4B:a5 ff f7 00); op22(2B:03 00)
+    act 1: time=44 cmds=1: op21(4B:cb 02 f7 00)
+  sub 4: kind=2 arg=1 object_id=1 actions=3
+    act 0: time=0 cmds=2: op21(4B:a2 ff 8b 00); op22(2B:00 00)
+    act 1: time=6 cmds=2: op21(4B:a2 ff 8b 00); op22(2B:00 00)
+    act 2: time=62 cmds=2: op21(4B:c3 02 8b 00); op22(2B:00 00)
+  sub 5: kind=2 arg=1 object_id=18 actions=4
+    act 0: time=0 cmds=2: op21(4B:a2 ff d6 00); op204(2B:01 00)
+    act 1: time=1 cmds=2: op21(4B:a2 ff fc 00); op22(2B:b8 01)
+    act 2: time=7 cmds=2: op21(4B:a3 ff d6 00); op22(2B:b8 01)
+    act 3: time=62 cmds=1: op21(4B:c3 02 d6 00)
+  sub 6: kind=2 arg=1 object_id=19 actions=3
+    act 0: time=0 cmds=2: op21(4B:78 ff d6 00); op22(2B:03 00)
+    act 1: time=1 cmds=2: op21(4B:78 ff d6 00); op22(2B:03 00)
+    act 2: time=62 cmds=2: op21(4B:a2 02 d6 00); op22(2B:03 00)
+  sub 7: kind=2 arg=1 object_id=26 actions=3
+    act 0: time=0 cmds=2: op21(4B:b4 ff ff 00); op22(2B:00 00)
+    act 1: time=10 cmds=2: op21(4B:b4 ff ff 00); op22(2B:00 00)
+    act 2: time=52 cmds=2: op21(4B:c3 02 ff 00); op22(2B:00 00)
+  sub 8: kind=2 arg=1 object_id=27 actions=4
+    act 0: time=0 cmds=2: op21(4B:b4 ff 4a 01); op204(2B:1a 00)
+    act 1: time=1 cmds=2: op21(4B:b4 ff 4a 01); op22(2B:b8 01)
+    act 2: time=10 cmds=2: op21(4B:b4 ff 4a 01); op22(2B:b8 01)
+    act 3: time=52 cmds=1: op21(4B:c3 02 4a 01)
+  sub 9: kind=2 arg=1 object_id=28 actions=3
+    act 0: time=0 cmds=2: op21(4B:90 ff 4a 01); op22(2B:03 00)
+    act 1: time=10 cmds=2: op21(4B:ae ff 4a 01); op22(2B:03 00)
+    act 2: time=52 cmds=1: op21(4B:c3 02 4a 01)
+  sub 10: kind=2 arg=1 object_id=29 actions=5
+    act 0: time=0 cmds=2: op21(4B:ae ff ac 00); op22(2B:00 00)
+    act 1: time=38 cmds=2: op21(4B:ae ff ac 00); op22(2B:00 00)
+    act 2: time=68 cmds=2: op21(4B:4a 01 ac 00); op22(2B:01 00)
+    act 3: time=75 cmds=2: op21(4B:4a 01 ac 00); op22(2B:02 00)
+    act 4: time=87 cmds=2: op21(4B:4a 01 ac 00); op22(2B:02 00)
+  sub 11: kind=2 arg=1 object_id=10 actions=5
+    act 0: time=0 cmds=2: op21(4B:ae ff f7 00); op204(2B:1d 00)
+    act 1: time=38 cmds=2: op21(4B:ae ff f7 00); op22(2B:b8 01)
+    act 2: time=68 cmds=2: op21(4B:4a 01 f7 00); op22(2B:20 01)
+    act 3: time=75 cmds=2: op21(4B:4a 01 f7 00); op22(2B:28 01)
+    act 4: time=87 cmds=2: op21(4B:4a 01 f7 00); op22(2B:28 01)
+  sub 12: kind=2 arg=1 object_id=30 actions=4
+    act 0: time=0 cmds=2: op21(4B:ae ff f7 00); op22(2B:03 00)
+    act 1: time=10 cmds=2: op21(4B:ae ff f7 00); op22(2B:03 00)
+    act 2: time=38 cmds=1: op21(4B:ae ff f7 00)
+    act 3: time=68 cmds=1: op21(4B:4a 01 f7 00)

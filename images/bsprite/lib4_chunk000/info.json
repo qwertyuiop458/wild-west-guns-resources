@@ -1,0 +1,207 @@
+{
+ "version_word": 1503,
+ "flags": 16876801,
+ "module_count": 6,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 120,
+   "h": 77
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 121,
+   "h": 77
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 121,
+   "h": 77
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 120,
+   "h": 77
+  },
+  {
+   "index": 4,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 153,
+   "h": 59
+  },
+  {
+   "index": 5,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 153,
+   "h": 60
+  }
+ ],
+ "fmodule_count": 6,
+ "fmodules": [
+  {
+   "index": 0,
+   "module": 0,
+   "x": -120,
+   "y": -103,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 1,
+   "module": 1,
+   "x": 0,
+   "y": -103,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 2,
+   "module": 2,
+   "x": -121,
+   "y": -27,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 3,
+   "module": 3,
+   "x": 0,
+   "y": -27,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 4,
+   "module": 4,
+   "x": -152,
+   "y": 50,
+   "palette": 0,
+   "flags": 0
+  },
+  {
+   "index": 5,
+   "module": 5,
+   "x": 0,
+   "y": 50,
+   "palette": 0,
+   "flags": 0
+  }
+ ],
+ "frame_rects_pool": [],
+ "frame_count": 1,
+ "frames": [
+  {
+   "index": 0,
+   "fmodule_count": 6,
+   "fmodule_first": 0,
+   "rect_count": 0
+  }
+ ],
+ "frame_rect_cum": [
+  0,
+  0
+ ],
+ "frame_bound_rects": [
+  [
+   -152,
+   -103,
+   305,
+   213
+  ]
+ ],
+ "aframe_count": 1,
+ "aframes": [
+  {
+   "index": 0,
+   "frame": 0,
+   "time": 231,
+   "x": 0,
+   "y": 0,
+   "flags": 0
+  }
+ ],
+ "anim_count": 1,
+ "anims": [
+  {
+   "index": 0,
+   "aframe_count": 1,
+   "aframe_first": 0
+  }
+ ],
+ "pos_after_anims": 92,
+ "pixel_format": -30584,
+ "palette_count": 1,
+ "colors_per_palette": 31,
+ "palettes": [
+  [
+   "FF000000",
+   "FFF2F5F7",
+   "FFE4E7E9",
+   "FFD6DADC",
+   "FFCBD0D2",
+   "FFC1C6C9",
+   "FFB0B6B8",
+   "FFB9BEC1",
+   "FFA0A6A8",
+   "FFA8AEB0",
+   "FF787F7F",
+   "FF808787",
+   "FF989EA0",
+   "FF909797",
+   "FF707876",
+   "FF888F8F",
+   "FF686F6F",
+   "FF606668",
+   "FF0C0E0C",
+   "FF585D61",
+   "FF44494B",
+   "FF3E4343",
+   "FF50555B",
+   "FF383D3B",
+   "FF4A4F53",
+   "FF131513",
+   "FF191C19",
+   "FF1F2320",
+   "FF262A26",
+   "FF2C312D",
+   "FF323833"
+  ]
+ ],
+ "data_format": 25840,
+ "rle_E": 5,
+ "rle_D": 31,
+ "module_blob_offsets": [
+  0,
+  2629,
+  5207,
+  7893,
+  10686,
+  13235
+ ],
+ "end_pos": 15484,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  2629,
+  2578,
+  2686,
+  2793,
+  2549,
+  2015
+ ]
+}

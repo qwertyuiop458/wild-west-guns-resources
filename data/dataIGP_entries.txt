@@ -1,0 +1,45 @@
+dataIGP: u16 count L=10, таблица смещений (u32) от начала данных (byte 42), записей 9.
+Формат записи (b.java): поток len-префиксных блобов (u16 LE длина + данные).
+
+entry 00: 162 байт, блобов 1, хвост 0 байт
+    blob0: BIN 160B md5=7ea77e7e
+entry 01: 785 байт, блобов 1, хвост 0 байт
+    blob0: BIN 783B md5=3e7db689
+entry 02: 1364 байт, блобов 2, хвост 0 байт
+    blob0: PNG 838B 255x57 -> png/entry02_blob00.png
+    blob1: BIN 522B md5=5fe48e3d
+entry 03: 4837 байт, блобов 15, хвост 0 байт
+    blob0: PNG 233B 16x19 -> png/entry03_blob00.png
+    blob1: PNG 233B 16x19 -> png/entry03_blob01.png
+    blob2: PNG 253B 13x19 -> png/entry03_blob02.png
+    blob3: PNG 253B 13x19 -> png/entry03_blob03.png
+    blob4: PNG 204B 31x47 -> png/entry03_blob04.png
+    blob5: PNG 204B 31x47 -> png/entry03_blob05.png
+    blob6: PNG 211B 31x47 -> png/entry03_blob06.png
+    blob7: PNG 211B 31x47 -> png/entry03_blob07.png
+    blob8: PNG 663B 26x23 -> png/entry03_blob08.png
+    blob9: PNG 445B 22x24 -> png/entry03_blob09.png
+    blob10: PNG 860B 52x36 -> png/entry03_blob10.png
+    blob11: PNG 153B 15x15 -> png/entry03_blob11.png
+    blob12: PNG 379B 50x32 -> png/entry03_blob12.png
+    blob13: PNG 389B 50x32 -> png/entry03_blob13.png
+    blob14: PNG 116B 6x6 -> png/entry03_blob14.png
+entry 04: 51174 байт, блобов 3, хвост 0 байт
+    blob0: PNG 17141B 320x240 -> png/entry04_blob00.png
+    blob1: PNG 15103B 320x240 -> png/entry04_blob01.png
+    blob2: PNG 18924B 320x240 -> png/entry04_blob02.png
+entry 05: 3668 байт, блобов 2, хвост 0 байт
+    blob0: PNG 2316B 156x149 -> png/entry05_blob00.png
+    blob1: PNG 1348B 123x90 -> png/entry05_blob01.png
+entry 06: 964 байт, блобов 4, хвост 0 байт
+    blob0: PNG 227B 15x15 -> png/entry06_blob00.png
+    blob1: PNG 269B 15x15 -> png/entry06_blob01.png
+    blob2: PNG 227B 15x15 -> png/entry06_blob02.png
+    blob3: PNG 233B 15x15 -> png/entry06_blob03.png
+entry 07: 916 байт, блобов 4, хвост 0 байт
+    blob0: PNG 216B 15x15 -> png/entry07_blob00.png
+    blob1: PNG 177B 15x15 -> png/entry07_blob01.png
+    blob2: PNG 193B 15x15 -> png/entry07_blob02.png
+    blob3: PNG 322B 15x15 -> png/entry07_blob03.png
+entry 08: 4565 байт, блобов 1, хвост 0 байт
+    blob0: PNG 4563B 115x206 -> png/entry08_blob00.png

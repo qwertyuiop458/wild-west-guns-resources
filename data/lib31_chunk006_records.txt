@@ -1,0 +1,13 @@
+Служебные записи lib31 chunk6 (e.v() в e.java): заголовок 8 байт [type u8 | s16 | s16 | s16 | u8], далее поля по типу (201-208).
+Записей: 10; прочитано 242/242 байт
+
+#0   type=205 (wave setup) hdr=(10, 90, 212, 13) fields=[7, 1, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#1   type=205 (wave setup) hdr=(6, 390, 204, 13) fields=[1, 4, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#2   type=205 (wave setup) hdr=(3, 195, 288, 13) fields=[5, 4, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#3   type=205 (wave setup) hdr=(12, 418, 288, 13) fields=[5, 4, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#4   type=204 (effect/zone) hdr=(2, 145, 59, 10) fields=[200, 50, 0, 255, 0, 1, 0, 0, 0, 0] size=23
+#5   type=204 (effect/zone) hdr=(7, 355, 59, 10) fields=[100, 50, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#6   type=204 (effect/zone) hdr=(4, 145, 77, 10) fields=[200, 50, 0, 255, 0, 1, 0, 0, 0, 0] size=23
+#7   type=204 (effect/zone) hdr=(8, 355, 77, 10) fields=[100, 50, 0, 255, 2, 1, 0, 0, 0, 0] size=23
+#8   type=204 (effect/zone) hdr=(1, 145, 96, 10) fields=[200, 50, 0, 255, 0, 1, 0, 0, 0, 0] size=23
+#9   type=204 (effect/zone) hdr=(9, 355, 96, 10) fields=[100, 50, 0, 255, 2, 1, 0, 0, 0, 0] size=23

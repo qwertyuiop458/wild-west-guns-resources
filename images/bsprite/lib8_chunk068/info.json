@@ -1,0 +1,76 @@
+{
+ "version_word": 1503,
+ "flags": 16843009,
+ "module_count": 4,
+ "modules": [
+  {
+   "index": 0,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 51,
+   "h": 48
+  },
+  {
+   "index": 1,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 47,
+   "h": 35
+  },
+  {
+   "index": 2,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 34,
+   "h": 32
+  },
+  {
+   "index": 3,
+   "marker": 0,
+   "type": 0,
+   "img": null,
+   "w": 35,
+   "h": 32
+  }
+ ],
+ "fmodule_count": 0,
+ "fmodules": [],
+ "frame_rects_pool": [],
+ "frame_count": 0,
+ "frames": [],
+ "frame_rect_cum": [],
+ "frame_bound_rects": [],
+ "aframe_count": 0,
+ "aframes": [],
+ "anim_count": 0,
+ "anims": [],
+ "pos_after_anims": 28,
+ "pixel_format": -30584,
+ "palette_count": 1,
+ "colors_per_palette": 1,
+ "palettes": [
+  [
+   "00FF00FF"
+  ]
+ ],
+ "data_format": 1024,
+ "rle_E": null,
+ "rle_D": null,
+ "module_blob_offsets": [
+  0,
+  612,
+  1024,
+  1296
+ ],
+ "end_pos": 1622,
+ "trailing_bytes": 0,
+ "module_blob_sizes": [
+  612,
+  412,
+  272,
+  280
+ ]
+}

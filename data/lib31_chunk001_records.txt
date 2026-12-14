@@ -1,0 +1,8 @@
+Служебные записи lib31 chunk1 (e.v() в e.java): заголовок 8 байт [type u8 | s16 | s16 | s16 | u8], далее поля по типу (201-208).
+Записей: 5; прочитано 130/130 байт
+
+#0   type=205 (wave setup) hdr=(1, 165, 45, 13) fields=[255, 255, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#1   type=205 (wave setup) hdr=(2, 140, 0, 13) fields=[255, 255, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#2   type=205 (wave setup) hdr=(5, 0, 0, 13) fields=[2, 0, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#3   type=205 (wave setup) hdr=(7, 143, 0, 13) fields=[255, 255, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26
+#4   type=205 (wave setup) hdr=(3, 10, 23, 13) fields=[255, 255, 255, 0, 1, 1, 0, 0, 0, 0, 0, 0, 'pad:ffff'] size=26

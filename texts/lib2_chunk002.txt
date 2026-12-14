@@ -1,0 +1,368 @@
+000: Jane
+001: Gorgen
+002: Drake
+003: Kate
+004: Bosh
+005: Kevin
+006: Jack Barnes
+007: Doctor Oakley
+008: Jeff Moth
+009: Frid
+010: Weismann
+011: Roskey
+012: Chill
+013: Sheriff
+014: Bandit
+015: Find Someone in Town and Get Information about the Doctor
+016: Find a man or woman in town and get information about the doctor.
+017: Get information in town!
+018: Excuse me... I'm lookin' for a \1doctor by the name of Oakley\0. You heard of him?
+019: Maybe I have and maybe I ain't have.
+020: What might it take to get you to maybe tell me where he is?
+021: Take my flask up \1to the lake\0 and get me some water.
+022: You can't be serious.
+023: Of course I'm serious! I'm thirsty! The water wagon is two hours late! And the guy at the Buckshot charges too much!
+024: You want me to fetch you some water.
+025: That's right. 
+026: Fine. Gimme the flask.
+027: Reach the lake!
+028: Defeat the gang!
+029: Get some water!
+030: Bring the water back!
+031: Go to the Lake in the North to Get Some Water
+032: Go to the lake in the north to get some water.
+033: Water in the Desert
+034: What do you think you're doing here?
+035: Just here for some water, if you don't mind.
+036: Actually, we DO mind. No one's allowed to take water from that lake but us!
+037: This keeps getting better and better...
+038: Get him, boys!
+039: Hey! You! ... Looks like a shootout just happened over there. Know anything about it?
+040: Oh yeah... That mighta been my fault.
+041: Those fellas were my biggest earners!
+042: Might wanna hire better help next time.
+043: I'll take that into consideration.
+044: You don't want this, hombre. Walk away.
+045: I don't think so... Get ready to draw!
+046: Shoulda walked away, my friend...
+047: A couple of bandits were under the impression that the lake belonged to THEM.
+048: You don't say.
+049: You coulda warned me.
+050: But then you might not've gotten my water! Ha ha! Cheers! To being alive!
+051: Where's \1Doctor Oakley\0?
+052: Lives on a \1plateau south o' town\0. 
+053: Thanks.
+054: Good luck. That ol' Doc Oakley is crazier than an outhouse rat.
+055: Go talk to the doctor.
+056: Talk to the Doctor
+057: Talk to the doctor and gain his trust.
+058: You Doctor Oakley?
+059: Who the--!?! How did you get past the electromagnetic barrier!?
+060: The what?
+061: Blast it! I knew my configurations were wrong!
+062: I was told my brother came here to see you. Man by the name of \1William Barnes\0.
+063: Quickly, quickly! I need you to get me some \1rotweed\0!
+064: Uh... I just wanna know about my brother.
+065: Do you want me to get hurt!?
+066: Not particularly. 
+067: Then get me the rotweed! NOW! Hurry!
+068: Crazy Doctor
+069: Find the rotweed!
+070: Go back to the doctor.
+071: Help the doctor defeat his targets.
+072: Set a trap to stop the men coming to get the doctor. 
+073: Trap
+074: Excellent, my boy! Please, if you'll excuse me for one moment.
+075: Perfect! Here, take this. 
+076: Sure... What is it?
+077: It's a bomb.
+078: A what!?
+079: Careful, you idiot! That's a bomb you're carrying! 
+080: You made this just NOW? With that rotweed I collected?
+081: No no no! I made it WHILE you were out collecting the rotweed.
+082: So why did you need me to collect the rotweed?
+083: So I could finish this bomb.
+084: Are you insane?
+085: There're a few men on their way here. They mean me harm. I need you to \1plant that bomb in their path\0.
+086: Then hide. Time your detonation perfectly!
+087: ...I can't believe I'm doing this.
+088: Go set a trap before it's too late!
+089: So this is the place, I guess. Better place the bomb quickly. Here should be fine.
+090: I hope these poor suckers actually deserve what's coming to them.
+091: Go back to the doctor.
+092: It's done. I've gotta say, your bomb's pretty powerful.
+093: Boom! Ha ha ha ha! Boom boom! Excellent work, my boy!
+094: Why did those fellas wanna hurt you?
+095: They were hired by Doug Raefelson, a farmer.
+096: I conducted some chemical experiments on his pigs. It didn't end well.
+097: By the way... If anyone tries to serve you blue bacon... Don't eat it.
+098: Noted... Now about my brother.
+099: No no. Not now. Now is time for napping! Come back later. And we'll talk.
+100: Do I know you?
+101: I helped you earlier. Jack Barnes. Lookin' for my brother, William.
+102: Oh, yes, yes, right, right. Well? What do you want?
+103: I was told my brother came to see you.
+104: He did.
+105: Where is he now?
+106: Not so fast! There's a pack of ruffians camping out in \1Rose's Canyon to the east\0. 
+107: Their leader, \1Kevin\0, he wears a white glove. End him. Bring me that glove for proof. Then I'll tell you what you want to know.
+108: What did this Kevin do to you?
+109: He took my poor daughter from me! Years ago! I've... I've never recovered. 
+110: Now, do you want to find your brother or DON'T you? 
+111: Go! Hurry, before they pick up camp and move on!
+112: Reach the canyon in time.
+113: Help the Doctor Exact His Revenge
+114: Ride to the canyon where the Seven Sorrows are and defeat all of them.
+115: Doctor's Revenge
+116: Stop right there, cowboy! What do you want?
+117: I need to pay a visit to \1Kevin\0.
+118: Who sent you?
+119: Doctor Oakley.
+120: It was only a matter of time...
+121: Set the table, boys! We got company!
+122: Nothing is easy.
+123: Defeat the gang!
+124: Who's there?! Oh sh-! Hey guys, we have company!
+125: Chase the gang leader!
+126: End of the line, coward!
+127: Who are you?!
+128: I'm here on behalf of Doctor Oakley. 
+129: I shoulda known... Let's do this like men. Get ready to draw!
+130: Got the white glove. Now to return to the doc.
+131: Go back to the doctor.
+132: Alright, it's done, doc. Your daughter can rest in peace now.
+133: My daughter? ... Oh, yes, yes, right! My, um... My poor daughter.
+134: ...  ...
+135: You never had a daughter, did you?
+136: No.  
+137: But, but, but! Those men were out to get me, Barnes! They were bounty hunters!
+138: Hired by who?
+139: Not important. You asked me a question about your brother. I said I'd answer that question.
+140: Your brother did, indeed, come to see me. He told me he was not well.
+141: He'd heard of my, erm... experiments in artificial life extension... 
+142: About my rotary lung machine and my designs for a steam-powered heart. 
+143: But after spending some time with him... I told him, in no uncertain terms: I cannot save you. So he left.
+144: Do you know where he went?
+145: Ah ah! THAT would be a new question, my friend. A new answer requires a new favor.
+146: Are you serious!?
+147: Come back and see me in a bit. I need to look at my notes.
+148: I heard a rumor that one of the miners in town recently unearthed an \1unusual mineral\0.
+149: Let me guess. You want it.
+150: That's right, Barnes! It could be something rare, something never before discovered!
+151: I can't let some fool miner keep it to himself! Science must not be meddled with!
+152: So who's the miner?
+153: \1Bosh\0 is his name. You'll find him milling about by the saloon. 
+154: So I get this rock for you... And you tell me whether or not you know where my brother is.
+155: Correct! Hop to it, sonny!
+156: Help the Doctor to Find Some Special Material
+157: Find a treasure map to get the location of the special material the doctor needs.
+158: Special Material
+159: Are you Bosh?
+160: Maybe. What's it to YOU?
+161: I heard you found an interesting rock.
+162: Who cares? What's the point? What's the point of anything?
+163: Uh... Something wrong?
+164: My wife. My sweet wife. I think she's cheating on me. 
+165: But I can't be sure. All I know is that she's been acting distant. 
+166: How 'bout a trade? I find out the truth, you hand over the mineral.
+167: Yeah... Yeah, sure.
+168: Where is she now?
+169: She went to the \1church\0 a few minutes ago. 
+170: Find Bosh!
+171: Hide near the church!
+172: Follow the girl!
+173: Go back to Bosh!
+174: Is it still happening tonight?
+175: Yup. Round about nine o' clock... Just get up and say you gotta go outside for fresh air.
+176: Make it quick, alright? And painless?
+177: Don't you worry your pretty little head. Once that husband o' yours is gone, it'll be just you and me.
+178: Ah! I should warn Bosh!
+179: I got some good news and bad news.
+180: What's the good news?
+181: I lied. There is no good news.
+182: Your wife is cheating on you and her beau is planning on paying you a visit tonight. In a bad way.
+183: Are you serious?! I knew it! I just--!
+184: So, yeah, fine, I found a rock. It kinda glows a little bit. 
+185: I don't have it on me, I buried it, but... Here. Here's the \1treasure map\0.
+186: Rrrrrr, I can't believe that woman, this is--! Gragh!
+187: Find the treasure!
+188: Bosh wasn't kidding... This stuff IS glowing...! 
+189: Reckon I oughta take it back to the doc...
+190: Go back to the doctor.
+191: Help the Doctor Escape
+192: Help the doctor escape to the desert camp and deal with all the followers.
+193: Escape from the Town
+194: Escape from the town.
+195: Got your rock, doc.
+196: Great, great, wonderful. 
+197: Something wrong?
+198: I've got to get out of here! They're onto me!
+199: Who?
+200: Wretched Pinkertons! 
+201: Look. Yes, I desecrated graves. Yes, I looted Civil War battlefields.
+202: But it was in the name of science! Medicine! Progress!
+203: Come, come, we have to \1get out of here\0...
+204: "We?"
+205: Hurry, man! There's no time!
+206: Help the Injured Man
+207: Get some herbs to cure the injured man who came to the doctor's camp for help.
+208: Stranger
+209: Barnes! Come quickly!
+210: This man has been injured. Help me to move him to the lake; he needs water.
+211: S... Snake... I was heading n-n-north, b-b-ut... Now, I'm... I'm c-c-c-cold...
+212: Uh-oh. Sounds like we've got a snakebite on our hands. We must save this man!
+213: What do we need to do?
+214: I need an \1herb\0! Bluebell, it grows on the \1south side of the Moccasin Cliffs\0. 
+215: Alright, I'll get some. Sit tight.
+216: Hurry!
+217: Collect the herb!
+218: Hey! You! You with the face! What do you think you're doin' here!?
+219: Just looking for some flowers, friend.
+220: Well, the only thing that grows 'round here is Stinks To Be You, Cowboy! Ha ha ha!
+221: I hate this place.
+222: Defeat the gang!
+223: Go back to the stranger quickly.
+224: Is this the plant you needed?
+225: Perfect! Let me just... And then a little... And then a dash of... 
+226: Excellent! Now rest up, my friend.
+227: Doc. Bidin' time with you has been fun 'n' all, but... I just need to know about my brother.
+228: Shhhh! You'll wake the infirmed! Sleep, sleep, now is time for sleep!
+229: The Hand That Feeds You
+230: Deal with the man who bit the hand that fed him.
+231: Barnes! Wake Up! Wake up, you fool, how could you be sleeping?!
+232: What?! What's goin' on?!
+233: What did I tell you?! Help a random stranger?! What a joke! 
+234: Now you've healed him and he's recovered and beaten me and made off with my stuff!
+235: Are you...?
+236: He got my money too!
+237: Of course he did! I told you we couldn't trust him!
+238: You said nothing of the sort, you crazy old dog!
+239: He said he was \1headed north\0! Remember?
+240: Hurry, you might be able to catch him!
+241: Chase Jeff!
+242: Nowhere to run, hombre!
+243: Race
+244: Anybody else? Don't be a bunch of lily-boned flapjacks! Come on, fellas!
+245: What's he blathering about?
+246: You must be a stranger to this town. THAT is \1Weismann\0.
+247: What's the game, mister?
+248: \1The weekly race\0, sponsored by yours truly! This week's winner gets this beautiful Double-R!
+249: That IS somethin'... Alright, sign me up. 
+250: Ride your horse to the end point as quickly as you can!
+251: Win the race!
+252: Come on, you nag! What's your problem...?
+253: Go to the saloon.
+254: Ah, forget this! I give up.
+255: Something troubling you, handsome?
+256: Nah... I don't take kindly to losing is all.
+257: Well... That was one race you \1never had a chance of winning\0.
+258: What? How come?
+259: You might wanna \1ask the winner\0.
+260: Where can I find him?
+261: He's probably celebrating with his buddies over by the \1post office\0.
+262: Thanks for the tip.
+263: Find the guy who won the race!
+264: Hahaha! Check this beauty out! Bang bang! Ha ha!
+265: She's a pretty one, alright! How'd you win her?
+266: I poisoned all the other horses in Weismann's race! Ha ha ha ha ha!
+267: I wouldn't say that too loud if I were you. Someone might hear you.
+268: Oops.
+269: You and me, pardner.\1 A real race\0. 
+270: Winner gets to walk away with that Double-R.
+271: And if I say no?
+272: Then YOU don't get to walk away at all.
+273: I'd race him if I was you, Roskey.
+274: You won!
+275: Go back to the doctor.
+276: Find the Special Designs for the Doctor
+277: Find the special designs for the doctor.
+278: Special Designs
+279: Alright, Doc. No more games. Tell me where my brother went. 
+280: One more task, Barnes! One more and I'll tell you what you want to know!
+281: You're really pushing it. 
+282: I've designed something, Barnes. Something that could alter the very course of humanity.
+283: What is it?
+284: It's gone, that's what it is! My designs were taken by some henchman working for my rival...
+285: Doctor Dennis T. Williford. Oooh, how I loathe the very air that man breathes!
+286: Where's this henchman now?
+287: North! He ran north, toward the canyon!
+288: Fine. I'll get the guy and get your designs back. Just sit tight.
+289: No, no! You mustn't defeat him! He may've passed the documents off to a courier!
+290: Fine. I'll get him and question him. 
+291: Find the bandit and lasso him alive!
+292: Stop struggling! 
+293: What do you want?!
+294: You took something from a friend of mine! Some documents!
+295: Ugh! This job has already proven to be more trouble than it's worth. 
+296: Just tell me where the doc's docs are and I'll leave you alone, hombre.
+297: I handed them off to the Tapper Gang. They're acting as courier to Williford. 
+298: You'll find 'em milling about in a cave to the east.
+299: That wasn't hard, was it? Take care, friend!
+300: Wait, what?! Untie me! Hey!
+301: Come back! Come back, you phlegm-drinkin' dirtheel!
+302: Reach the cave!
+303: Go back to the doctor.
+304: Escape from the Desert
+305: I got your designs.
+306: Excellent. One more task!
+307: Forget it. 
+308: Please, Barnes! I... I need someone who's unconscious.
+309: What?
+310: Unconscious. Comatose. Passed out.
+311: What do you need that for?
+312: For science! Progress! The point is - I need it!
+313: Fine, I'll go looking.
+314: No, no! I need... A specific person. 
+315: You are one disturbed individual.
+316: A gang of rustlers is paying their respects to one of their own today. 
+317: In a pasture to the west. Sneak in and knock one of them out. 
+318: Drag him back here.
+319: Reach the pasture!
+320: Sneak into the pasture!
+321: Sneak out!
+322: Go back to the doctor.
+323: Hey, you!
+324: I know you... You're Jack Barnes! 
+325: You beat up my cousin back in Silverdale! 
+326: Always happy to meet an admirer.
+327: Shut your pie hole! Get ready to draw!
+328: Well, the doc said he needed one of these guys...
+329: Alright, doc. I did what you wanted.
+330: Barnes! Thank goodness you're back! We have to get out of here!
+331: What's wrong now?
+332: There are about 30 federal marshals coming to get me!
+333: Alright, I know a place you can hide out. It's an old ghost town called Olson's Hollow.
+334: But as soon as we get there, you're gonna talk.
+335: Yes, yes, yes. Let's go!
+336: Leave the Desert!
+337: You've got a treasure map! Open it in the \1in-game menu\0 to find the location of the treasure.
+338: Go back to Olson's Hollow.
+339: Wanted
+340: Deal with Jean or bring him back to the Sheriff.
+341: As head of the Community Action Committee, it's my job to deal with the miscreants.
+342: There's a hayseed by the name of \1Jean Hanson\0 who roams these parts.
+343: Not only does he ride through town, shoutin' indecent things at the women folk...
+344: ...He has a bad habit of hittin' up banks. 
+345: If your gun's for hire, well... I'd like to hire it.
+346: Where can I find this fella?
+347: He and his buddies hang out \1on the hill northeast of here\0.
+348: Find the wanted man.
+349: Lasso or defeat the wanted man.
+350: Go back to the Sheriff.
+351: Wanted
+352: Deal with Scott or bring him back to the Sheriff.
+353: We've got word that Scott, a wanted bandit, was seen in the northeast corner of the desert.
+354: Done.
+355: Wanted
+356: Deal with Briars or bring him back to the Sheriff.
+357: A wanted man by the name of Briars was spotted in the south area of the desert.
+358: Done.
+359: Wanted
+360: Deal with Woods or bring him back to the Sheriff.
+361: The next wanted criminal is Woods. We've heard that he's been hangin' around near a lake west of the desert.
+362: Done.
+363: Race
+364: Race
+365: Ready to race? Let's go!
+366: Congratulations! You won the horse race!
+367: You lost the horse race!
