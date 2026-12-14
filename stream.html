@@ -20,6 +20,8 @@ main{max-width:1000px;margin:0 auto;padding:24px 18px 60px}
 .btn.ghost{background:none;color:var(--gold)}
 .framebox{margin-top:18px;border:2px solid var(--gold2);border-radius:10px;overflow:hidden;background:#000}
 iframe{width:100%;height:640px;border:0;display:block}
+.framebox:fullscreen{border:0;border-radius:0;background:#000}
+.framebox:fullscreen iframe{height:100vh}
 .note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px;color:var(--muted)}
 .note b{color:var(--ink)}
 code{background:var(--panel2);padding:1px 6px;border-radius:4px;color:var(--gold)}
@@ -36,6 +38,7 @@ a.back{color:var(--gold)}
   <p class="status">Статус стрима: <b id="st">проверка…</b></p>
   <p>
     <a class="btn" href="http://127.0.0.1:6080/vnc.html?autoconnect=1&amp;resize=scale" target="_blank" rel="noopener">▶ Смотреть трансляцию (noVNC)</a>
+    <button class="btn ghost" id="fsBtn" type="button">⛶ Во весь экран</button>
     <a class="btn ghost" href="index.html">← На главную галерею</a>
   </p>
   <div class="framebox">
@@ -51,6 +54,11 @@ a.back{color:var(--gold)}
   <p><a class="back" href="index.html">← Все ресурсы игры: графика, звуки, карты, вики</a></p>
 </main>
 <script>
+document.getElementById('fsBtn').addEventListener('click',function(){
+  var box=document.querySelector('.framebox');
+  if(document.fullscreenElement){document.exitFullscreen();}
+  else if(box.requestFullscreen){box.requestFullscreen();}
+});
 (function(){
   var el=document.getElementById('st');
   var ctl=('AbortController' in window)?new AbortController():null;
